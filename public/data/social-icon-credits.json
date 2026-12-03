@@ -1,0 +1,30 @@
+[
+  {
+    "name": "youtube",
+    "path": "/images/social/youtube.png",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13/icons/youtube.svg",
+    "collection": "Simple Icons",
+    "license": "CC0-1.0; brand trademarks remain with their owners"
+  },
+  {
+    "name": "tiktok",
+    "path": "/images/social/tiktok.png",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13/icons/tiktok.svg",
+    "collection": "Simple Icons",
+    "license": "CC0-1.0; brand trademarks remain with their owners"
+  },
+  {
+    "name": "twitch",
+    "path": "/images/social/twitch.png",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13/icons/twitch.svg",
+    "collection": "Simple Icons",
+    "license": "CC0-1.0; brand trademarks remain with their owners"
+  },
+  {
+    "name": "discord",
+    "path": "/images/social/discord.png",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@13/icons/discord.svg",
+    "collection": "Simple Icons",
+    "license": "CC0-1.0; brand trademarks remain with their owners"
+  }
+]

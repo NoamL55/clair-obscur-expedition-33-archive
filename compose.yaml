@@ -1,0 +1,25 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      APP_ENV: production
+      FRONTEND_ORIGIN: ${FRONTEND_ORIGIN:?Set the exact HTTPS frontend origin}
+      BIND_ADDR: 0.0.0.0:8080
+      DATA_SOURCE: mysql
+      MYSQL_HOST: ${MYSQL_HOST:?Set the production MySQL hostname}
+      MYSQL_PORT: ${MYSQL_PORT:-3306}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-clairobscurproject}
+      MYSQL_USER: ${MYSQL_USER:?Set a dedicated read-only MySQL user}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?Set the MySQL password privately}
+    ports:
+      - "127.0.0.1:8080:8080"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    pids_limit: 128
+    mem_limit: 256m
+    cpus: 1.0
+    restart: unless-stopped
+

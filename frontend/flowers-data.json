@@ -1,0 +1,192 @@
+[
+  {
+    "id": "macedonica",
+    "name": "Knautia macedonica",
+    "image": "/images/flowers/macedonica.jpeg",
+    "sourceUrl": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A319419-1",
+    "group": "garden",
+    "fr": {
+      "height": "50–100 cm",
+      "colour": "Rouge pourpre à cramoisi",
+      "interest": "Touffe fine, tiges aériennes et longue floraison. Pour les massifs, prairies et jardins de gravier.",
+      "culture": "Soleil ; sol bien drainé."
+    },
+    "en": {
+      "height": "50–100 cm",
+      "colour": "Purple-red to crimson",
+      "interest": "Fine clumps, airy stems and a long flowering display. Suited to borders, meadows and gravel gardens.",
+      "culture": "Sun; well-drained soil."
+    }
+  },
+  {
+    "id": "thunder-lightning",
+    "name": "Knautia macedonica ‘Thunder and Lightning’",
+    "image": "/images/flowers/thunder-lightning.jpeg",
+    "sourceUrl": "https://www.rhs.org.uk/plants/299981/knautia-macedonica-thunder-and-lightning-pbr-(v)/details",
+    "group": "garden",
+    "fr": {
+      "height": "≈ 40–50 cm",
+      "colour": "Pourpre rougeâtre",
+      "interest": "Un feuillage vert panaché de crème, aussi décoratif que les fleurs.",
+      "culture": "Soleil ; sol drainé. Le semis ne conserve pas forcément la panachure."
+    },
+    "en": {
+      "height": "≈ 40–50 cm",
+      "colour": "Reddish purple",
+      "interest": "Cream-variegated green foliage that is as decorative as the flowers.",
+      "culture": "Sun; drained soil. Seed-grown plants may not retain the variegation."
+    }
+  },
+  {
+    "id": "mars-midget",
+    "name": "Knautia macedonica ‘Mars Midget’",
+    "image": "/images/flowers/mars-midget.jpeg",
+    "sourceUrl": "https://www.rhs.org.uk/plants/180972/knautia-macedonica-mars-midget/details",
+    "group": "garden",
+    "fr": {
+      "height": "≈ 40 cm",
+      "colour": "Rouge pourpre profond",
+      "interest": "Une forme compacte pour les bordures, petits jardins, pots et jardins de gravier.",
+      "culture": "Soleil ; sol bien drainé."
+    },
+    "en": {
+      "height": "≈ 40 cm",
+      "colour": "Deep purple-red",
+      "interest": "A compact form for borders, small gardens, pots and gravel gardens.",
+      "culture": "Sun; well-drained soil."
+    }
+  },
+  {
+    "id": "red-knight",
+    "name": "Knautia macedonica ‘Red Knight’",
+    "image": "/images/flowers/red-knight.jpeg",
+    "sourceUrl": "https://www.susigarden.com/public/media/schede/PERENNI_2026_-_aggiornato_gennaio_2026.pdf",
+    "group": "garden",
+    "fr": {
+      "height": "Jusqu’à ≈ 1 m",
+      "colour": "Rouge très sombre / pourpre",
+      "interest": "Une sélection recherchée pour ses capitules particulièrement foncés.",
+      "culture": "Soleil ; sol drainé."
+    },
+    "en": {
+      "height": "Up to ≈ 1 m",
+      "colour": "Very dark red / purple",
+      "interest": "A selection prized for its particularly dark flower heads.",
+      "culture": "Sun; drained soil."
+    }
+  },
+  {
+    "id": "melton-pastels",
+    "name": "Knautia macedonica ‘Melton Pastels’",
+    "image": "/images/flowers/melton-pastels.jpeg",
+    "sourceUrl": "https://www.rhs.org.uk/plants/knautia",
+    "group": "garden",
+    "fr": {
+      "height": "≈ 50–100 cm",
+      "colour": "Rose, mauve, pastel",
+      "interest": "Des tons plus doux pour les massifs et les bouquets.",
+      "culture": "Soleil ; sol bien drainé."
+    },
+    "en": {
+      "height": "≈ 50–100 cm",
+      "colour": "Pink, mauve, pastel",
+      "interest": "Softer shades for borders and bouquets.",
+      "culture": "Sun; well-drained soil."
+    }
+  },
+  {
+    "id": "arvensis",
+    "name": "Knautia arvensis",
+    "image": "/images/flowers/arvensis.jpeg",
+    "sourceUrl": "https://www.rhs.org.uk/plants/knautia",
+    "group": "botany",
+    "fr": {
+      "height": "≈ 1–1,5 m",
+      "colour": "Lilas à mauve",
+      "interest": "La knautie des champs, pour les prairies fleuries, jardins sauvages et plantations favorables aux pollinisateurs.",
+      "culture": "Soleil ; prairie, sol ordinaire à drainé."
+    },
+    "en": {
+      "height": "≈ 1–1.5 m",
+      "colour": "Lilac to mauve",
+      "interest": "Field scabious, for flower meadows, wild gardens and pollinator-friendly planting.",
+      "culture": "Sun; meadow, ordinary to drained soil."
+    }
+  },
+  {
+    "id": "integrifolia",
+    "name": "Knautia integrifolia",
+    "image": "/images/flowers/integrifolia.jpeg",
+    "sourceUrl": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A319392-1",
+    "group": "botany",
+    "fr": {
+      "height": "≈ 30–60 cm",
+      "colour": "Rose pâle à lilas",
+      "interest": "Une annuelle à découvrir par le semis, avec des fleurs périphériques parfois très rayonnantes.",
+      "culture": "Culture annuelle par semis, en situation lumineuse."
+    },
+    "en": {
+      "height": "≈ 30–60 cm",
+      "colour": "Pale pink to lilac",
+      "interest": "An annual for seed-growing enthusiasts, sometimes with strikingly radiating outer florets.",
+      "culture": "Grow as an annual from seed in a bright position."
+    }
+  },
+  {
+    "id": "longifolia",
+    "name": "Knautia longifolia",
+    "image": "/images/flowers/longifolia.jpeg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/Category:Knautia_longifolia",
+    "group": "botany",
+    "fr": {
+      "height": "Variable",
+      "colour": "Mauve pâle",
+      "interest": "Une espèce moins courante, aux feuilles longues et aux capitules pâles, intéressante en collection.",
+      "culture": "Plutôt jardin naturaliste."
+    },
+    "en": {
+      "height": "Variable",
+      "colour": "Pale mauve",
+      "interest": "A less common species with long leaves and pale flower heads, of interest to collectors.",
+      "culture": "Best suited to naturalistic gardens."
+    }
+  },
+  {
+    "id": "dipsacifolia",
+    "name": "Knautia dipsacifolia",
+    "image": "/images/flowers/dipsacifolia.jpeg",
+    "sourceUrl": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A319369-1",
+    "group": "botany",
+    "fr": {
+      "height": "Souvent haute",
+      "colour": "Lilas à violet",
+      "interest": "Une espèce européenne des milieux boisés et montagnards, pour une plantation naturaliste.",
+      "culture": "Ambiance fraîche et naturelle, selon la provenance."
+    },
+    "en": {
+      "height": "Often tall",
+      "colour": "Lilac to violet",
+      "interest": "A European woodland and mountain species for naturalistic planting.",
+      "culture": "A cool, natural setting, depending on provenance."
+    }
+  },
+  {
+    "id": "drymeja",
+    "name": "Knautia drymeja",
+    "image": "/images/flowers/drymeja.jpeg",
+    "sourceUrl": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A319371-1",
+    "group": "botany",
+    "fr": {
+      "height": "Variable",
+      "colour": "Rose violacé",
+      "interest": "Une espèce européenne peu courante dans le commerce, intéressante pour une collection botanique.",
+      "culture": "Plutôt pour les amateurs d’espèces rares."
+    },
+    "en": {
+      "height": "Variable",
+      "colour": "Violet-pink",
+      "interest": "A European species rarely found in commerce, of interest to botanical collectors.",
+      "culture": "Best suited to enthusiasts of rare species."
+    }
+  }
+]

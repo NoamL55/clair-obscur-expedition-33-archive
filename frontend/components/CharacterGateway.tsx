@@ -1,0 +1,61 @@
+import {useEffect,useMemo,useState,type PointerEvent} from 'react';
+import {useI18n} from '../i18n';
+import type {Catalog} from '../types';
+import {fuzzyMatches} from '../types';
+import {characterLore} from '../character-lore';
+import collectibles from '../../public/data/collectibles.json';
+import '../character-redesign.css';
+
+const people=[['maelle','Maëlle'],['verso','Verso'],['lune','Lune'],['sciel','Sciel'],['monoco','Monoco'],['gustave','Gustave']] as const;
+const videos:Record<string,string>={
+ maelle:'https://www.youtube.com/watch?v=xdD1Jch6UK0',
+ verso:'https://www.youtube.com/watch?v=ClR9n7eo3PE',
+ lune:'https://www.youtube.com/watch?v=2-9NUF1fguw',
+ sciel:'https://www.youtube.com/watch?v=QUfuYbeOi5c',
+ monoco:'https://www.youtube.com/watch?v=AjDH4_uPsFQ',
+ gustave:'https://www.youtube.com/watch?v=rWXYBSohs0o'
+};
+type Tab='story'|'builds'|'gear';
+type Kind='all'|'weapon'|'outfit'|'hair';
+const englishMotif:Record<string,string>={maelle:'FREEDOM',verso:'MYSTERY',lune:'KNOWLEDGE',sciel:'TWILIGHT',monoco:'COMBAT',gustave:'HOPE'};
+
+export default function CharacterGateway({motion,data,initial=''}:{motion:boolean;data:Catalog|null;initial?:string}){
+ const {locale,tr}=useI18n(),fr=locale==='fr';
+ const [selected,setSelected]=useState(people.some(([id])=>id===initial)?initial:'');
+ const [tab,setTab]=useState<Tab>('story');
+ const [kind,setKind]=useState<Kind>('all');
+ const [search,setSearch]=useState('');
+ const [buildIndex,setBuildIndex]=useState(0);
+ useEffect(()=>{if(initial&&people.some(([id])=>id===initial)){setSelected(initial);setTab('story');}},[initial]);
+ const character=data?.characters.find(person=>person.id===selected);
+ const builds=data?.builds.filter(build=>build.characterId===selected)??[];
+ const build=builds[buildIndex]??builds[0];
+ const gear=useMemo(()=>collectibles.items.filter(item=>item.character.split(' / ').includes(people.find(([id])=>id===selected)?.[1]??'')),[selected]);
+ const filteredGear=gear.filter(item=>(kind==='all'||item.kind===kind)&&fuzzyMatches(search,item.name,item.nameFr));
+ function choose(id:string){if(selected===id){setSelected('');return;}setSelected(id);setTab('story');setKind('all');setSearch('');setBuildIndex(0);}
+ function parallax(event:PointerEvent<HTMLDivElement>){if(!motion||event.pointerType==='touch')return;const rect=event.currentTarget.getBoundingClientRect();const x=(event.clientX-rect.left)/rect.width-.5;const y=(event.clientY-rect.top)/rect.height-.5;event.currentTarget.style.setProperty('--shift-x',`${Math.round(x*26)}px`);event.currentTarget.style.setProperty('--shift-y',`${Math.round(y*18)}px`);event.currentTarget.style.setProperty('--tilt-y',`${(x*8).toFixed(2)}deg`);event.currentTarget.style.setProperty('--tilt-x',`${(-y*5).toFixed(2)}deg`);}
+ return <section id="personnages-galerie" tabIndex={-1} className={'character-gateway-v2'+(selected?' has-selection':'')} aria-label={fr?'Choisir parmi les six personnages':'Choose from six characters'}>
+  <div className="gateway-v2-heading"><div><span className="gateway-v2-kicker">CLAIR OBSCUR · EXPEDITION 33</span><h1>{fr?'Choisis ton expéditionnaire.':'Choose your expeditioner.'}</h1></div><p>{fr?'Six destins. Touchez un portrait : son histoire et son arsenal restent dans son cadre.':'Six destinies. Select a portrait: their story and arsenal stay inside their frame.'}</p></div>
+  <div className="gateway-v2-panels">{people.map(([id,name],index)=>{
+   const active=selected===id, lore=characterLore[id];
+   return <div key={id} className={'gateway-v2-panel'+(active?' is-active':'')} onPointerMove={parallax} onPointerLeave={event=>{for(const key of ['--shift-x','--shift-y','--tilt-x','--tilt-y'])event.currentTarget.style.removeProperty(key);}}>
+    <button className="gateway-v2-select" type="button" onClick={()=>choose(id)} aria-expanded={active} aria-label={(fr?'Afficher les informations de ':'Show details for ')+name}>
+     <span className="gateway-v2-plane gateway-v2-plane-back" aria-hidden="true"/><span className="gateway-v2-plane gateway-v2-plane-mid" aria-hidden="true"/>
+     <img className="gateway-v2-person" src={'/images/character-standing-'+id+'.webp'} alt=""/>
+     <span className="gateway-v2-index">{String(index+1).padStart(2,'0')} / 06</span>
+     <span className="gateway-v2-name"><small>{fr?lore.motif:englishMotif[id]}</small><strong>{name}</strong><em>{active?fr?'Refermer':'Close':fr?'Découvrir':'Discover'} <span aria-hidden="true">{active?'−':'+'}</span></em></span>
+    </button>
+    {active&&<div className="gateway-v2-detail" key={id}>
+      <header className="gateway-v2-detail-head"><div><small>{fr?'DOSSIER DE L’EXPÉDITION':'EXPEDITION DOSSIER'}</small><h2>{tr(name)}</h2><p>{character?tr(character.role):fr?'Chargement des archives…':'Loading the archive…'}</p></div><a href={videos[id]} target="_blank" rel="noopener noreferrer" aria-label={(fr?'Voir une vidéo de ':'Watch a video of ')+name}>{fr?'Voir la vidéo':'Watch video'} ↗<small>{id==='verso'?(fr?'Bande-annonce du jeu':'Game trailer'):(fr?'Bande-annonce du personnage':'Character trailer')}</small></a></header>
+      <div className="gateway-v2-tabs" role="tablist" aria-label={fr?'Rubriques du dossier':'Dossier sections'}>{(['story','builds','gear'] as const).map(value=><button key={value} type="button" role="tab" aria-selected={tab===value} className={tab===value?'is-current':''} onClick={()=>setTab(value)}>{value==='story'?(fr?'Histoire':'Story'):value==='builds'?'Builds':(fr?'Arsenal & style':'Gear & style')}</button>)}</div>
+      <div className="gateway-v2-scroll" role="tabpanel">
+       {tab==='story'&&<div className="gateway-v2-story"><h3>{fr?'Son histoire':'Their story'}</h3><p>{fr?lore.fr:lore.en}</p><h3>{fr?'En combat':'In combat'}</h3><p>{character?tr(character.mechanic):'…'}</p><a href="https://www.expedition33.com/overview/characters" target="_blank" rel="noopener noreferrer">{fr?'Biographie officielle':'Official biography'} ↗</a></div>}
+       {tab==='builds'&&<div className="gateway-v2-builds">{builds.length>1&&<div className="gateway-v2-build-picker">{builds.map((item,i)=><button type="button" key={item.id} className={i===buildIndex?'is-current':''} onClick={()=>setBuildIndex(i)}>{tr(item.name)}</button>)}</div>}{build?<div className="gateway-v2-build"><small>{tr(build.stage)} · {tr(build.style==='fun'?'FUN':'PUISSANT')}</small><h3>{tr(build.name)}</h3><dl><div><dt>{fr?'Arme':'Weapon'}</dt><dd>{tr(build.weapon)}</dd></div><div><dt>{fr?'Attributs':'Attributes'}</dt><dd>{tr(build.attributes.join(' · '))}</dd></div></dl><h4>{fr?'Compétences':'Skills'}</h4><p>{tr(build.skills.join(' · '))}</p><h4>Pictos</h4><p>{build.pictos.map(pic=>tr(data?.pictos.find(item=>item.id===pic)?.name??pic)).join(' · ')}</p><h4>Luminas</h4><p>{build.luminas.map(pic=>tr(data?.pictos.find(item=>item.id===pic)?.name??pic)).join(' · ')}</p><h4>{fr?'Rotation':'Rotation'}</h4><ol>{build.rotation.map((step,i)=><li key={i}>{tr(step)}</li>)}</ol><p className="gateway-v2-build-note">{tr(build.caveat)}</p></div>:<p>{fr?'Aucun build disponible.':'No build available.'}</p>}</div>}
+       {tab==='gear'&&<div className="gateway-v2-gear"><p className="gateway-v2-gear-intro">{gear.length} {fr?'armes, tenues et coiffures répertoriées pour ce personnage. Sélectionnez un objet pour voir son emplacement.':'weapons, outfits and hairstyles listed for this character. Select an item to see its location.'}</p><div className="gateway-v2-gear-tools"><input type="search" value={search} onChange={event=>setSearch(event.target.value)} placeholder={fr?'Rechercher un objet…':'Search an item…'} aria-label={fr?'Rechercher dans son équipement':'Search their gear'}/><div>{(['all','weapon','outfit','hair'] as const).map(value=><button type="button" key={value} className={kind===value?'is-current':''} onClick={()=>setKind(value)}>{value==='all'?(fr?'Tout':'All'):value==='weapon'?(fr?'Armes':'Weapons'):value==='outfit'?(fr?'Tenues':'Outfits'):(fr?'Coiffures':'Hair')}</button>)}</div></div><div className="gateway-v2-gear-list">{filteredGear.map(item=><a key={item.id} href={'#collections?perso='+id+'&objet='+encodeURIComponent(item.id)}><small>{item.kind==='weapon'?(fr?'ARME':'WEAPON'):item.kind==='outfit'?(fr?'TENUE':'OUTFIT'):(fr?'COIFFURE':'HAIRSTYLE')}</small><strong>{fr?item.nameFr:item.name}</strong><span>↗</span></a>)}</div>{!filteredGear.length&&<p>{fr?'Aucun objet trouvé.':'No item found.'}</p>}</div>}
+      </div>
+    </div>}
+   </div>;
+  })}</div>
+  <div className="gateway-v2-source">{fr?'Modèles 3D officiels · Sandfall Interactive / Kepler Interactive':'Official 3D models · Sandfall Interactive / Kepler Interactive'} · <a href="https://www.expedition33.com/post/cosplay-guides" target="_blank" rel="noopener noreferrer">{fr?'Sources des visuels':'Visual sources'} ↗</a></div>
+ </section>;
+}

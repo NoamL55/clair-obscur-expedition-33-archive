@@ -1,0 +1,193 @@
+{
+  "game": "Clair Obscur: Expedition 33",
+  "retrieved": "2026-09-30",
+  "copyright": "Clair Obscur: Expedition 33 ©2025 Sandfall Interactive SAS — Published by Kepler Interactive Limited. All rights reserved.",
+  "reuse_info": "Official portraits and cinematic backgrounds were published on expedition33.com; map screenshots are credited to their public guide sources per asset records. No general redistribution or open-content license was found on source pages. Retain game, publisher and source attribution; describe the guide as unofficial.",
+  "assets": [
+    {
+      "file": "gustave.png",
+      "subject": "Gustave",
+      "source_page": "https://www.expedition33.com/overview/characters",
+      "image_url": "https://static.wixstatic.com/media/98aef2_bc19f6a72662456597378693df9762d2~mv2.png",
+      "kind": "official character portrait",
+      "mime_type": "image/png",
+      "bytes": 3107237,
+      "dimensions": [
+        1584,
+        1632
+      ],
+      "format": "PNG",
+      "mode": "RGBA"
+    },
+    {
+      "file": "maelle.png",
+      "subject": "Maelle",
+      "source_page": "https://www.expedition33.com/overview/characters",
+      "image_url": "https://static.wixstatic.com/media/98aef2_336ae9e29180469fa448612769061884~mv2.png",
+      "kind": "official character portrait",
+      "mime_type": "image/png",
+      "bytes": 2627997,
+      "dimensions": [
+        1556,
+        1632
+      ],
+      "format": "PNG",
+      "mode": "RGBA"
+    },
+    {
+      "file": "lune.png",
+      "subject": "Lune",
+      "source_page": "https://www.expedition33.com/overview/characters",
+      "image_url": "https://static.wixstatic.com/media/98aef2_c45760e2af5345ef9d127f15bd45e8dc~mv2.png",
+      "kind": "official character portrait",
+      "mime_type": "image/png",
+      "bytes": 4073738,
+      "dimensions": [
+        1556,
+        1707
+      ],
+      "format": "PNG",
+      "mode": "RGBA"
+    },
+    {
+      "file": "sciel.png",
+      "subject": "Sciel",
+      "source_page": "https://www.expedition33.com/overview/characters",
+      "image_url": "https://static.wixstatic.com/media/98aef2_9fe831d1c67b4b688a5647b7cec347e4~mv2.png",
+      "kind": "official character portrait",
+      "mime_type": "image/png",
+      "bytes": 3019126,
+      "dimensions": [
+        1556,
+        1632
+      ],
+      "format": "PNG",
+      "mode": "RGBA"
+    },
+    {
+      "file": "monoco.png",
+      "subject": "Monoco",
+      "source_page": "https://www.expedition33.com/overview/characters",
+      "image_url": "https://static.wixstatic.com/media/98aef2_4ae141efaf924d668c71b5f445e2d28e~mv2.png",
+      "kind": "official character portrait",
+      "mime_type": "image/png",
+      "bytes": 3488926,
+      "dimensions": [
+        1556,
+        1632
+      ],
+      "format": "PNG",
+      "mode": "RGBA"
+    },
+    {
+      "file": "verso.png",
+      "subject": "Verso",
+      "source_page": "https://www.expedition33.com/overview/characters",
+      "image_url": "https://static.wixstatic.com/media/98aef2_e7c1f32b486d48a098ac4ba25eb6c4bc~mv2.png",
+      "kind": "official character portrait",
+      "mime_type": "image/png",
+      "bytes": 2944344,
+      "dimensions": [
+        1556,
+        1632
+      ],
+      "format": "PNG",
+      "mode": "RGBA"
+    },
+    {
+      "file": "hero-official.jpg",
+      "subject": "Official homepage wide cinematic scene",
+      "source_page": "https://www.expedition33.com/",
+      "image_url": "https://static.wixstatic.com/media/52610a_616db57d1b224cf6a448ee70ac849708~mv2.jpg",
+      "kind": "official widescreen scene",
+      "mime_type": "image/jpeg",
+      "bytes": 405799,
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "format": "JPEG",
+      "mode": "RGB"
+    },
+    {
+      "file": "battlefield-rosace.jpg",
+      "subject": "Battlefield Rosace",
+      "source_page": "https://www.expedition33.com/",
+      "image_url": "https://static.wixstatic.com/media/52610a_cfe7e5771be343ac87e9e6e11b55e140~mv2.jpg",
+      "kind": "official environment screenshot",
+      "mime_type": "image/jpeg",
+      "bytes": 2826675,
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "format": "JPEG",
+      "mode": "RGB"
+    },
+    {
+      "file": "continent-map.png",
+      "subject": "The Continent — actual game map overview",
+      "source_page": "https://gmtreks.com/expedition-33/map/the-continent",
+      "image_url": "https://img.gmtreks.com/BqEzNY8vG1As7ZikXpYUPbsdsUDezhbb9U_5FePOvLo1-7pU2V83TRFU9cA-5-5skr07MCQn9vFS0RybsoVuEFH8gGvk4qOkWvVFYFp5dyc%3Ds3000",
+      "kind": "in-game map screenshot from public guide",
+      "attribution": "Carte du jeu : Sandfall Interactive / Kepler Interactive. Capture publiée par GMTreks.",
+      "reuse_info": "Publicly accessible guide image; not an official press-kit image. No open reuse license found. Preserve source credit and original map details.",
+      "integration_note": "Recommended Atlas overview. Actual screenshot includes in-game location symbols; no guide pins or inferred collectible coordinates added. Original downloaded payload is PNG despite the temporary .jpg name.",
+      "dimensions": [
+        1920,
+        2304
+      ],
+      "format": "PNG",
+      "mode": "P",
+      "bytes": 2507385,
+      "verification": "Downloaded directly without authentication; file signature and dimensions checked and image visually inspected."
+    },
+    {
+      "file": "continent-map-detail.png",
+      "subject": "The Continent — southern and central map detail",
+      "source_page": "https://www.gamerguides.com/clair-obscur-expedition-33/database/locations/exploration-areas/the-continent",
+      "image_url": "https://www.gamerguides.com/assets/media/15/347661/expedition_33_map_25k-48fd6dcf.png",
+      "kind": "in-game map image from public guide",
+      "attribution": "Carte du jeu : Sandfall Interactive / Kepler Interactive. Capture publiée par Gamer Guides.",
+      "reuse_info": "Publicly accessible image linked by View Full-size on the public guide. No open reuse license found.",
+      "integration_note": "Square detail crop; do not label as the full Continent. Contains an original in-game marker. No positions inferred.",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "bytes": 2442143,
+      "verification": "Downloaded directly without authentication; file signature and dimensions checked and image visually inspected."
+    },
+    {
+      "file": "surreal-cathedral.webp",
+      "subject": "Cathédrale suspendue et éclipse sur une mer sombre",
+      "kind": "original generated concept art",
+      "generator": "OpenAI image_gen",
+      "created": "2026-10-01",
+      "attribution": "Décor original créé pour L’Archive ; illustration générée, pas une capture du jeu.",
+      "integration_note": "Fond panoramique, complété par des fragments géométriques animés en WebGL / Three.js."
+    }
+  ],
+  "verification": "All eight images opened successfully and visually inspected; PNG portraits have alpha transparency around decorative cards; JPEG backgrounds are full 3840x2160 scenes.",
+  "recommended_hero": "hero-official.jpg",
+  "integration_note": "Use portrait PNG transparency over the site background; white visible in some image viewers is transparent. Lune has a straighter card than the other portraits. Keep subject center when CSS-cropping.",
+  "interactive_maps": [
+    {
+      "name": "Gamer Guides",
+      "url": "https://www.gamerguides.com/clair-obscur-expedition-33/maps/the-continent",
+      "verification": "Page successfully opened and title, search and category filters verified on 2026-09-30."
+    },
+    {
+      "name": "MapGenie",
+      "url": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
+      "verification": "URL confirmed by MapGenie public announcements; direct crawler access blocked by robots.txt, so page interaction was not verified."
+    },
+    {
+      "name": "GMTreks",
+      "url": "https://gmtreks.com/expedition-33/map/the-continent",
+      "verification": "Public page successfully opened; map title, search and category filters verified on 2026-09-30."
+    }
+  ]
+}

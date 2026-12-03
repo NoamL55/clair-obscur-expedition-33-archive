@@ -1,0 +1,15 @@
+CREATE TABLE IF NOT EXISTS archive_catalog_metadata (
+    id TINYINT UNSIGNED NOT NULL PRIMARY KEY,
+    payload LONGTEXT NOT NULL,
+    updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS archive_catalog_entries (
+    collection VARCHAR(32) CHARACTER SET ascii COLLATE ascii_bin NOT NULL,
+    id VARCHAR(80) CHARACTER SET ascii COLLATE ascii_bin NOT NULL,
+    sort_order INT UNSIGNED NOT NULL,
+    payload LONGTEXT NOT NULL,
+    updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    PRIMARY KEY (collection, id),
+    KEY archive_catalog_order (collection, sort_order)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

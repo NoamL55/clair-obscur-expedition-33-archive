@@ -1,0 +1,58 @@
+{
+  "contributor": "jardin_bota_geek",
+  "document": "/documents/jardin-bota-geek-knautia.pdf",
+  "notice": "Sélection botanique créditée à jardin_bota_geek à la demande du propriétaire du site. Photographies extraites du document fourni ; auteurs photographiques individuels non précisés. Références botaniques conservées par fiche.",
+  "images": [
+    "/images/flowers/macedonica.jpeg",
+    "/images/flowers/thunder-lightning.jpeg",
+    "/images/flowers/mars-midget.jpeg",
+    "/images/flowers/red-knight.jpeg",
+    "/images/flowers/melton-pastels.jpeg",
+    "/images/flowers/arvensis.jpeg",
+    "/images/flowers/integrifolia.jpeg",
+    "/images/flowers/longifolia.jpeg",
+    "/images/flowers/dipsacifolia.jpeg",
+    "/images/flowers/drymeja.jpeg"
+  ],
+  "socials": [
+    {
+      "platform": "Twitch",
+      "url": "https://www.twitch.tv/jardin_bota_geek",
+      "associationStatus": "confirmed-by-contributor",
+      "evidenceUrl": "https://allpick.tv/channel/twitch/jardin_bota_geek",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "platform": "TikTok",
+      "url": "https://www.tiktok.com/@jardin_bota_geek",
+      "associationStatus": "confirmed-by-contributor",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/@Jardin_bota_geek",
+      "associationStatus": "confirmed-by-contributor",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "gameComparisons": [
+    {
+      "name": "Rose",
+      "status": "visible in-game rose",
+      "image": "/images/flowers/rose-game.webp",
+      "source": "https://respawn.media/gaming/v46dq-clair-obscur-expedition-33-kto-ozvuchit-liubimykh-geroev-v-dubliazhe-gamesvoice"
+    },
+    {
+      "name": "Gommage petals",
+      "status": "orchid interpretation by jardin_bota_geek",
+      "image": "/images/flowers/petals-game.jpg",
+      "source": "https://www.qualbert.com/reviews/clair-obscur-expedition-33-review-playstation-5/"
+    },
+    {
+      "name": "Lumiere flower market",
+      "status": "gerbera interpretation by jardin_bota_geek; individual flower not clearly visible",
+      "image": "/images/flowers/gerbera-game.jpg",
+      "source": "https://www.supersoluce.com/soluce/clair-obscur-expedition-33/prologue-lumiere"
+    }
+  ]
+}

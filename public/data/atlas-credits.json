@@ -1,0 +1,1597 @@
+[
+  {
+    "file": "/images/continent-map.webp",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/BqEzNY8vG1As7ZikXpYUPbsdsUDezhbb9U_5FePOvLo1-7pU2V83TRFU9cA-5-5skr07MCQn9vFS0RybsoVuEFH8gGvk4qOkWvVFYFp5dyc=s0",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive",
+    "kind": "game-world-map"
+  },
+  {
+    "file": "/images/atlas/the-continent-marking-break.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/paG5i5PnPfcH9vvAmrip7CM4akQIck930MnXusnl0UzexEGUqTVHLwob-YrTdVn5xR-SNcXqOHraWLF-A4NqmkulXl3lMq49CXCS9hxoOVi7gf0w",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-charging-weakness.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/hOFKI2FpcPgTXHmxiaESKCSkxRSoirVeZ8Z2qc-SOpR6df3Zkfls1yyatc8EeMCU9oR2t1QPFyVpFrxW8KCdgdjaKDOumueyd75rSCOTezl8MU0",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-first-offensive.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/W99JYZTL7ZAE0NJtrnWVzUJ-dqCWqG7f-_0m2WjKAcyhDnOj1Ed9HDvux_gsuaPaeIMr80urnO7myWye82Hmz_i6moiQjd9w51As7Z4YI2WGZiC3",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-accelerating-last-stand.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/nJTWcMcIHxAL6LldBrT_jxC578Y19ICQDGfMEvbVwygityCvziHoO-WP9IPRta2akUPN9pzq48S95cAxUOazo5HfwgGIQK5Ayz8VuZ2RO8nURmer",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-empowering-break.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/FhZGO-wJRHhVL3raWVzidJOdT3FQ3Ky1S5W7JOsXStjc4boP-yXWThsuwEEdc_HIy3Q_tp01N6xkee89nEOW5ZMrCOyAW5-Q847881SbnmJCmHHy",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-critical-vulnerability.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/u5HZQmec2t-jmmJvaXolg2It6RX7PHCeFGtVtfn8t74Nmm4u6Qit683YX0bI6gWrBGZvK-OSuPLuo309mg3xcvjG1DjBIH5Xgiu_ad21VIxWIYZD",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-death-bomb.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/g8pjSYI80kEvK2bMnd72ZNNJEqyL3sg23WU9a4-DHK28jQajFXU9bTcXGcus_jM6-u2Sn9vPx4gjkFrdPdbE9BvEhHw-yIzQyEbHTtAn-i7O_u91zA",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-teamwork.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/hol44FbcZ8MKXVrQKSd1I8VW0JnFoZBM8NMC0WqOvaWz6_TWClnaWW0G9nN4027az2IaniTWRoum3dMvv4TjOmtmKLbrKLwtCw478EmFI2-45wde",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-powerful-shield.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/ZmqEi_wclctxxXIhXF7iCI3rr5TqWjeiWcuOn1f2PvlOnvd3aMNQWqZIVQnD678fUx0OiC3mS0e3hXdnJzbrYfuw_z3lEMLi7ECQ7y0Xw74CyGrl",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-charging-mark.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/QZtdya1RryfAgUUs3OVyKTa0GW0nV0aHFbkhHwAZPkAEokOEU9w_e2y6u-NW5msaBfs-NBKvowAaB5Fl63xf4u9kBzhCgihKe1sLJCAVCceSqeL_",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-draining-cleanse.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/_DsBzL-zpL8xoA3dgx955TiiqQsZ7JFzYhS_QUwQ3CgCWDxBh0pCGg-ktDNd-bVzldLf5L0EkN2hXohqt22oiRtUkggdjsdcLHDzF6KOGIoKzSGcEg",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-anti-freeze.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/Efe_4L3O3QeZ-xDOgTqeNCDZmnBT5fD_6cJs9VlUPgruBCE3bH2qRtlOeii4XcFCUjf6QlguuPXv2ojmQrWzrri86vZ3UzQoTVPi02FNsaE-w6BR",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-survivor.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/28Wjqt6Quf5_BT6F6Tx9x1X3enQDSh27GgZTCb8I4gJmXezraIubruLoCmef9FlJSmX-H7aCM0YZ1uKMRB7CofxPc4WmGPz5X9OKNpbNj_S3pWo",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-in-medias-res.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/qcFmjlCj15lN3qP46E6qxDTy-DCmptrl2-eMqY_whdo__eOZaePuF14mA0DVIvELXfwK6uJK7caqUsFkHKP9GX-zOt89g9ac2TEMDPlhclsfFLQ",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-empowering-last-stand.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/htGH8SvHPxe84uvq74rAlGhWWWzl1konKpQ-10u2zvZjEsixRlAkTszFAJfRFKRDWGsJIMCh3Y_KGeVOiL7-CtZ_FYMnqqLCS99u4e8WFD-gPxP5wA",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-sos-rush.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/gNtE_iSORDIZLVBSdsQ4ZId_8WVYFPvfGRPhJtDVxA8dTfOdTiwZr2scy2_xKAD8xykZZLqw6dbLS6VVby3lWhZCiiAb3A3cBuaeuugRi8He68E7ig",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-breaking-death.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/9u7JC_5uDkjC7szRwAbo588AVBs_TokOsv3uAc02kZrRK43ROITdx6JTieWSoCup_OeXM9OlFvk63Vr4ZwffZPOl5-4j14Fxp1GCswoIsPbuceyH",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-fueling-break.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/Zd4_T0FXESWjigIXQj-i9BmeMmx4bmCJ0v8s9lYDRdE2XOUjjkAIHqVCSkIreVj5bovjezhTzmccWIVYVp_ITR7NQDMB6jjJv56O5curCYgGPkd7",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-breaking-slow.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/ZWJZrodSuIM-sPSc4TZ4rFHBVLFcJNmWsv198QaUZ1MrS3f2ReW5kmhiyE2KLo2NXg48q4-sdPvXeZmPIQ4GrpFI4ev6GzzOywgg4pHletxG3gxB",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-anti-burn.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/QDOsgjqrJkojzlUBif0RIHLgH3ewSJS9n42-mA3YqxVn2gLaUMNgB2KmDEEh3QYhNObh4gmFQfy0ae70-1UnGEPA32sV6sFKgGaqeBcd5QujsLM",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-burning-shots.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/DTjBiawCxuefTgpto9vk8Llau4S8U6ifz3Ns5v_2kuhYDkmCy_MC00CGq733Hs784-rdl49d0V9aicS9ftmBgS_Z3lP85igzoVYADYkkZVerecQw",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-shared-care.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/sxw_SXsazXrF1gpZ5WyP_Mhp7Twsr4kBHPHYo51rorle0GsciB5Q35RjgS33PQAuqTERhrVtQR7ACxVxayf1zNERr7ci_diJHEU1hl_LMg5TNrc",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-solidifying.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/fLd6olJAyUf3zHUPud3bbBqvChFTc49rs1W9eWyJPzgVLJfnetMHCupvELTYNKWhIVxOF-WZOY9qnXJcuACu-KeOOL1u4WocOGrsMvmVsNl8gthZHg",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-last-stand-critical.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/NSh6Gy7eKMG_VMfBnaiRZ0RvGBjjWkjEqiWaL2z4DM3dbTZ5wHRKBiBIDgvhzwvl8y2-T91Jqe1oRgdnR9vVl9TSGjSAmMzumVDlCfTegFPwv_yX",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-charging-critical.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/dL7lrV9c3a_HoPBWnWUYO1HCtxgjUMzr-3xPmpT8_LXyThLFpWkOierUqz-I_3uAmNrrppxk89Qx_298SnOTGEE6BUqjtHHG5KbNyUOcN_nSxuTO",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-accelerating-tint.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/k5Nd9NtGdmvPdFNT4o_vU825c9BxeFURXeEIjKC0FELQukBy2ADm3X39pMNPKmouMbK7OLVesWJ6qJouC68fo8G4TUh8OrRc1VM-mBmagH-tR5E",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-greater-rush.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/hdvAh6kjRkckD46p17AJ8cd5hfdNa5AFPgvqroTJTdPvc92nE03varFDEeelr9ORliWnkAx2kIv9-V2x64gbpcYORWsVQxb3GpLtupRbT0gP_AgB",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-shell-on-rush.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/08w2mMWiBlP51nYGXbvZquzRs37MKp-87i0WWhGA61oBdBnj7aPVecRzHhtkihpXKT64nsgVAzKqJO654mw9E9TfWSAUQl8xZoOp8hTtyjhBRhfh",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-dead-energy-i.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/EXDoYDntI4dKDudMAYjIhO-PxvdthXo_iNiytSvY4dnPq4UDYwEy8sCI_fYmJS02Nx5pg9lO5t99SEizgecJFY6iHnUl0yfzT8h7X-3d1nDTDGU",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-longer-burn.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/eZpjGotRa5OvNZ9pyvDyXyfmSY3-dWEzuc3g-3ZM133VCCZGm1rbsXdF5dOKM08ujZvi5Hjht05Js3Cowk7hglYzPyt9aXfv20bQzgALCQHfktA",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-protecting-attack.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/UNyAXfISd14_K2mTL3ykGhtMjg2c03QXre-TtDPfNjL2R_75QeEQfRP8M9aZ5T67w3-VI7EGr4ba1VZMfv-hi9ynt3X2-XhL7PZOO6TNG7cc4TWbLA",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-energising-death.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/S7kpF9K6BKKV7G_du8mFjiQOZKmP_45F3Q9B0fmdnFeLDoTQq-ISALlc_2_rr7WAw1j2_0VGoksfc4fQsLLG3EgaRMEZznuANk4wezi00hha2pxbMw",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-sniper.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/knh6L-6b_J4iU6d6QPqCAj_0ml3jzUip-QTgm3lSN0dpKv7CczhgpiEycfILiaoLG-0u2QpF0E9xSIfOCe4zBQO_6tbUeKhlntr1L_BMHP4yxXha",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-quick-break.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/_E12E66MAibSXckE34_CJmzZAVFqatLiJPzAYEd2AtX4cTIh20mjDoIhh-f_tbaCMNLXIDAfoJTwPXjwwxELiO2DpEpWhG0pb9sH-W66uE14phjR",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-greater-slow.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/QvwtNSTR8fNe4U-tU504fjt06RqjMVrGa1IOfjsxbEtvVPfadfEvSCLClYz9eNet-NgQA7UIb9IMrqD5JOmlhYIDMHfbcYYeK3gMwMheB1psN2w",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-energy-master.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/k8elB2V1EHttnR6qynYUgYhxVub7SjVnsdqeUB7IimvbylOHnOKuZOUbBztXLgYphea2th9Utp4LcwKb2ETVMj8jxNrd1-46kfGxe1s4JL9uEB3axQ",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-energising-gradient.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/uaq9h0Bqooobmj1TdYqPxqANa4K8U0bjh9JDEsvQQo8RD7ZHz-dAbdpLHVr63fN-_F3ojwXIB42Dyfud8s2g0LkfogyMWfCvvQKHFjsHDLJvhTk6",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-critical-stun.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/Mgf62GcunWThGn8MJj9gabB9gfuGlotjQm0E8yzRIgp23wlZTyaKX-zqyCm4lSVt2vbliWRNQX1wnGraXjLDvlsAsnjD2Pc5HxHHUUu6JUewmoxM",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-warming-up.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/8fxgjOaMNYiTNMrojAe_FT_D4BfmPpDuTF2jc1WnGrAdm3teOxgYEEHtZf-FNJg8XMwbpJTAMg0fWfFjQZsgNmiJ3xb5SRD1CtGL_1OEs2ThatZLfw",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-healing-boon.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/Ij926sQLPWOAPH0O-XTyHhFcgKzYqptL7Em5srX4f-3S4WCfEW1yNb8KtT3oQfjK4nLS40k2_ald28au9ePaCKmMb_KjVGHgsgkvGIW0OJ2MgLg",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-shielding-death.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/UyaH72d4HaHJ2_R0VeG5o6nwLyTrzT10NtpMM4N9rOjLUMjqzJetRq3h5d9dBEoK05Hibjh3e8G7tHiNFabf6bfkko2FPJ2HPZeFd8ATsLsJSLc",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-accelerating-heal.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/loJ4pgfn8894yQnl4YB7bCPmtszwo3hbtXDq1PL0OQLyxgw3iz7lkp0SV9L1LGSZBojb7U5D2Sz8EkVLSnNYRAKmpZ8cZWwSQJGLBRf6hVYKhuE5",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-charging-tint.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/2HSZyJMI_6q2be-rIQWfzPm5e2verFpWENrNRXweMS9FInS72Zu956LciMV_cz-lcSCz2l-zrFIpgKJKuNhrByWMG_NVtDId_CboqDyz8IODnwIQ",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-effective-support.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/XN3XiDlRozW8LZ1PP8LXwUazfZ6w8LAJw_iOOnPbbyEw0KKRZvGrxYKmlH8aCVugd73aeID2hY7BzEa_44YbSz8y3KAluwZMh7zrWEf2KeP1Z0qC",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-beneficial-contamination.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/zqoDEIwhn67S2VQbbUQwIirEfXmEWC4AhwJ3kqVW-oJls9n0jkPpWFRmcyBTliwRddR8Hed-QLGYP5HS2X6kUEE4Awy8RjSDQfUaY89jQlfCPf0",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-exhausting-power.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/apoi3do-H62YKpbTgnHjkQ2uPoNDTBMC5u-7TyhvOdzSFlMVwJ08dOKvV2CUOYZv6hLPxR1ZWavIaaGrAx3-yQ0-eQ4wz3XZsXn6Lpa3CNByURmQ",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-clea-s-life.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/CRScBUWNqn9bmaYgty4VRPZ9pM4PW2Lb1ytLEBFfy58AW_Npxa8ykD7uVHiReDpwhDeSsb4vY2nQU33-Szr3HtbaHvWoyKFO1JCDr7AcrWCD_zge",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-charging-counter.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/0f3wUV2kiIwtU05k965ab5jG3F6wNFa75IRFQU-OlnYszqY30ehIWsyVOkRHhiTja5l42GhKOHNIDCG9ZPsDHizxZdgYt20WENxGEphULn1s7lp3",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-energising-stun.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/uFHXYjeWoccAcheXDkeOWqVqnVP8i7wshJTnNcKksEcmJOq9fNr0VeX_EuSD2ey5WJDbHvz433YPh5ECj6bT8kE0_PRX0AvuAHj4CLDCRqAU1RX8",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-shielding-tint.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/GRsW6UqbPTacp7wIealDnyoq4Be7n0ACHPvy-TpBT4db1wRHsbLe4ZsMKsQ8syzYtxv6JAXkuGxZq5Y-nrc6JrjCvywCc_yUgob02RHpZpD8a8Kg",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-recovery.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/BmJwS5JgDSQftTr_tvVGh9kMePFjHB3HN6nlxpVzRVptsvIjVoy7FquD7OdpPu4XLrJU6fF1xkU-JMxMgC8aqBLx5ePw3IzbxFz10-ArAwiJDH8",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-energising-shell.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/YThiXosAZHvUYW32DsHQdiAA_w6nszGqfT7jcaUyAuYwOvJ44t9UisvL3eJ-tlLJ3-hvH7BKdLXY93yCQP8XaDa6uSQYqkqk--PA6ZQLFJ63Eqik",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-protecting-tint.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/xqaf64AvbMKoe-gj9XwJfPk8pKMypeWb6Ud8dpoayATCh1iukJpgteooajnNQBctlBNPvCeeGNxOnTApqLBtuOqDNYdxMvQd6xiIT8lN49_WvekM",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-slowing-break.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/zTQm2dmZ3JwRGoL5e2-HfvzVtQOVFXxWsLvS8DKfj4UfyjjmKAI1Kp7XyNLaU6IBTpOrjpiXZfmGPJ38gY4hqhn2GFP6HCHUrHAtm30y3XFaufhi",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-burning-death.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/q3G9B-bLlUMa9GCPoB6ZrKcJVlVxcK92DW4dL26JB76nddKMOqXCtlOfBcIfNqWMagp2iYmDdlhLR5cxL5rkY4teltkU3oq6dluhvUT0OUnyjro-",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-anti-blight.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/e5u9x1I1VJbUsxbu0xLEzmQ34aB6t6Mn2HLK5YMf05XmexnhImO83h4OPTd8Xye7y025fGXB5QSteKtdXlhyrBhDDHcAwTAXFZ_4ZSyi1vtqrp8",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-healing-parry.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/aNAj1xJ5lEUSXwsi837X2XA7C5VEfzv-Yv90l7Xdt-nYrhQlVrfS9ywnSuLSQP1PNXyQp-TF4qvJr9Ur6uLWBebuw-J90XzgwVqDdUFZgpDmtbrbMg",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-energising-heal.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/tfvKkBR0lBNroarraeMaWXZpMU_PihPP_FtDtQ73BeSktl4ayeXmk_KwW77JwHw55RiedZY6PiM6OCQFJC5PGv6j2iwttDKqvrmEjh7pQDPPxA9C",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-base-shield.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/oic_PVFThGZnFDM7zYMRSSaEa8vXv851zJqNEJwquq11BwGXDegARvUkHAP8t0R0XwZ5LBoH4gaaxpWWp3TtQmdRS1SFPpum_yxlx4X3i2QS3I7O",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-auto-death.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/qxrE4q0DUaMQ4gk1bNfbtUQ4apxYNrgzdCNkri5j7A1Vu1NGT0e1snQCpnkXkUQhhEr8vWbpNavIWwHyAYhrlaXEUV9bp8kLZcqdXil5Vv0PZws",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-solo-fighter.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/cHUpwDNHvfG6EvDm9hi49Q34xsLG8Guiyh3qucY_jYuqXYg_mlEkCEWuJkzBXLY_QlCzFoLPV7zRmOmSvxfPaKfuB2e7beE5jHGhUCXLSQtD3ZLZ",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-auto-powerful.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/QfAqqfGVXMUUgP-lXuVlIpUxSGSiVo4erwG2DCE__ZceQJFGHeQ2lLY2jm7WUz-fJ1RD_bwHVVX9Ftd3PFXUwIZeZxGs-PmyfNM0PnmAC-1TsHo",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-burning-break.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/qCElQmD_zHmp6tgrABveLEJSuZDYy9zTpT2cQ54Uq7-B0Rsv2ZB_JA6QWXVPoWXrsFUjn9sDXultD_wPUiYbZS2LlqziKoK6bw_AUX8cBE-wfSx5cQ",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-energising-start-i.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/Nn93-ZdeQQor10_nvv8G-P6iiitNLBv914mEKD4oT7G31J1rcror4horV5C-vhkqChLmQQbkTSglXaYFsvRG8GF6Bd1iT3K4qp4xbhumxGWFTP8",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-break-specialist.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/zUGBxvkAV6SgL97hvhd55Jd2gZPLtNjUFwHBgGITPe73YsqRoPXlka14HdNG9QbRhrly4R0Kb3zfItPIOlUJXlqO4xg88XzbNR-BylHHxE0XdTJq",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-accelerating-shots.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/qRB_gMTySyaLCgUBkwGv6bMwbJv8tKxR-QZa9YRrcOIsipy3eqYjqZ_6OqaR9F1tdqCaIgv8vfLAwssdXHh6rLuX2_S86ABcodELxzj7gEmko5n2dg",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-exposing-break.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/mhAjFcNBARrler2X2KOejwqlDgOmY7ZRN2rE4-MII79jxRv2Fk3A1cQh0gKGFTCzOqI1q_-F1ICPcLU66BH-q6fWhWCn3E3cK-YOyjKgPytA-7M",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-charging-attack.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/RR87vSUC0um2Wg8JZwJjl7-zCQ9OKMsCfjmlVipeTalc-mkG-ZvTYmNWIiuC47RIT0foNznOC3pDrrspjLcRlAosdDW-6_kDknvqttlD1pr5s3E",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-critical-break.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/LBV80GUFUWbnsUuX386SEgTCrytrQ30klKTHh94LRguL9foaIaPqvr36QvU0HFxXp2giLmLqu3PX1DvkHGm5LVpVW6Baf96QD_GdcF90tXXIX7sKPA",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-protecting-last-stand.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/z__0l2S68256QUEIlhBNy00pAEYz6pLjwIVUD7UDBEQEtSNO4Qk-5jaFrSVQhVuCqDjc2f7bdbhEZEWFkyEXoSjWf6RrZgp4dWug8bl2whiJg09H7A",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-longer-rush.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/UCIHF7GEvH0BdmwG6Lv9sp4uzT-GUJBcXIjV2S6au5rVmPkaiG6p2ZDYY3TfxLuWsmigXYviPTERNrMwUm0JG6E26Pw334W8Vr83RAYzzUObNBE",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-burn-affinity.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/jNkK5EBpM8hfNQlBOwGGOI_VeDCeUXcfoim4Pf6PS2VAU_8Y-94ELJRDGgt1GxsoiFWUc57i_aGLDCKhUMepEtBiwZ39hDTTczOVhqMnudmkS7I29A",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-powerful-revive.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/4My4yZ3_vsaekV3P1degNSyJ-51hjkFPoYObuMxT8aXnDaZLKafDGr8JL9STFX7Vv9xPH6hq5UsyyLmaKXbG_KRytxzLvGDPCYLEKJ16R9M6jdPsrg",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-energising-revive.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/41juazrXWksZ7meqyO_55tpW6S71pKq7yHc3bNTRAG3kG85tun2vcgZaoe1e4YE6rGbbvqV9JKto4HYOM6pa2EYCwlf5SXYcsNNqaDjwZFXl4v1xrA",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-energising-attack-i.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/M2kw3zqr3fbI55OMyYCLMrZFy25DNZLWmlJIkSGI60hoew0EWBAC3-5grOcoNvdNXR-KenBljh8n3KTdhhWJ7YtDHQa1r_GDjQbrmdc-t7ZPMgnT",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-charging-burn.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/GWwwM8xlGNIlNs4A2IJp3_s37CYGiLMF9qKmTuD2jEiNfuN4Dt3TFLrTJXd7k0KKAYjBGIvNWCRaR_KWaQWGeMIdYX-VoWzRdFmFQmWCr4qPaX72",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-protecting-heal.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/emLVBUp34gwhkJSwtOt3xiH3vyt7_9ktTVGcQNHi-PzMSOH4Iv3Z5sf6cO8DeeF4GajlRQM4eQ5oxljnliVFajnEeo3HB9J8rIEMmsMM5buHFt9m",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-gradient-break.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/xke9I297TGf-eUoDQGq_lu8N3s5-xnWQtNRNrNfJxpiBDcn8A2d1-iEhgcGu9v0koRMFK8CIBU-ciRh2g6G3y65IrLnOBG8QfqthKIGLumsg1nFFcQ",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-powerful-mark.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/titGCMiSMj02-H1d-KS4YE0T4zxK6_J0A1BtnEtmkTFo0n6LElqC0ajo9w0-uwNl3aPZ-5qC59K4Uv-bphGk9_OOYSjGqx2X8f6aQKxz9S0_vClD",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-tainted.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/K8MJATN6Qf6gU_jm2vDmjxK_4asVrxNdV0I5jwkltwTzz9-7FR_I4tL6iDcZ5Q_aeqNfvlYbm7HhedDSzDGiRDf3ShzBQLKyveiZXsZKTHvrfT6W",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-empowering-dodge.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/AQTA11jilQ-OGSRajHyNMben8aVkvfCB9YAXZFPykQ3uDB1o3wd_GxR-XGIboxuk9ywwdrgAjSzPobd1XNigi4VVdozcSy62zTF9ESiEH78-xBtq",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-powerful-heal.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/7ubnLvEmYmF02zI_M1jd8qLPfkbbo59I6fwYn-Tg0m1m5m5aOGGo3yYKxlgSSW7KepeL67hJ0iO9gPNTEtLnnM3cIhaJ-SWcASm8baQQ4Js9JPxa",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-burning-death.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/ww8TB5t3nKlB2qr5lOTyZ0o2nUp5Lz_W-LJolHP_Jdy1FHo5ryS3fspdencl-5MHDHSYMygv5vZmTFH9AoibpJMADjlLN5MJhuoEgt1PLQAFgxkA",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-energising-shots.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/B5U9Hh5tnaH6jjcZIzX3fMwTegIBBFUNHCAWwgKAjplyuI2k_SsnPvvj5QQvTPxOQRo9K12YMr3yt6Kvqn0SJmG0uEz8jbqXqBhXHUA1w6B1mMLk",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-breaking-burn.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/a4RsEKO1NCY7bflWkfKxOr-O2GSJ0MNnqfAJfzQIdlo8ZuQZNkNzEuR9k8W3npPaFUul-b-FC62zPE8i-5-uw3tu5tAKT2EYJ5B009PidyeX2_1J",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-cheater.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/z3B36tSdjXYh8lsXQbzvj_5kblrLpmV-eMEE-JH-JmHTehhaKZfnATmj5EWjBsqkyPcFfLqV1_IoiCHJHWCdkOi8PPNUPHEmqqxxjYDS2yXzygAC",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-energising-burn.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/qscvmVSWZKhUaQgRHiLJ72JvQmn1uvYPRSEWPxK2dU84bsAv-fp4Wki6nFo_eQP8MOP02FcwgMj0SIzkb0ClneNpJ3fvmHCjrhvJThmOb6YJqL3F",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-continent-gradient-breaker.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/_Jnb1GQVetnj9MSFjqrnRSJwPitXs80K4Tf-hDplf7v3P1P5Dtt-mgUDlen93zRAK0JjkyMGcTP_xg0wkrXYyFFkIRktXsj7bInH8QB_k96bFiR1lw",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/map-spring-meadows.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/spring-meadows",
+    "assetUrl": "https://img.gmtreks.com/n_VRW-Q0a9DgnEnxYuUH_8hx3blLp9_kgCahONTsWfXAscFUB4vj7dKvUKVXtOW6vBzhzV1_ZsB5WxyFy69EwZrr6LL_QyxTnD_CAKwJJxQY=s0",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive",
+    "kind": "community-area-map"
+  },
+  {
+    "file": "/images/atlas/spring-meadows-cleansing-tint.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/spring-meadows",
+    "assetUrl": "https://img.gmtreks.com/8Bv0MI_Tged5FFmbWlIqbZOZgysqH55mK0LiYEw1jkEP5ljOKBIVbrmW3Dwyt8UM4vsyX6p6Yy3th2fid52ETrqkpxhahW7FLKT4qcvUYCqqlI9R",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/spring-meadows-critical-burn.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/spring-meadows",
+    "assetUrl": "https://img.gmtreks.com/fxiIHEFmmZMUe03UbfCKYo3x8sp6E69vXoULkbPrGXyTJfRde-nXV7yY49rvuY99LTQcWyMdfm0RPyRBaZHxSbIVdftuEyzE0Pbz4Uuv59Vdo5p_PQ",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/spring-meadows-dead-energy-ii.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/spring-meadows",
+    "assetUrl": "https://img.gmtreks.com/9DTdFY0mvOV5JBYe4dL80EIp_BG4JtXNAGZMDY30rjo6Dx3m5Q2HOhJKjlI-uPh4K3n73_Gj43zXCA-N_ONj8Apii071YWdznpyyF7soYxCvhWjN",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/spring-meadows-augmented-attack.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/spring-meadows",
+    "assetUrl": "https://img.gmtreks.com/8TkGLPAX70yc3xRb5l_XtrM8iKeTxTgSOshCdoU4YXkGcJG0fHpul8NGUBFx6HIaLivAcosvBt8_4DWF9VOQE34zRQ9Hnw6LcFv6hR2RQx4Ix4I",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/spring-meadows-dodger.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/spring-meadows",
+    "assetUrl": "https://img.gmtreks.com/ZaiIfjMHTzvU16IvTtX-s5qb-xGRIjPidaV-F2oLTm2qNJYATE-O8r5vmart3vV3CFYx2lMrRjAbvhpVD8kERF4Kbr0SGDDOnKp2mhbDCioKj4Apig",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/spring-meadows-burning-shots.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/spring-meadows",
+    "assetUrl": "https://img.gmtreks.com/wW9ny4rWCgSaY1LaEguXPNcb8ScCtCIAdclOAOIQekoPrxqtP3rmUk_9O6BMirwdMyV4Y4hxvotnnzwPlJFuteToXNcPvSGI-RKUgWpNcJU1qfg",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/spring-meadows-empowering-attack.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/spring-meadows",
+    "assetUrl": "https://img.gmtreks.com/xcHlpC-bD7nZynD_oGWPnRItt7QfFLyMf4TIPqn_BLz3I0hITf7MgEcUEELuXTGzU0dAjIIpkh4UJZP8HD0oDi3m1PfiCpGefqEDFt3Y0YCWdB38",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/map-flying-waters.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-waters",
+    "assetUrl": "https://img.gmtreks.com/prpSVViQXlAqluU-jhCvy0Ud0zJal88ZRWCaSID785NahIMMnw2xSIVnjioIJ0qZFKnW-ouBl7e-q02c37IV_jlLUBbT1AyN-URg8hBvrICv=s0",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive",
+    "kind": "community-area-map"
+  },
+  {
+    "file": "/images/atlas/flying-waters-staggering-attack.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-waters",
+    "assetUrl": "https://img.gmtreks.com/K83J4c7XFtDfDaNSA9wf2C1wDAO_EWD6sVtGCvpr23e9E7GVCr0EBM3dGn6agl1au8RoWMIFRidU6r3RQsfn8kciVmz8ixL8rhkkmeD00mTYA-8",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/flying-waters-sos-shell.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-waters",
+    "assetUrl": "https://img.gmtreks.com/tadD2HpWx9TIYS46pCz00FgqIX5tESb7SQs3extgkupqRJI7da1tcG4JL2kZt2RJfPP_sK27zDQ3gGGR6OD5M2Vwk17BHgjMO8a6cBrq5h9pz4eE",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/flying-waters-versatile.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-waters",
+    "assetUrl": "https://img.gmtreks.com/IvD41LGRzVddI7AC8CRJNVw35BTwxW2SiD9ufMcHq_xeO5OjfGoytudWwnwkac-Q_kS9ytqiY-qflocLbXYyonloJh_lQpDJfP6sdMHFvbg5QwTWnQ",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/flying-waters-rewarding-mark.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-waters",
+    "assetUrl": "https://img.gmtreks.com/lDppt9Zm35BCcJnUgwSKpDXq0bGCxCeYi1Bp8ZwIuXYtHctkKA8rPrfMr6Tws9zKpTK_8FvTSlk6YV-w4WREEr0barQ3sUGY6ya_8WfxL2ijrc2q",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/flying-waters-energising-break.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-waters",
+    "assetUrl": "https://img.gmtreks.com/O_Tn5ZWA8_ztgixwZdUYFzP69SVmW7nFyjOO6l_1wjleUYt7YtbtwOWX_El69Huf7aHa7pGbvg4daji01DCDGYNXeI6AEKk5uGND-gPxlLEMDhLS",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/flying-waters-augmented-aim.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-waters",
+    "assetUrl": "https://img.gmtreks.com/eqTRQVN6pfNSKdQIOjWvT9cnuB8GovvZOMAx5wRP6lse_JXT4_1FYbcyxeO8C1jKH-OeMfRfJ3Vw_-K4nllOdT3k74JqsTJNKcSz0OGdAzlqvsg",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/flying-waters-marking-shots.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-waters",
+    "assetUrl": "https://img.gmtreks.com/M8T9bcvsUJUMv3qbX_W4BjCjwNNG2ZItMjU0j9e5Vm0B7ITq-rRGs8FumS3St1mZYLSXePJq0jxt8842OfV_FEpmyqhzDIA_urFcvpGpUHx9zDZ0tA",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/flying-waters-augmented-counter-i.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-waters",
+    "assetUrl": "https://img.gmtreks.com/Y116a3IPFi3G7skZAysBJ6BDFD2EDw2vHSS_APHJIp_pjbo6YQg6P_oNTm54qrJXI09nZ1o8oRVryBeqX20eyN3doAuIoCgIJXr1w5K8dUwWsiFt",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/map-ancient-sanctuary.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/ancient-sanctuary",
+    "assetUrl": "https://img.gmtreks.com/Tvd4wNuugRSzc66Ra-ahpJ2RN3aCouN5v5Tat_uXvrTwTEATZtOzjfNQrRFAcbOyv-pLNZiN0yMdxJqAhomrIKBP99OQdROorqpUSS8GafNBdAu1faI=s0",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive",
+    "kind": "community-area-map"
+  },
+  {
+    "file": "/images/atlas/ancient-sanctuary-energising-jump.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/ancient-sanctuary",
+    "assetUrl": "https://img.gmtreks.com/aG1_IMUgJFtPGr0D3EWVXmS-lKyXBkGjP1-OkVciNdIzhhuouHSJL0CWan8Da7-f1-ZhUJ6YQBlIPyAQhM9YlZzk42t4xEMRW1RVJqbJuJEDNfv7",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/ancient-sanctuary-breaker.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/ancient-sanctuary",
+    "assetUrl": "https://img.gmtreks.com/FA8VNVn7AWdye0J6gJkY6uYTXluAWUvB2CmJeoTbUuDl90MGTXgzagvZTRiohfsLsszCUWHh1tgjZNGO2Zz0msde1wVS4mWiqGZ90MlUVrKb4s1P",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/ancient-sanctuary-attack-lifesteal.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/ancient-sanctuary",
+    "assetUrl": "https://img.gmtreks.com/Klw0I_d83S5QYZUsyE9Wr47WPMtbbzJT7sRJ_SgzhQCDbUJAq2ztcUqyeud899c61jHoRme4vJlWzVuviv1VfEwB3z5-VVaCMpI_7PDWU5urgPfo",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/ancient-sanctuary-burning-mark.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/ancient-sanctuary",
+    "assetUrl": "https://img.gmtreks.com/ezuzlUNr8nRrTh_pUQhRA8fR97I3y9rwjF9fBVpOstkt8oXxoIO4xkhGbK5viHYDnqDEsgTtdGxiD0tnvWyPcXCSPUL8wukSEqmr1tNw6otJHig",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/ancient-sanctuary-energising-start-ii.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/ancient-sanctuary",
+    "assetUrl": "https://img.gmtreks.com/WujE48a4aTSOi-QZF5UfNduc270O0f3WRWX1RJRlqbiEG9UCMYPSU1nXdbC7gZjqO-utyUU6WYske4M81uastI_8_rOXgZj7G50nEcaK_bvZx1ne",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/ancient-sanctuary-stun-boost.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/ancient-sanctuary",
+    "assetUrl": "https://img.gmtreks.com/CIL1l_HjTrNsAQ5M46oHoHb7r83ZvjWlPcQoC2QOSOpY2ZfLLmc9pJvr4IuT_9-1kWi2GvfA50U4I-nEV7EiEK2XmFupfyM3EsbZEs_IgIBkvdfe",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/map-village-of-gestral.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/village-of-gestral",
+    "assetUrl": "https://img.gmtreks.com/U0Q9w--ZPRri5GtpkFnVYyPVz3s2-H3dJ9GGuWmWV3VtvhSb-75uF7c-ePLX769PeGXt6SVNfhrCZQbHV7cgxtZP6u9Outaw8AHltP8hGKG8hQ=s0",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive",
+    "kind": "community-area-map"
+  },
+  {
+    "file": "/images/atlas/village-of-gestral-healing-mark.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/village-of-gestral",
+    "assetUrl": "https://img.gmtreks.com/6ufZ6MZMj6Lbz6TcVLXyLRovul0eJpKfhNlEwXUGkBYjT7bORdmFIaxYmxguwGlDr8IMYnX1JUDvqKWdprZKXY0qQ1LD4kKbMFlLsP8BABbofXnj",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/village-of-gestral-roulette.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/village-of-gestral",
+    "assetUrl": "https://img.gmtreks.com/IFX_WqH9Rrb9Y0VFpdcvLQB6v672cCG0QPobD8WuayBLoRcG60rM30jU2AD4-6W5elzluE__9Pky6GL4Zes7BzdbHnH5IP7N0-BTXcZme8S8Ais",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/village-of-gestral-critical-moment.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/village-of-gestral",
+    "assetUrl": "https://img.gmtreks.com/rmfkxcAfwVCAMXZFqbuT47tUaIvG3u91JGQSYHP_N7aKERdQeT0q-URQzRow_lhQTu7kGMQzkZVUTMs66TBVjlVkJfd4-dF5LETLDSg51jiMSR0",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/village-of-gestral-powerful-shots.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/village-of-gestral",
+    "assetUrl": "https://img.gmtreks.com/fmtCJuQzNcOvNVEBrNb8bMYW7Z-ElslWI2Cw748aa1JLVv1D1Hm5OG-nT7p7nYwsLd9vElq1AVKzMRV5u5wlLk2S5kv8TGF86OoOCVKc48r657GB",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/map-esquies-nest.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/esquies-nest",
+    "assetUrl": "https://img.gmtreks.com/sa9Oeb4d_swdD92iTi5Cmh92ELPvZURhMNheaxT5jGmkAk_xK6KUo9zSOARYGCzIfRgk8a5ChkmLJgMFuWXBYchhKyM4Fajm8UP1Jlb4KeteOA=s0",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive",
+    "kind": "community-area-map"
+  },
+  {
+    "file": "/images/atlas/esquies-nest-augmented-first-strike.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/esquies-nest",
+    "assetUrl": "https://img.gmtreks.com/-f8ziQCWyE3HTD2gn3aCihpvTuHXxiq7MzeX6HjD7q5d0bITyN9DXPNJMTH6RJTgMJcNGUVIdH16wBm5w7DIvdYjhm3nfoJ7Wqlb8Abhk1iT9UWU0Q",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/esquies-nest-energising-start-iii.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/esquies-nest",
+    "assetUrl": "https://img.gmtreks.com/D3BaptVjpmNTucHXXXyM0Bk1Qv_pyP4Dp44UDemiO8ULl1cOWYnlbBsqPPotgsYPGLlki84ZLjwDVguRrEKuFTfhYq2g1vQF_DWxHFdeP9nevjfIFw",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/map-stone-wave-cliffs.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs",
+    "assetUrl": "https://img.gmtreks.com/W_ctQH4N0l3RAOCDc2qmzYVT1KYd_UB1Z3AZeQkn_NV6uQ043lnfz86s-GvXj3Lp7yJ6iEpM3Z3gPGasqIV2aY44pq4e1NpZ9yB86df13uoW=s0",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive",
+    "kind": "community-area-map"
+  },
+  {
+    "file": "/images/atlas/stone-wave-cliffs-sos-power.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs",
+    "assetUrl": "https://img.gmtreks.com/ZKqwZXdI-buOGlzRmBLXRrvKPUGOFNzOpBI53QwEys1BZphS0oWNaqudZMDPTVMKEWbarij0R7N8k6ZUF2Vlf2aHFmiCigzwnxGrzUxUtBCDA2U",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/stone-wave-cliffs-confident.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs",
+    "assetUrl": "https://img.gmtreks.com/_iYnSEkOm765ROBzWHsuQWLdQTD5vHT8kbpGE0bq__5XFmK_dB_JNI3vd73vM_mbV2miodDUZVmOUpRFAphY11MMxBRl7XRcVpwKf1uE01SOQws",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/stone-wave-cliffs-energising-pain.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs",
+    "assetUrl": "https://img.gmtreks.com/srl5_OcwL5JPAxsz6GDfV2zwO1ZGQer5ELDtKUge96IYrt_vcCxxIBcyXBl5s4cm03qi6047hKYf2B3FS7aDtfp6Nb-WbIwwOvNW8Pm0dR6D6zus",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/stone-wave-cliffs-enfeebling-mark.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs",
+    "assetUrl": "https://img.gmtreks.com/ZEFGlx-RhmiNRuQNkCqPhOS6TgvxPXphv_XvvFamuoiGXCArlJUV8Cf-buxEqQS7wiVkR2mdGMie2R7qrtrrLeRu2cvGErJcg722i1_GAHepWkM",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/stone-wave-cliffs-healing-tint-energy.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs",
+    "assetUrl": "https://img.gmtreks.com/7vrzHTo_Ub7ciKe6YQgRGg3I5KuS1803Z5AWT-5fxyQTMYRI2eHZrIJWk8Y_ArDV7F4xE9ENGMhQ5NxLysjcgFA4eXbI0kBGP_NA-OIn-fLrMmuy",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/stone-wave-cliffs-breaking-counter.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs",
+    "assetUrl": "https://img.gmtreks.com/i-SAoC_hFGZmtmJ6li85dxijWyn-FGXUqGSyFLaPXlPMp_wEGT2NGfZ9yAeRwvH7W_jSG_M1brAmgNirOH-TlzC_Wqhx2KhV5ENBkkpu9EH7hW8",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/stone-wave-cliffs-defensive-mode.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs",
+    "assetUrl": "https://img.gmtreks.com/qPXOdGzvel4qksso-hfS_puf1jRnPtQYSYhVtt1rDJJt-Uz6j0KjcSkTe5vM0E42ox19a6vTM_l5yapechD9eG3TtAmliG2jJRuphZ_ydzDom1-T",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/stone-wave-cliffs-first-strike.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs",
+    "assetUrl": "https://img.gmtreks.com/GpnYjkgEWyUO-wKvHFRy6wvLWXdwl-z2MDk7mi2Z6A2MCl5Fmi9nwXAgM657QzsfRGW-QpoMrGffsPgQBgi3VFJhDVSkdGf95QVkiGLPen7FFjrU",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/stone-wave-cliffs-at-death-s-door.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs",
+    "assetUrl": "https://img.gmtreks.com/FDotBa8Q0E6o_hrsNCCKfDtvRgKVMSMwq3oQPpfGlBbE8F25tJE93zfpA8ClsfIPwblGIbt_tvad0g5lcvLJk5E65bMZsRLNVuK6DLXV-rRlBBg",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/map-forgotten-battlefield.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/forgotten-battlefield",
+    "assetUrl": "https://img.gmtreks.com/ftSqS2nrjN15660ojwrx736_LJbMFwXqHaddfwEwRCSbpFzuUGUt7_4H1ixpDB2eVwTpt-XVsVtAZDomwFYRNyFYJfwQl-C1mTdwj0ti9F-8=s0",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive",
+    "kind": "community-area-map"
+  },
+  {
+    "file": "/images/atlas/forgotten-battlefield-combo-attack-i.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/forgotten-battlefield",
+    "assetUrl": "https://img.gmtreks.com/2liscZQZN44lAXKmD8jIaRDOZr3XpBHyPIbotVajTyU_xFBaD1Fy0fXj7YHEAz2vs2Wl-UmrPmWY1nTEj5K9jCkWf9eg0xqZiBNDL6_G7IE59TEA",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/forgotten-battlefield-sweet-kill.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/forgotten-battlefield",
+    "assetUrl": "https://img.gmtreks.com/Zm87gh8kkoxnJZKJQgC6Hq9XJwcTJzZYle6ENC_IL-jBs7PNTNULWqiGaOEGzUmQ13jc0sPZnDH7uriscwNu-4pfoh8eF5S70Pwaym8vTrwvXvug",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/forgotten-battlefield-revive-tint-energy.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/forgotten-battlefield",
+    "assetUrl": "https://img.gmtreks.com/eZjWdcrY_GicVfZbdv11rY2pt010OQkkEeqsIydqapYHB5vKo_VqF9HpJuIlucb0-EnhZhCt8qQGQQbiKPorcmEC8W950F8xSBNhnfqv8CereTsT-A",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/forgotten-battlefield-longer-shell.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/forgotten-battlefield",
+    "assetUrl": "https://img.gmtreks.com/wNDDjCeuPSN4z2WKifUVcdZuyeqC5pKzPZLLSKpDPzIxBYwHlZAijWpY2QYu6w0JHso1t8J-D26BfYEEQdUxFGVcX4T8aXiJTWE20NDUxZ-5A91p",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/forgotten-battlefield-empowering-tint.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/forgotten-battlefield",
+    "assetUrl": "https://img.gmtreks.com/t_mZPR84yDyVISH3TW1g99RMiXz2NolINOCEdsgjq0_zd-melrqv2m703yctwkuIqhfhYvgov3Mq9Y2Oj0Mu0hOeGW2EpV27h0VtDxDlRCX_MZy1",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/forgotten-battlefield-energising-parry.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/forgotten-battlefield",
+    "assetUrl": "https://img.gmtreks.com/RKW3xk5Phg1RVn-w_OMkbDwrW-K6p61TTiHG7_-07EVYDJigXCZnaHV22HC3Am8IDNX1R34wG1Gm1joKC2RvyMeBEb1rCRFgs77EaiWiimILVLCq",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/map-old-lumiere.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/old-lumiere",
+    "assetUrl": "https://img.gmtreks.com/1mZaDZlw6RnQFTn1VxGJSY6PwfovOTXEansKKmbSiftUQpPAKp2pdJj1kz2YUQJ8KQP-PMVueDJq7nP5MruHJ3oNolPBBC8-GOcWwHhk_deu=s0",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive",
+    "kind": "community-area-map"
+  },
+  {
+    "file": "/images/atlas/old-lumiere-healing-death.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/old-lumiere",
+    "assetUrl": "https://img.gmtreks.com/xHYOAqFxeMwPZpSk-7OJuAfXw-Q_KQ-3qW0mssQ9zAtfHH6Yn2m87LjnYRXGPe-6PglR9Olz-KRJ3ZMaZfieyfWu-uh_11jq1ayG82lFHcte3V_h",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/old-lumiere-perilous-parry.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/old-lumiere",
+    "assetUrl": "https://img.gmtreks.com/M9lj1osOf9JIvJfmcRcaMvw2b-CDeh389TzFVIfHarDY9VI1dct7rJNArVB-qHrJzbhQvO8sDVh3J0NH74wCJm0WrA8z-yQ1qQdeZt8Un6w8jA3-",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/old-lumiere-auto-rush.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/old-lumiere",
+    "assetUrl": "https://img.gmtreks.com/x4drxDJt6ptBM_G5-WEQCKbfRsX3YLI1qEtP-92IfLuLmwEcbGpJd_vYxYgpfiOOjXuxF8GDTwsVZENx1x3DN-e6kVJ0aoispGnXSakkCDDO8QvCrw",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/old-lumiere-revive-paradox.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/old-lumiere",
+    "assetUrl": "https://img.gmtreks.com/XGPbdVPHse-SMJkT82Sg3K7Al7tvEIzLqj75aiqQzgQAwr4OHcFSHtFJxdEIT7ZZPyJX-_HXemmVaHx_Q1FZhxHCMcyg1hKlWoFKDFTYQDz-SbIF",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/map-visages.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/visages",
+    "assetUrl": "https://img.gmtreks.com/xV9WapcCYTWYaF8KkMUobWUFOHwtdvVvpknez9j2dTJulFNAJcXkWOpL3N6ZYlys3B8EYLhyUKtY_FIJne6KoIVFxT--p6sLfWxHkx9uvbue=s0",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive",
+    "kind": "community-area-map"
+  },
+  {
+    "file": "/images/atlas/visages-powered-attack.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/visages",
+    "assetUrl": "https://img.gmtreks.com/r_NuxNumoKYzAmX6TdT4uMSWZY4hezK5giQFGNAzhp74ZYmzUsU1-1ros3nopLz7LmdudgHyD0oWEjAv1-oNX2NR0cVC5CJw1AUtN09TTFpBI_qq0w",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/visages-double-burn.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/visages",
+    "assetUrl": "https://img.gmtreks.com/ednOfg0nEWJIHdZmH1sy-sdWWoND1nAS9hhUUVgoZAwDh4n5WgO1D8uPcZSmLWpy-jzeL3iYR9Gv8JyKh26nvYQxbtMwAJnCz2R94iS7D7ojPQQ",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/visages-confident-fighter.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/visages",
+    "assetUrl": "https://img.gmtreks.com/xeqbsAr3dg440hVfeFhLO1Kqv8m2tJjCUJjg8C9mrcjUL95xEUsAYFZU3Z_aTKLk2VErKS9wKlTPA__fHAIoIM-S0QvQgb4qZe8i_qogFEL_HBw",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/visages-healing-share.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/visages",
+    "assetUrl": "https://img.gmtreks.com/GQO81f_TifufSyrUQxG0SUbCt3Hck7GR2nUOLDznd2bOsOs0oOGrZp6FTJdnvPdsmAGwaRRGuOArGqAI4Fw1zUasNceXChQaDKPCMxrvPAbE7tKS3Q",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/visages-glass-canon.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/visages",
+    "assetUrl": "https://img.gmtreks.com/uIS3AJXz9WoQsx43aK5_r8C8BQ2gWAacQjCZQKA9cYvBlJZ-8KXLEQ33XozpRNj28RTGP4eGbG0m8lGNccAn4uyy2Tz4o8amUR4_R-V-zWwxkEk",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/visages-augmented-counter-ii.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/visages",
+    "assetUrl": "https://img.gmtreks.com/5_-g2a3K0RORcPuoKCT5QH7eA2bjeDlcv3s9b8HTV-E46bSpn_m0SbHus0gRybnn1USdWc4J242L8k3u0DZ7ae5xW2OFd5iN55X7es8qKOXq4vFL",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/map-sirene.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/sirene",
+    "assetUrl": "https://img.gmtreks.com/tg2uON5uWSZ5cyUA3m8tOXhgvOyA6ietN3OAu6wchvLBftfdu9dhjJbuecwFadxOM9FIY9HHakWO3u_lC3uhV-q7xQD3GN6a6bvGj-csDBc=s0",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive",
+    "kind": "community-area-map"
+  },
+  {
+    "file": "/images/atlas/sirene-auto-regen.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/sirene",
+    "assetUrl": "https://img.gmtreks.com/CqKW_ufFrYCc6hcckt8k_DvfAsViTgnCpD0NziIs94Lt-3yjUuQqWUlU_1W1AOjKKfAwjbq-SM_7u_0bQsmdBfDHRpLcputtgpXuaMSn9ufiMCdrXg",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/sirene-powerful-on-shell.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/sirene",
+    "assetUrl": "https://img.gmtreks.com/Kr0MTYC4Lgi_2lPm8Z0JF00Al8DqtKBF7AlB3H3M55FmoBcUTNjIjbPNFEnKhNCMe7u9m-kOUuwFbXTET0MCt0CZm2Ob4lyPxG1GTeEruH5B3lfI",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/sirene-protecting-death.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/sirene",
+    "assetUrl": "https://img.gmtreks.com/0WpPj1BJgKrFITLlRtHOaqRACoNaoNZDa9Gj6R0nvwAeh5_Z9dENtqA-nduuWuRuTeioHs0GXJzhm7Dg2vdHYVdalhpZz0sMYvyVSgjGc_pp500w",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/sirene-energising-turn.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/sirene",
+    "assetUrl": "https://img.gmtreks.com/yuyzNcbY90D7wo6-xcyKdvM3K5G8TQ31C3QP3tVMRrieLDYhLATq8orgWMdUtYVtyOOmzkWQHZDFmKo_MHiQgNMPvOMqJv1PcTk8hetPEm6KFHDc",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/sirene-effective-heal.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/sirene",
+    "assetUrl": "https://img.gmtreks.com/4IHsrQET7YEoM8NDfHNbVdX38PZ96j042uWmvKdakCDm9fzFjljA77c2bD2Euh4ju-2zlY-WANtClABIsjH9mTh-6EW4iUqweIKp5rKse9Z5yetB",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/sirene-healing-fire.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/sirene",
+    "assetUrl": "https://img.gmtreks.com/XWOtTdqvUhNQhZk6C0hxR0PatHxFGS_38sICIvjjGHU66xNr_H-uVQIdnhqMRn470-s4VaP25yP7ofvTvCrbk-iotKjK1ZJU3cIkyphwQWLiBoAt",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/sirene-anti-charm.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/sirene",
+    "assetUrl": "https://img.gmtreks.com/iDs-P6LPBfGXHAwrokoWj8rptrIIPlGmCBF5fhYD3lNGpeT57xpwHCwQhNpefbh_HZaIMefoR-vw-awiI7CaZkGViAcsm4Hh25TKLCdQXAgUujWz",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/sirene-shield-affinity.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/sirene",
+    "assetUrl": "https://img.gmtreks.com/y8LJarnw6cEogTj3GLB0RyxmPR8Atzu_6anH5nAvQ6QbQo17Nyjrr16IOX8QAKFhoASKadiuXLtJPqSmiPwgxUpqMBMDs0EXkJG4vLq1edDukMcl",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/sirene-greater-shell.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/sirene",
+    "assetUrl": "https://img.gmtreks.com/_DgOxthggfWwn0KcyuYyJS2hGt-r8rdLVO-pJIBzJFjRWaGXHwcL7vkXJ0R5c7VW3JN9CLZfA5ihWTGwMBTe3rQTSZmnsPQ2OEpFXMpOs3h3vwhE",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/map-the-monolith.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-monolith",
+    "assetUrl": "https://img.gmtreks.com/g_X5PAcX4XnDQtrtTtfeldlmNMkLNwthmha0i5qojH4qheDUZOl1cH4A1aXMob_xobjDOUPtWcJZCL2TzJahcw_Z1hqtxvJuai0cMM1vK40E=s0",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive",
+    "kind": "community-area-map"
+  },
+  {
+    "file": "/images/atlas/the-monolith-random-defense.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-monolith",
+    "assetUrl": "https://img.gmtreks.com/2mVhyraaTnDDyiLmxGTbo_Nw8iGSUYvcwhXzSJh9IeRSrBbGwSY3R4DfpUwaz_DpSPsnBnLpp3gdvYyoqWAPizzfVIDKfQlMt8gaOwF5WLQnAvnJAw",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-monolith-weakness-gain.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-monolith",
+    "assetUrl": "https://img.gmtreks.com/meRN8qf0jFRwSxKvG_-JxHHyXWta73wUVZPW-pF-YB_XlSfNTrvD0yM0oOtD5Ap3DV6e6_eYVWGGfeRE0c3-ki9b8FvVMi4OUEZ2AMXH_xTd3t5x",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-monolith-enfeebling-attack.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-monolith",
+    "assetUrl": "https://img.gmtreks.com/vsODIaqhw3Wuxx2uL6-zSRNzCS7tQ2dYPRuaGb0fzK9nKPEedhUYD4d4YgMvqm25jKWPbi9-9Ob1nYhND87qu65FYJw-XbuZitaasC6sn6IhAIXS",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-monolith-second-chance.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-monolith",
+    "assetUrl": "https://img.gmtreks.com/gQPD8S7FLREzI59JwTQ2_3q3RJ83f4uUlH3YAdywAQzZtZdQzYR1J8u8tc34C3jCZQj82XdhuIh9xPSMc5Q8XUfZSe_ygWtCgrsBDKEvsxAVq3W_lg",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-monolith-stay-marked.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-monolith",
+    "assetUrl": "https://img.gmtreks.com/p6A8oa2zQd3abSZbUhoHZJ10cxT3ieVky8bFWuAvyvqRvF4S4skxLxJeYCCPzxRiY_nmFvYlOxE6GETj4b6yboMoq8h6Pnd_7M5CqQRzjo2shUFd",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-monolith-breaking-attack.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-monolith",
+    "assetUrl": "https://img.gmtreks.com/kATpaaCg_bW0HE-QyDeL-WxZvPR9kXg0xHnMGmYf7eQ4_9P_HM9Zol7R4RZec8O7INvuUIuwXXFLBuBvcyB4nuTa7zt1ucOlY-iGYAcNMIZLIYnj",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-monolith-combo-attack-ii.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-monolith",
+    "assetUrl": "https://img.gmtreks.com/xqgdwnhEkkNC3lQaoXqOA9RSoM3P6W9zKdCLrcT6jT6NuG3uoInsnXQUhYThFRJwFLqJV_MJ88Qr69ZIwBd0iRB81Otj4Xnb2tGQm4obFP2jsDcR9w",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-monolith-cleansing-tint.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-monolith",
+    "assetUrl": "https://img.gmtreks.com/2PL8YG2Li3Q3tSXKDGY7rNt92CMOm6fANhv1mi0ZZreM9IgbQFjrnlD47qE0NgJWEzb4m4x4rMfRrbu0JM-LKCGwAXQOxPXdFTIeLnzAAEDhXRM",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-monolith-energising-pain.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-monolith",
+    "assetUrl": "https://img.gmtreks.com/oIM12tOJzxpCJCbaUAmH2C6fypa3_5Dt45dPAkedNewChYgBV_v49zYkLeKEkPTSDuPihqEi99gFuFtrXIfAmP_Cx6jxQeT6CQoCExgGrip5Ap0",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/map-lumiere.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/lumiere",
+    "assetUrl": "https://img.gmtreks.com/MVnpDhtmKrwQ6ttmCxbnz1VT9g8iAmIeTLnaC-lKzlAEb0eHVGpvHH8cwvM9GNeUlzyf6veVRLWaGEMGJJmRpGfnBI_ECk9O_gQtPhXUpP-ASQ=s0",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive",
+    "kind": "community-area-map"
+  },
+  {
+    "file": "/images/atlas/lumiere-full-strength.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/lumiere",
+    "assetUrl": "https://img.gmtreks.com/QaU9xMfHuPhlGgYXUDIZIEXc5yocd9klD2wBK1KgWXUnRI-1upSf9uC2-314yxOva3uWCLs4PCq8eKEyhtbGXG9MMCEwIq0HIVlaBzK6JOojCD4",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/lumiere-shortcut.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/lumiere",
+    "assetUrl": "https://img.gmtreks.com/UlzbrYJ6-NaglK5o8fHIP-sPHnJ_4s43jVeGMFZ3mlTf15wtfdc8mlRb5H0nAkcy4NC6tZAz-5KQN7fLKyCJEvwHgHAD3rhifTW2ew53LecINV8",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/lumiere-gradient-fighter.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/lumiere",
+    "assetUrl": "https://img.gmtreks.com/bAbMwWJ9bZ60_sA-lsVoCEcHck1lu3AZtPg9qh-8Chfhr5lfMeKPkgQ0Po_1UDEl4uHqi3QmmOAAxULQVwI781pBq4QCJldGpDtsmPmo8N2U9WX4",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/lumiere-healing-stun.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/lumiere",
+    "assetUrl": "https://img.gmtreks.com/xpnyZJgozbnxqFY7NY7-oYD94dnTZoPlgyUeQrZTEu-eP_EaWKZ_-WXvKznIkDtyOm0Cb8Y6g_4eBkIJDOWdqUqlYCFcnlOeCgK-l9-fUDwuo0o",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/lumiere-charging-stun.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/lumiere",
+    "assetUrl": "https://img.gmtreks.com/0wJCrLCm4S11-prhhgJKhtLdRxH2nGAJpoQGf-L1g-Vil1qBB3riWoeR8fynD_8RuwKsg65y56c4LAkBP1U9ff4PzYzSQalMxG6y5kYJfoBTUTS6TQ",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/lumiere-energising-powerful.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/lumiere",
+    "assetUrl": "https://img.gmtreks.com/peFTHJCQnBxziCdx7KQjzjQ-Ek2Y1I_Bz4uULdo7ogdiRwFAY-yfFzPiyGz15p38Y_V0aVfJSsLJryU_3bZrcbIw93mFVQT9gMfDBGaXp9-XhegtPQ",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/lumiere-faster-than-strong.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/lumiere",
+    "assetUrl": "https://img.gmtreks.com/XNgnHFsgBU0GRsc1xcaxmBoq9NVDEPjhQWV3rTT06fVHW0hktVWU_jlochdxlWlT3_uTl6RXTV0ZuhlbBqonXdRqKSPz3hGVIkpGzxALlvjZt_4",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/lumiere-augmented-counter-iii.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/lumiere",
+    "assetUrl": "https://img.gmtreks.com/IDvabyZ4thsEFbZD2Ru6JZP3p0JtKXucHfN1cIqlUFC0fPQOhSx3x1ey6-uVRWGxxi91tSansRfPOlNVYzgWteI1VGeQpJUjwki8q8NAWD5Lvf0",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/lumiere-healing-stun.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/lumiere",
+    "assetUrl": "https://img.gmtreks.com/wLLHPWvJUsQV1Wj3JDSDE8yzOZZwMqDNlz30e7zk-2vIRIHiOMSPoxvIUZSOsraf8PTRxypJbDnXZ_UiUnVS1ySfMJdA3H8LCFDkdsKMHzeKSvfF",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/map-yellow-harvest.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/yellow-harvest",
+    "assetUrl": "https://img.gmtreks.com/S05rkmv-Kcdy5dhlTKWoa6ZUwzl_MtkU7UOIdUnmmurJsWVevoPLPFsDXiEgMqDo7vkL2pKG1SvBioh39KReVsjN6Bj0PrB-HKkjaPFXdNt8RKAa=s0",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive",
+    "kind": "community-area-map"
+  },
+  {
+    "file": "/images/atlas/yellow-harvest-death-bomb.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/yellow-harvest",
+    "assetUrl": "https://img.gmtreks.com/g8pjSYI80kEvK2bMnd72ZNNJEqyL3sg23WU9a4-DHK28jQajFXU9bTcXGcus_jM6-u2Sn9vPx4gjkFrdPdbE9BvEhHw-yIzQyEbHTtAn-i7O_u91zA",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/yellow-harvest-auto-death.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/yellow-harvest",
+    "assetUrl": "https://img.gmtreks.com/qxrE4q0DUaMQ4gk1bNfbtUQ4apxYNrgzdCNkri5j7A1Vu1NGT0e1snQCpnkXkUQhhEr8vWbpNavIWwHyAYhrlaXEUV9bp8kLZcqdXil5Vv0PZws",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/yellow-harvest-teamwork.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/yellow-harvest",
+    "assetUrl": "https://img.gmtreks.com/hol44FbcZ8MKXVrQKSd1I8VW0JnFoZBM8NMC0WqOvaWz6_TWClnaWW0G9nN4027az2IaniTWRoum3dMvv4TjOmtmKLbrKLwtCw478EmFI2-45wde",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/map-stone-wave-cliffs-cave.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs-cave",
+    "assetUrl": "https://img.gmtreks.com/te43NTnT8iWsjmTH-YLTXBtrGJQTNWk1VHfVf8nSrmPZIuCo35nA0sXd2noKdX-Ajs5HBcIpOXI4jxpqcnmgV1udwD0UGwcsPSNEZPwvf2HEcsl_=s0",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive",
+    "kind": "community-area-map"
+  },
+  {
+    "file": "/images/atlas/stone-wave-cliffs-cave-exhausting-power.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs-cave",
+    "assetUrl": "https://img.gmtreks.com/apoi3do-H62YKpbTgnHjkQ2uPoNDTBMC5u-7TyhvOdzSFlMVwJ08dOKvV2CUOYZv6hLPxR1ZWavIaaGrAx3-yQ0-eQ4wz3XZsXn6Lpa3CNByURmQ",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/stone-wave-cliffs-cave-energising-revive.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs-cave",
+    "assetUrl": "https://img.gmtreks.com/41juazrXWksZ7meqyO_55tpW6S71pKq7yHc3bNTRAG3kG85tun2vcgZaoe1e4YE6rGbbvqV9JKto4HYOM6pa2EYCwlf5SXYcsNNqaDjwZFXl4v1xrA",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/map-falling-leaves.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/falling-leaves",
+    "assetUrl": "https://img.gmtreks.com/3Om0IZibkPxiftobE07eHQZSyYtywQBcb5vLbJW9iN7NKbMuDs4LJb7zCw11VOYj0a6Wq-nB2QGKYc10-CdUL8RLYVaZLlYX3l9Xa2noZCBuzWPnoQ=s0",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive",
+    "kind": "community-area-map"
+  },
+  {
+    "file": "/images/atlas/falling-leaves-beneficial-contamination.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/falling-leaves",
+    "assetUrl": "https://img.gmtreks.com/zqoDEIwhn67S2VQbbUQwIirEfXmEWC4AhwJ3kqVW-oJls9n0jkPpWFRmcyBTliwRddR8Hed-QLGYP5HS2X6kUEE4Awy8RjSDQfUaY89jQlfCPf0",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/falling-leaves-sos-rush.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/falling-leaves",
+    "assetUrl": "https://img.gmtreks.com/gNtE_iSORDIZLVBSdsQ4ZId_8WVYFPvfGRPhJtDVxA8dTfOdTiwZr2scy2_xKAD8xykZZLqw6dbLS6VVby3lWhZCiiAb3A3cBuaeuugRi8He68E7ig",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/map-flying-manor.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor",
+    "assetUrl": "https://img.gmtreks.com/M9qFi025jTQQF_VxotjIRD9PsZy2AblQvks9gLq8Nf-zWe3ErI9aAJDG4O2rs44ZDw3kt7R-7ch2KoBgayTATGw2qyrahtRhbcU-2mAyDHD4Gps0=s0",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive",
+    "kind": "community-area-map"
+  },
+  {
+    "file": "/images/atlas/flying-manor-energising-stun.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor",
+    "assetUrl": "https://img.gmtreks.com/CLlCIO93H9WbVIeNykRdxjp12XD56KooR_4yG3DzyxpsVHsnghRrvgPOt9Yti4y3FT78I4axea5bV9L4NIREWYqvwmQs7nnLaWFaLdb6fy8OzZo",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/flying-manor-powerful-revive.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor",
+    "assetUrl": "https://img.gmtreks.com/eDxazEL5w9GAonP2o-WIu-WDtoP-tEWuPI-PRjfCh1iRFQVYIhc0GkzU866MgAoe9coBuEZMDmPJg0LyOx-IRt2OqSOKG_nTWNo25xoWw2Eu65I",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/flying-manor-empowering-break.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor",
+    "assetUrl": "https://img.gmtreks.com/-KjkpleKlhxrrsGrV4EkY3yO-pra5ZdcnsIv54J-x0zvPBpqLFTDhZYjfmGeSM1n9D5N4xJ4QVp8IwIspV8j8Co5i4_a6oxZVOEwjBSEwsaNbAC7",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/flying-manor-slowing-break.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor",
+    "assetUrl": "https://img.gmtreks.com/zTQm2dmZ3JwRGoL5e2-HfvzVtQOVFXxWsLvS8DKfj4UfyjjmKAI1Kp7XyNLaU6IBTpOrjpiXZfmGPJ38gY4hqhn2GFP6HCHUrHAtm30y3XFaufhi",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/flying-manor-powerful-mark.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor",
+    "assetUrl": "https://img.gmtreks.com/6EhElDJ8Jhejxe5l9qGH390T4_yxaU9qCU9Bt56uIgCvFnCLU2q-b48O43uofLjglcxQ4Fcpp5DVZl0tt4M6UPP5wcEvmQZ6KCW-sgHXvRGqYTo",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/flying-manor-roulette.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor",
+    "assetUrl": "https://img.gmtreks.com/HO7JJv9BQJukIPSGbDtEWlHOF6tWFeueLYKuC573QK1YJQXIDS4CEt3EJ1_2QCkrtTJJmsNCCn5rW1qmz8F-lPX9k_yK8jiFVLIVH-Z_07TbohlF",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/flying-manor-break-specialist.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor",
+    "assetUrl": "https://img.gmtreks.com/zUGBxvkAV6SgL97hvhd55Jd2gZPLtNjUFwHBgGITPe73YsqRoPXlka14HdNG9QbRhrly4R0Kb3zfItPIOlUJXlqO4xg88XzbNR-BylHHxE0XdTJq",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/flying-manor-accelerating-shots.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor",
+    "assetUrl": "https://img.gmtreks.com/qRB_gMTySyaLCgUBkwGv6bMwbJv8tKxR-QZa9YRrcOIsipy3eqYjqZ_6OqaR9F1tdqCaIgv8vfLAwssdXHh6rLuX2_S86ABcodELxzj7gEmko5n2dg",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/flying-manor-painter.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor",
+    "assetUrl": "https://img.gmtreks.com/l3WOu2ZfmSftaCBj8_wna2XxTK7AuTMjy8_YO82C-dzk55WAyOCPB5Ekar8mZww3VFKR_b2Pcp5l5ORTme0T1eJ8GC-MbxXtl51eEVidalBJjCc",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/flying-manor-clea-s-life.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor",
+    "assetUrl": "https://img.gmtreks.com/CRScBUWNqn9bmaYgty4VRPZ9pM4PW2Lb1ytLEBFfy58AW_Npxa8ykD7uVHiReDpwhDeSsb4vY2nQU33-Szr3HtbaHvWoyKFO1JCDr7AcrWCD_zge",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/flying-manor-energising-shots.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor",
+    "assetUrl": "https://img.gmtreks.com/2Um3sobDqGJVKrFLMuXyx2FkUiFfqZvUMyueDXfKu1jxpj0oX-mOfDrtCZnVmKk8sUu5N9WqqIdYsmTWMcF6TPDVuY_JUhCq2buhoh6ruNv2CE7S",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/flying-manor-gradient-breaker.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor",
+    "assetUrl": "https://img.gmtreks.com/_Jnb1GQVetnj9MSFjqrnRSJwPitXs80K4Tf-hDplf7v3P1P5Dtt-mgUDlen93zRAK0JjkyMGcTP_xg0wkrXYyFFkIRktXsj7bInH8QB_k96bFiR1lw",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/map-frozen-hearts.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/frozen-hearts",
+    "assetUrl": "https://img.gmtreks.com/bSxGMHpEGtYeegmz3bcvvnJkB1Q4yfikMy8pgCcoBAlrwwXlGvsLCCvsHUun4T2rQ9DRDAs4xAgoIicrdlVNBsTbPcxo4Dz_y_03zkPdPFB0atdG=s0",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive",
+    "kind": "community-area-map"
+  },
+  {
+    "file": "/images/atlas/frozen-hearts-burning-death.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/frozen-hearts",
+    "assetUrl": "https://img.gmtreks.com/ww8TB5t3nKlB2qr5lOTyZ0o2nUp5Lz_W-LJolHP_Jdy1FHo5ryS3fspdencl-5MHDHSYMygv5vZmTFH9AoibpJMADjlLN5MJhuoEgt1PLQAFgxkA",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/frozen-hearts-energising-burn.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/frozen-hearts",
+    "assetUrl": "https://img.gmtreks.com/qscvmVSWZKhUaQgRHiLJ72JvQmn1uvYPRSEWPxK2dU84bsAv-fp4Wki6nFo_eQP8MOP02FcwgMj0SIzkb0ClneNpJ3fvmHCjrhvJThmOb6YJqL3F",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/frozen-hearts-burning-break.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/frozen-hearts",
+    "assetUrl": "https://img.gmtreks.com/qCElQmD_zHmp6tgrABveLEJSuZDYy9zTpT2cQ54Uq7-B0Rsv2ZB_JA6QWXVPoWXrsFUjn9sDXultD_wPUiYbZS2LlqziKoK6bw_AUX8cBE-wfSx5cQ",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/frozen-hearts-anti-freeze.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/frozen-hearts",
+    "assetUrl": "https://img.gmtreks.com/_dlaiYdoAYIB_hxs1QUbZLK0YPXmQ2jT9AGiQUiE1FyuR8DdNLYZSircC2wHTy4YefPyr6jki5cqlobhu4LrGmEpwULoeYFC2wK1E4fChTSz7L2F",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/frozen-hearts-anti-burn.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/frozen-hearts",
+    "assetUrl": "https://img.gmtreks.com/QDOsgjqrJkojzlUBif0RIHLgH3ewSJS9n42-mA3YqxVn2gLaUMNgB2KmDEEh3QYhNObh4gmFQfy0ae70-1UnGEPA32sV6sFKgGaqeBcd5QujsLM",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/frozen-hearts-burn-affinity.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/frozen-hearts",
+    "assetUrl": "https://img.gmtreks.com/jNkK5EBpM8hfNQlBOwGGOI_VeDCeUXcfoim4Pf6PS2VAU_8Y-94ELJRDGgt1GxsoiFWUc57i_aGLDCKhUMepEtBiwZ39hDTTczOVhqMnudmkS7I29A",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/map-esoteric-ruins.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/esoteric-ruins",
+    "assetUrl": "https://img.gmtreks.com/ZGh81ffwXlSLAipKe7LdsE2AcK0wdGSDuXW0nxWTeLZQ0tNRAYkIdXSmWi8LIjiIrBKrTcKsIfMfYdPVTGmfwc81N6UgD5RO7YCVP3coTN1cxVgY=s0",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive",
+    "kind": "community-area-map"
+  },
+  {
+    "file": "/images/atlas/esoteric-ruins-protecting-heal.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/esoteric-ruins",
+    "assetUrl": "https://img.gmtreks.com/mVohf8SN2Op7aR5ju0z4JWp68CdV44K5WeTyvQ07oeDPkoxOmW0_jZ5vRARD9oNEPuLV0D5BC5L4cbZVCzPBCEFZRpJgkhd9icZ14S-AMw7ayHaL_A",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/map-endless-night-sanctuary.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/endless-night-sanctuary",
+    "assetUrl": "https://img.gmtreks.com/SmbmWdKWN5U12y0zzVou4r9V4-eYda4GXqBuGra_qOFt8jaovzDR0BHWi_Og6_rpuWXsJuzTWK-HIc2Ng0H7CCdqYK2DNWCFkASdOGmgo2kTVVfv=s0",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive",
+    "kind": "community-area-map"
+  },
+  {
+    "file": "/images/atlas/endless-night-sanctuary-shell-on-rush.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/endless-night-sanctuary",
+    "assetUrl": "https://img.gmtreks.com/08w2mMWiBlP51nYGXbvZquzRs37MKp-87i0WWhGA61oBdBnj7aPVecRzHhtkihpXKT64nsgVAzKqJO654mw9E9TfWSAUQl8xZoOp8hTtyjhBRhfh",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/endless-night-sanctuary-quick-break.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/endless-night-sanctuary",
+    "assetUrl": "https://img.gmtreks.com/_E12E66MAibSXckE34_CJmzZAVFqatLiJPzAYEd2AtX4cTIh20mjDoIhh-f_tbaCMNLXIDAfoJTwPXjwwxELiO2DpEpWhG0pb9sH-W66uE14phjR",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/endless-night-sanctuary-marking-break.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/endless-night-sanctuary",
+    "assetUrl": "https://img.gmtreks.com/paG5i5PnPfcH9vvAmrip7CM4akQIck930MnXusnl0UzexEGUqTVHLwob-YrTdVn5xR-SNcXqOHraWLF-A4NqmkulXl3lMq49CXCS9hxoOVi7gf0w",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/endless-night-sanctuary-gradient-break.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/endless-night-sanctuary",
+    "assetUrl": "https://img.gmtreks.com/xke9I297TGf-eUoDQGq_lu8N3s5-xnWQtNRNrNfJxpiBDcn8A2d1-iEhgcGu9v0koRMFK8CIBU-ciRh2g6G3y65IrLnOBG8QfqthKIGLumsg1nFFcQ",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/endless-night-sanctuary-powerful-heal.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/endless-night-sanctuary",
+    "assetUrl": "https://img.gmtreks.com/7ubnLvEmYmF02zI_M1jd8qLPfkbbo59I6fwYn-Tg0m1m5m5aOGGo3yYKxlgSSW7KepeL67hJ0iO9gPNTEtLnnM3cIhaJ-SWcASm8baQQ4Js9JPxa",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/endless-night-sanctuary-accelerating-tint.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/endless-night-sanctuary",
+    "assetUrl": "https://img.gmtreks.com/k5Nd9NtGdmvPdFNT4o_vU825c9BxeFURXeEIjKC0FELQukBy2ADm3X39pMNPKmouMbK7OLVesWJ6qJouC68fo8G4TUh8OrRc1VM-mBmagH-tR5E",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/endless-night-sanctuary-protecting-attack.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/endless-night-sanctuary",
+    "assetUrl": "https://img.gmtreks.com/UNyAXfISd14_K2mTL3ykGhtMjg2c03QXre-TtDPfNjL2R_75QeEQfRP8M9aZ5T67w3-VI7EGr4ba1VZMfv-hi9ynt3X2-XhL7PZOO6TNG7cc4TWbLA",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/endless-night-sanctuary-powerful-shield.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/endless-night-sanctuary",
+    "assetUrl": "https://img.gmtreks.com/ZmqEi_wclctxxXIhXF7iCI3rr5TqWjeiWcuOn1f2PvlOnvd3aMNQWqZIVQnD678fUx0OiC3mS0e3hXdnJzbrYfuw_z3lEMLi7ECQ7y0Xw74CyGrl",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/map-the-reacher.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-reacher",
+    "assetUrl": "https://img.gmtreks.com/5t03kfvlANg-Q9Rhh6QFJa0_91Tyw_Ya3S1mnitowAKVGWnmar45p4LqnEYRxI2P_srlT_vYjLLBRAxjBeNcpDDz7p-ghlus8aGC2m1T7JbluQ=s0",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive",
+    "kind": "community-area-map"
+  },
+  {
+    "file": "/images/atlas/the-reacher-charging-counter.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-reacher",
+    "assetUrl": "https://img.gmtreks.com/0f3wUV2kiIwtU05k965ab5jG3F6wNFa75IRFQU-OlnYszqY30ehIWsyVOkRHhiTja5l42GhKOHNIDCG9ZPsDHizxZdgYt20WENxGEphULn1s7lp3",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-reacher-healing-boon.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-reacher",
+    "assetUrl": "https://img.gmtreks.com/Ij926sQLPWOAPH0O-XTyHhFcgKzYqptL7Em5srX4f-3S4WCfEW1yNb8KtT3oQfjK4nLS40k2_ald28au9ePaCKmMb_KjVGHgsgkvGIW0OJ2MgLg",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-reacher-charging-weakness.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-reacher",
+    "assetUrl": "https://img.gmtreks.com/hOFKI2FpcPgTXHmxiaESKCSkxRSoirVeZ8Z2qc-SOpR6df3Zkfls1yyatc8EeMCU9oR2t1QPFyVpFrxW8KCdgdjaKDOumueyd75rSCOTezl8MU0",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-reacher-exposing-break.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-reacher",
+    "assetUrl": "https://img.gmtreks.com/mhAjFcNBARrler2X2KOejwqlDgOmY7ZRN2rE4-MII79jxRv2Fk3A1cQh0gKGFTCzOqI1q_-F1ICPcLU66BH-q6fWhWCn3E3cK-YOyjKgPytA-7M",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-reacher-draining-cleanse.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-reacher",
+    "assetUrl": "https://img.gmtreks.com/_DsBzL-zpL8xoA3dgx955TiiqQsZ7JFzYhS_QUwQ3CgCWDxBh0pCGg-ktDNd-bVzldLf5L0EkN2hXohqt22oiRtUkggdjsdcLHDzF6KOGIoKzSGcEg",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-reacher-tainted.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-reacher",
+    "assetUrl": "https://img.gmtreks.com/K8MJATN6Qf6gU_jm2vDmjxK_4asVrxNdV0I5jwkltwTzz9-7FR_I4tL6iDcZ5Q_aeqNfvlYbm7HhedDSzDGiRDf3ShzBQLKyveiZXsZKTHvrfT6W",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-reacher-protecting-heal.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-reacher",
+    "assetUrl": "https://img.gmtreks.com/emLVBUp34gwhkJSwtOt3xiH3vyt7_9ktTVGcQNHi-PzMSOH4Iv3Z5sf6cO8DeeF4GajlRQM4eQ5oxljnliVFajnEeo3HB9J8rIEMmsMM5buHFt9m",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-reacher-protecting-tint.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-reacher",
+    "assetUrl": "https://img.gmtreks.com/xqaf64AvbMKoe-gj9XwJfPk8pKMypeWb6Ud8dpoayATCh1iukJpgteooajnNQBctlBNPvCeeGNxOnTApqLBtuOqDNYdxMvQd6xiIT8lN49_WvekM",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-reacher-anti-blight.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-reacher",
+    "assetUrl": "https://img.gmtreks.com/e5u9x1I1VJbUsxbu0xLEzmQ34aB6t6Mn2HLK5YMf05XmexnhImO83h4OPTd8Xye7y025fGXB5QSteKtdXlhyrBhDDHcAwTAXFZ_4ZSyi1vtqrp8",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/the-reacher-charging-attack.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-reacher",
+    "assetUrl": "https://img.gmtreks.com/RR87vSUC0um2Wg8JZwJjl7-zCQ9OKMsCfjmlVipeTalc-mkG-ZvTYmNWIiuC47RIT0foNznOC3pDrrspjLcRlAosdDW-6_kDknvqttlD1pr5s3E",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/map-renoirs-draft.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/renoirs-draft",
+    "assetUrl": "https://img.gmtreks.com/qc5UVy8Ut9LlxTwWjasxmlXVbFoEu-xPQ_7qmP32ekOGScqvVyiwLUp_26Xg9P9bdbNc8dXZAKyOo1Gqr3sRwGYM7nJCkFqp8H4MyujFFjmJGjQ=s0",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive",
+    "kind": "community-area-map"
+  },
+  {
+    "file": "/images/atlas/renoirs-draft-rush-on-powerful.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/renoirs-draft",
+    "assetUrl": "https://img.gmtreks.com/wMAu-kVkT-WyjZHK3mdKu__csiHviB9BU9hkgqgHEinOHkKckNwkmvg1oONe1rOGgyUXWemWVpRCVJVHWsrb0e4U9N2mjxaV0JGDFUfaiioORAo",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/renoirs-draft-charging-critical.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/renoirs-draft",
+    "assetUrl": "https://img.gmtreks.com/dL7lrV9c3a_HoPBWnWUYO1HCtxgjUMzr-3xPmpT8_LXyThLFpWkOierUqz-I_3uAmNrrppxk89Qx_298SnOTGEE6BUqjtHHG5KbNyUOcN_nSxuTO",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/map-versos-drafts.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts",
+    "assetUrl": "https://img.gmtreks.com/B05kzgv06S0zNknGouvXQz5R6UsAmwxQ1BbwyFCFM4IbM5PRcmFRpWqJgNx4px4SOT6-xJl4a0n7HzKtfGt4yi8k1Gk7uWMfBSps-OJ4vfKKWhiP=s0",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive",
+    "kind": "community-area-map"
+  },
+  {
+    "file": "/images/atlas/versos-drafts-gradient-overcharge.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts",
+    "assetUrl": "https://img.gmtreks.com/7_JRDJFW3-WEUB3ZpXzI7FP2ov0rcNfk73ZdjYjFwKUXXfKMg7KEYZpIX_0xB7BR_NhsUH5xs2RFOZ_ccm14gwKBdlrqsZQFibbjOoqlZ7KjCdE7",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/versos-drafts-gradient-parry.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts",
+    "assetUrl": "https://img.gmtreks.com/5ifBfQ_TrbB-Unh2jEazZnuHEd4f9bS3-gFgzI0LHLBY8qvcNNltZwgmLLKMwOFgob-3FOcUd_Or_Hp9wo7oLsZLNDX9suxsGW20lWFkBseKcRE",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/versos-drafts-empowering-jumps.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts",
+    "assetUrl": "https://img.gmtreks.com/pU6WxbtBjWc8spi4na836UfyW5eFx7aycmLFFm358MfB8ZjKAdeFXxMut1pQs-byS2JD9OSwYk_4sSX6_olY9IaV58fA1W-1J8bqx33Iimz-GFxmgw",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/versos-drafts-alternating-critical.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts",
+    "assetUrl": "https://img.gmtreks.com/b1SYp-ng3OwttqF0A_-3hA4LkclCEC37hzpclkZRn5gT52mmScbR-EgCoK3wbpgjLcohww8KK11Mx3SClX2R0v3LDU00hi0vl72c_afPAL2QJksRSQ",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/versos-drafts-ap-discount.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts",
+    "assetUrl": "https://img.gmtreks.com/7sFWKCGDhKp1PkXNqTvS8JMaE10HDdckeuhUiOHxups__cTQLBX5WbfXOOGT6jWzGR281LJx8zzWsyzbBZ7FYTjT4fblZY8JO3wzIw22y4Ezf7E",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/versos-drafts-empowered-healer.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts",
+    "assetUrl": "https://img.gmtreks.com/nDSRmXwjLIBpVftJDw21OHChrehKl-PHyyog8SbvmNbTwv4B8N_R4obcGhyvtsuL76EHmn8qDdQzd4zQsCw3ZHdJntCRidYe43u3DBe8ZQLT060",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/versos-drafts-frenzy.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts",
+    "assetUrl": "https://img.gmtreks.com/DVirbBRYzAWH-wxY71G8vpcdVqv4fg6IpLBCEe1V54q7_lls3ohIvY2lpW1czqDyU3ztSIwq2dRCJVfiJwkrywjTrDyl5XZpiP7R-9TgefL270IY",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/versos-drafts-longer-break.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts",
+    "assetUrl": "https://img.gmtreks.com/LsITHoo2U3SUXb8-S_vWiJypdaOa9IjtrF2P0PRtTVWTAu0n48Cu6YUVId4s9ZpLDDn1EW7qShcK_ZeRSycF0yPeDdYep6Qa3YtdibH01Gf7qLub",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/versos-drafts-feint.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts",
+    "assetUrl": "https://img.gmtreks.com/t0oacpKWOknRZdjqohqqCXu93E7U-kNUSHt0SZbr3T1Z1y9SCxt_sts4w1_6TE6AC7WUcLI53loRI0Lz0c0oedd5SA8k2Af5FRnPe3KOGKYRTgTs",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/versos-drafts-slowing-attack.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts",
+    "assetUrl": "https://img.gmtreks.com/AMrBrfJ3Jy0d6LBaZz4c3EeFyTgDnL-n2rBXXtqgHbrVB0BJj03novdbsMMDBdnsqGArGZRvZNavfnnXd2kVsClmcT1LwHaIg4xlIXQiRLBdMav3j5c",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/versos-drafts-damage-share.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts",
+    "assetUrl": "https://img.gmtreks.com/a2hQ3TNAk4Wg95VfmKXQefh3kfnU2F64SoVp40Nf7X_yJEtZKxEAZRdjW60l3PKxDAXtTgRcrqjlyUfYSpEEv1eTaa7tMCsTu3QmxCobZiGK1CoN",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/versos-drafts-trigger-happy.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts",
+    "assetUrl": "https://img.gmtreks.com/yeAB5zXNIdnpk-GGsYKJoQ4inX65IDR-peZwbtesnUH6IIhirlM3EYNUtmCUutlQjc-FrDh9_ds8fitobpCFuNRXzoCKf0VI2C_hTqDY2PVkgi8",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/versos-drafts-consuming-attack.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts",
+    "assetUrl": "https://img.gmtreks.com/UhHP0Hr6Ai_xOrkkVc4lYnUE2LIBHHQ00PkivEmkUfKPqvK1MK-xXLKxnlerAr4PoHXteC3S-OV2_1sx_9A9nTCJrLueA7Mj6-nfoO-KuYOa3FzecQ",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/versos-drafts-sos-healing-tint.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts",
+    "assetUrl": "https://img.gmtreks.com/I5lssI_nM1B9FWOIoS_R-Ej2ZotMfrNblhGaha_M4DROHpyF4lBQ_chzYC5dWXF9fx5QuYO3IjW5hNa6lp5U2xGk8Ply1q-Uh5oZ-RgZd5IDl_CpSw",
+    "credit": "Gameplay capture published by GMTreks. Game © Sandfall Interactive / Kepler Interactive."
+  },
+  {
+    "file": "/images/atlas/flying-manor-empowering-parry.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor",
+    "assetUrl": "https://img.gmtreks.com/beZ6Jlsz8Fnwsg9orYVqt-3hTWeKp7SuEEe3mX6kWR_aBVm7IU8utj-EhCMRD186LQzGP-lzzg4D9_EdctyiMLZ9drfJ_pAMUKqJim7bCdXTjA-sow=s1280",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive"
+  },
+  {
+    "file": "/images/atlas/renoirs-draft-aegis-revival.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/renoirs-draft",
+    "assetUrl": "https://img.gmtreks.com/qB98GzmR4c6xfAq1I3wA9mqpofqKekTuXWJfDiMlA4mjJbti9EyT9YXaywBjYPhXYROEC6E66OLbyfmWbC2rmzKENNU7xqS_4qOcBfpiqWzMVVd6=s1280",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive"
+  },
+  {
+    "file": "/images/atlas/the-monolith-energising-cleanse.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-monolith",
+    "assetUrl": "https://img.gmtreks.com/8OQPRWpE2gxm1q3GCICsVy9OAJcvL9S0cXSuCKp-eYlkcQ85rjBz8cv6bMweqe_3gPl51PpUbHlxObxvUPsxAE7rOIVlqR1iCnF0awCtDsPi11ps=s1280",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive"
+  },
+  {
+    "file": "/images/atlas/the-monolith-greater-defenceless.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-monolith",
+    "assetUrl": "https://img.gmtreks.com/PyqQvBwkjlVLTFDOmTpnBDl5a5u5M4cn901Q7nhj8mUPi_D8EQRm5krmNXvPzOewBMkeSibcQBMqWxsBRaAZj4ErH1Wcn8JGV6qYnuB_QCBwPm1l=s1280",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive"
+  },
+  {
+    "file": "/images/atlas/old-lumiere-healing-counter.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/old-lumiere",
+    "assetUrl": "https://img.gmtreks.com/vb3l8kqyDqyQ7UTYc5yPfNvcSz7edmKbxq0zWElaw3lh3uaT1NkK_YlVFATzUzYNOybrc8Sn4Dq1ph5D1htenPENRIogW27aAZT1QLn16gb4klo=s1280",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive"
+  },
+  {
+    "file": "/images/atlas/old-lumiere-longer-powerful.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/old-lumiere",
+    "assetUrl": "https://img.gmtreks.com/vb3l8kqyDqyQ7UTYc5yPfNvcSz7edmKbxq0zWElaw3lh3uaT1NkK_YlVFATzUzYNOybrc8Sn4Dq1ph5D1htenPENRIogW27aAZT1QLn16gb4klo=s1280",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive"
+  },
+  {
+    "file": "/images/atlas/forgotten-battlefield-inverted-affinity.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/forgotten-battlefield",
+    "assetUrl": "https://img.gmtreks.com/-h-DB6Hby2Q3nunH-ESzq8G6zJHugnqLVfob_aCICqtRQmudVJi-XYDlxBwn_9NME6cTkE9D-9a10_6-OMlpf-gIeGZJqd8QSwlc4uRrYhUds_e3=s1280",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive"
+  },
+  {
+    "file": "/images/atlas/flying-waters-exposing-attack.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-waters",
+    "assetUrl": "https://img.gmtreks.com/_fSDZZfzo5QKld2-xHI_5GKlFoKs3VoP7GomgPfnFDENTDiYAliGnrTAjkSTyEKSJ7ixmQGWwRr1DFmWzP9I7ED-td9xyU_qmzkVTA04t6GVX7PiIg=s1280",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive"
+  },
+  {
+    "file": "/images/atlas/the-continent-combo-attack-iii.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+    "assetUrl": "https://img.gmtreks.com/QkKCUv2hGhdzL3P91y-s9oVuZ9phJEG5WNhRvkyyGlGZgtfDpSQPL4B1_pLl4NQ0xrYt3HLz6WgafwD9ESAe3oLIyTGIo1hFzslytofa7ISpXAA=s1280",
+    "credit": "GMTreks / Sandfall Interactive / Kepler Interactive"
+  },
+  {
+    "file": "/images/atlas/guide-clea-s-death.png",
+    "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/570987",
+    "assetUrl": "https://img.game8.co/4364649/f4661b2b276ffef552b37a08bf9c417e.png/show",
+    "credit": "Game8 / Sandfall Interactive / Kepler Interactive"
+  },
+  {
+    "file": "/images/atlas/guide-first-life.png",
+    "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/570986",
+    "assetUrl": "https://img.game8.co/4364701/01e42b722af480847210d380083e3375.png/show",
+    "credit": "Game8 / Sandfall Interactive / Kepler Interactive"
+  },
+  {
+    "file": "/images/atlas/guide-double-third.png",
+    "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/570894",
+    "assetUrl": "https://img.game8.co/4363814/da1d8a95891a41a452b32eff23c2301f.png/show",
+    "credit": "Game8 / Sandfall Interactive / Kepler Interactive"
+  }
+]

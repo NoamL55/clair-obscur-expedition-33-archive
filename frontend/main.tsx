@@ -1,0 +1,15 @@
+import '@fontsource-variable/manrope/index.css';
+import '@fontsource/cormorant-garamond/latin-400.css';
+import '@fontsource/cormorant-garamond/latin-500.css';
+import '@fontsource/cormorant-garamond/latin-600.css';
+import '@fontsource/cormorant-garamond/latin-400-italic.css';
+import '@fontsource/cormorant-garamond/latin-500-italic.css';
+import React from 'react';
+import { createRoot } from 'react-dom/client';
+import App from './App';
+import {LanguageProvider} from './i18n';
+import './styles.css';
+import './immersion.css';
+import './site-redesign.css';
+import './gateway-v2.css';
+createRoot(document.getElementById('root')!).render(<React.StrictMode><LanguageProvider><App /></LanguageProvider></React.StrictMode>);

@@ -1,0 +1,74 @@
+import Credits from './pages/Credits';
+import Chapters from './pages/Chapters';
+import Collectibles from './pages/Collectibles';
+import MusicPlayer from './components/MusicPlayer';
+import {useI18n,localizeCatalog} from './i18n';
+import {useEffect,useState,useMemo} from 'react';
+import {useCatalog} from './useCatalog';
+import type {Section} from './types';
+import CharacterGateway from './components/CharacterGateway';
+import SurrealScene from './components/SurrealScene';
+import InteractionEffects from './components/InteractionEffects';
+import Playground,{CanvasExplorer} from './components/Playground';
+import Characters from './pages/Characters';
+import Pictos,{PictoModal} from './pages/Pictos';
+import Atlas from './pages/Atlas';
+import Bosses from './pages/Bosses';
+import Bestiary from './pages/Bestiary';
+import Tips from './pages/Tips';
+import Socials from './pages/Socials';
+import Flowers from './pages/Flowers';
+import Legal,{isLegalPage,legalPages} from './pages/Legal';
+
+const sections:[Section,string][]=[['personnages','Personnages'],['builds','Builds'],['pictos','Pictos'],['atlas','Atlas'],['collections','Collections'],['chapitres','Chapitres'],['boss','Boss'],['bestiaire','Bestiaire'],['astuces','Astuces'],['fleurs','Fleurs'],['reseaux','Réseaux']];
+function route(){const [raw,params]=location.hash.slice(1).split('?');return {section:((sections.some(([s])=>s===raw)||isLegalPage(raw)||raw==='credits')?raw:'personnages') as Section,params:new URLSearchParams(params)};}
+export default function App(){const {tr,locale,setLocale}=useI18n();
+  const {data:rawData,error,mode}=useCatalog();
+  const data=useMemo(()=>rawData?localizeCatalog(rawData,locale):null,[rawData,locale]);
+  const [current,setCurrent]=useState(route),[query,setQuery]=useState(''),[picto,setPicto]=useState<string|null>(null);
+  const [motion,setMotion]=useState(()=>!matchMedia('(prefers-reduced-motion: reduce)').matches);
+  const [explore,setExplore]=useState(false),[moon,setMoon]=useState(false),[zoom,setZoom]=useState(35),[burst,setBurst]=useState(0);
+  useEffect(()=>{
+    const listener=()=>{const next=route();setCurrent(next);setQuery('');setPicto(null);setExplore(false);requestAnimationFrame(()=>next.section==='personnages'?window.scrollTo({top:0,behavior:'instant'}):document.querySelector('#guide')?.scrollIntoView({behavior:'instant'}));};
+    window.addEventListener('hashchange',listener);
+    const media=matchMedia('(prefers-reduced-motion: reduce)');const reduce=()=>{if(media.matches)setMotion(false);};media.addEventListener('change',reduce);
+    return()=>{window.removeEventListener('hashchange',listener);media.removeEventListener('change',reduce);};
+  },[]);
+  useEffect(()=>{document.documentElement.dataset.motion=motion?'full':'reduced';},[motion]);
+  useEffect(()=>{if(!motion)return;let frame=0;const update=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>{document.documentElement.style.setProperty('--archive-scroll',String(Math.min(window.scrollY,1600)));});};update();window.addEventListener('scroll',update,{passive:true});return()=>{window.removeEventListener('scroll',update);cancelAnimationFrame(frame);document.documentElement.style.removeProperty('--archive-scroll');};},[motion]);
+  useEffect(()=>{document.documentElement.dataset.palette=moon?'moon':'gold';},[moon]);
+  const selected=data?.pictos.find(p=>p.id===picto),sectionLabel=[...sections,...legalPages].find(([s])=>s===current.section)?.[1]??'Guide';
+  return <div className={'app-shell'+(explore?' exploring':'')}>
+    <SurrealScene motion={motion} moon={moon} zoom={zoom} burst={burst}/><InteractionEffects motion={motion}/>
+    <a className="skip-link" href={current.section==='personnages'?'#personnages-galerie':'#guide'} onClick={e=>{e.preventDefault();const target=document.getElementById(current.section==='personnages'?'personnages-galerie':'guide');target?.focus();target?.scrollIntoView();}}>{tr("Aller au guide")}</a>
+    <header className="site-header">
+      <span className="header-edition">{tr("LE CARNET DES")}<br/><strong>{tr("EXPÉDITIONNAIRES")}</strong></span>
+      <a className="brand" href="#personnages" aria-label={tr("L’Archive — Personnages")}><span>{tr("L’ARCHIVE")}<small>{tr("CLAIR OBSCUR · EXPEDITION 33")}</small></span></a>
+      <div className="header-actions"><div className="language-switch" role="group" aria-label={locale==='fr'?'Langue du site':'Website language'}>{(['fr','en'] as const).map(lang=><button key={lang} lang={lang} aria-pressed={locale===lang} onClick={()=>setLocale(lang)}>{lang.toUpperCase()}</button>)}</div><MusicPlayer/><button className="motion-button" onClick={()=>setMotion(x=>!x)} aria-pressed={motion} title={tr("Activer ou réduire les animations")}><span aria-hidden="true">{tr("✧")}</span> {tr(motion?'Immersion':'Calme')}</button><button className="canvas-toggle" onClick={()=>setExplore(true)} aria-label={tr("Ouvrir la Toile")}>{tr("◈ ")}<span>{tr("La Toile")}</span></button></div>
+      <nav aria-label={tr("Rubriques du guide")}>{tr(sections.map(([id,label])=><a key={id} className={current.section===id?'active':''} href={'#'+id} aria-current={current.section===id?'page':undefined}>{tr(label)}</a>))}</nav>
+    </header>
+    <main>{current.section==='personnages'&&<CharacterGateway motion={motion} data={data} initial={current.params.get('perso')??''}/>}
+      {current.section!=='personnages'&&<>
+      <div className="guide-toolbar" id="guide" tabIndex={-1}><div className="guide-location"><span className="gold-text">{tr("◇")}</span> {tr(" GUIDE DE L’EXPÉDITION ")}<span className="toolbar-divider">{tr("/")}</span> <span>{tr(sectionLabel)}</span></div>{tr(current.section!=='reseaux'&&current.section!=='chapitres'&&!isLegalPage(current.section)&&<label className="search-box"><span aria-hidden="true">{tr("⌕")}</span><input type="search" maxLength={100} value={query} onChange={e=>setQuery(e.target.value)} placeholder={tr('Rechercher dans')+' '+tr(sectionLabel).toLowerCase()} aria-label={tr("Rechercher dans la rubrique")}/>{tr(query&&<button onClick={()=>setQuery('')} aria-label={tr("Effacer la recherche")}>{tr("×")}</button>)}</label>)}</div>
+      <div className="content page-reveal" key={current.section+current.params.toString()+locale}>
+        {tr(isLegalPage(current.section)?<Legal page={current.section}/>:current.section==='credits'?<Credits/>:current.section==='fleurs'?<Flowers query={query} motion={motion}/>:error?<div role="alert" className="empty"><h2>{tr("Les archives sont momentanément indisponibles.")}</h2><p>{tr(error)}</p><button className="primary-button" onClick={()=>location.reload()}>{tr("Réessayer")}</button></div>:!data?<p role="status" className="loading">{tr("Ouverture des archives…")}</p>:<>
+          {tr(current.section==='builds'&&<Playground data={data} onExplore={()=>setExplore(true)}/>)}
+          {tr(current.section==='builds'&&<Characters key={current.section+current.params.toString()+locale} data={data} initial={current.params.get('perso')??''} initialStyle={current.params.get('style')??'tous'} allBuilds query={query} motion={motion} onPicto={setPicto}/>)}
+          {tr(current.section==='pictos'&&<Pictos data={data} query={query} onPicto={setPicto}/>)}
+          {tr(current.section==='atlas'&&<Atlas data={data} query={query} initial={current.params.get('region')??''} initialMap={current.params.get('map')??undefined} initialPicto={current.params.get('picto')??undefined} onPicto={setPicto}/>)}
+          {current.section==='chapitres'&&<Chapters/>}
+          {current.section==='collections'&&<Collectibles query={query} initial={current.params.get('objet')??''} initialCharacter={current.params.get('perso')??''}/>}
+          {tr(current.section==='boss'&&<Bosses data={data} query={query}/>)}
+          {tr(current.section==='bestiaire'&&<Bestiary data={data} query={query}/>)}
+          {tr(current.section==='astuces'&&<Tips data={data} query={query}/>)}
+          {tr(current.section==='reseaux'&&<Socials/>)}
+          {tr(current.section!=='builds'&&<Playground data={data} onExplore={()=>setExplore(true)}/>)}
+          <div className="archive-note"><span className="archive-symbol">{tr("33")}</span><div><strong>{tr("Un carnet à consulter. Un monde à explorer.")}</strong><p>{tr(data.meta.coverage)} {tr(" Les builds sont des propositions éditoriales. Cette édition contient des spoilers de fin de jeu.")}</p><small>{tr("Recherche du ")}{tr(new Date(data.meta.researchedAt+'T12:00:00').toLocaleDateString(locale==='fr'?'fr-FR':'en-GB'))} {tr(" · ")}{tr(mode)}</small></div><a href="/data/catalog.json" download="expedition33-catalogue.json" className="source-link">{tr("Données & sources ↗")}</a></div>
+        </>)}
+      </div></>}
+    </main>
+    <footer><div>{tr("POUR CEUX QUI VIENDRONT APRÈS.")}<small>Noam · {tr("Guide non officiel, sans affiliation à Sandfall Interactive.")}</small></div><a className="footer-community" href="#reseaux">{tr("Retrouvons-nous au camp ↗")}</a><div>{tr("Clair Obscur: Expedition 33 © Sandfall Interactive / Kepler Interactive.")}<br/><a href="#credits">{tr("Crédits des images et de la carte ↗")}</a></div><nav className="footer-legal" aria-label={tr("Confidentialité et informations légales")}>{tr(legalPages.map(([id,label])=><a key={id} href={'#'+id}>{tr(label)}</a>))}</nav></footer>
+    {tr(selected&&<PictoModal picto={selected} onClose={()=>setPicto(null)}/>)}
+    {tr(explore&&<CanvasExplorer moon={moon} setMoon={setMoon} zoom={zoom} setZoom={setZoom} motion={motion} onBurst={()=>setBurst(n=>n+1)} onClose={()=>setExplore(false)}/>)}
+  </div>;
+}

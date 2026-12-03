@@ -1,0 +1,3008 @@
+{
+  "researchedAt": "2026-10-01",
+  "maps": [
+    {
+      "id": "the-continent",
+      "name": "The Continent",
+      "image": "/images/continent-map.webp",
+      "width": 1920,
+      "height": 2304,
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+      "kind": "overview"
+    },
+    {
+      "id": "spring-meadows",
+      "name": "Spring meadows",
+      "image": "/images/atlas/map-spring-meadows.jpg",
+      "width": 1920,
+      "height": 1080,
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/spring-meadows",
+      "kind": "area"
+    },
+    {
+      "id": "flying-waters",
+      "name": "Flying Waters",
+      "image": "/images/atlas/map-flying-waters.jpg",
+      "width": 1920,
+      "height": 1080,
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-waters",
+      "kind": "area"
+    },
+    {
+      "id": "ancient-sanctuary",
+      "name": "Ancient Sanctuary",
+      "image": "/images/atlas/map-ancient-sanctuary.jpg",
+      "width": 1920,
+      "height": 1080,
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/ancient-sanctuary",
+      "kind": "area"
+    },
+    {
+      "id": "village-of-gestral",
+      "name": "Gestral Village",
+      "image": "/images/atlas/map-village-of-gestral.jpg",
+      "width": 1920,
+      "height": 1080,
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/village-of-gestral",
+      "kind": "area"
+    },
+    {
+      "id": "esquies-nest",
+      "name": "Esquie's Nest",
+      "image": "/images/atlas/map-esquies-nest.jpg",
+      "width": 1920,
+      "height": 1080,
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/esquies-nest",
+      "kind": "area"
+    },
+    {
+      "id": "stone-wave-cliffs",
+      "name": "Stone Wave Cliffs",
+      "image": "/images/atlas/map-stone-wave-cliffs.jpg",
+      "width": 1920,
+      "height": 1080,
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs",
+      "kind": "area"
+    },
+    {
+      "id": "forgotten-battlefield",
+      "name": "Forgotten Battlefield",
+      "image": "/images/atlas/map-forgotten-battlefield.jpg",
+      "width": 1920,
+      "height": 1080,
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/forgotten-battlefield",
+      "kind": "area"
+    },
+    {
+      "id": "old-lumiere",
+      "name": "Old Lumiere",
+      "image": "/images/atlas/map-old-lumiere.jpg",
+      "width": 1920,
+      "height": 1080,
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/old-lumiere",
+      "kind": "area"
+    },
+    {
+      "id": "visages",
+      "name": "Visages",
+      "image": "/images/atlas/map-visages.jpg",
+      "width": 1920,
+      "height": 1080,
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/visages",
+      "kind": "area"
+    },
+    {
+      "id": "sirene",
+      "name": "Sirene",
+      "image": "/images/atlas/map-sirene.jpg",
+      "width": 1920,
+      "height": 1080,
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/sirene",
+      "kind": "area"
+    },
+    {
+      "id": "the-monolith",
+      "name": "The Monolith",
+      "image": "/images/atlas/map-the-monolith.jpg",
+      "width": 1920,
+      "height": 1080,
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-monolith",
+      "kind": "area"
+    },
+    {
+      "id": "lumiere",
+      "name": "Lumiere",
+      "image": "/images/atlas/map-lumiere.jpg",
+      "width": 1920,
+      "height": 1080,
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/lumiere",
+      "kind": "area"
+    },
+    {
+      "id": "yellow-harvest",
+      "name": "Yellow Harvest",
+      "image": "/images/atlas/map-yellow-harvest.jpg",
+      "width": 1920,
+      "height": 1080,
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/yellow-harvest",
+      "kind": "area"
+    },
+    {
+      "id": "stone-wave-cliffs-cave",
+      "name": "Stone Wave Cliffs Cave",
+      "image": "/images/atlas/map-stone-wave-cliffs-cave.jpg",
+      "width": 1920,
+      "height": 1080,
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs-cave",
+      "kind": "area"
+    },
+    {
+      "id": "falling-leaves",
+      "name": "Falling Leaves",
+      "image": "/images/atlas/map-falling-leaves.jpg",
+      "width": 1920,
+      "height": 1080,
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/falling-leaves",
+      "kind": "area"
+    },
+    {
+      "id": "flying-manor",
+      "name": "Flying Manor",
+      "image": "/images/atlas/map-flying-manor.jpg",
+      "width": 1920,
+      "height": 1080,
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor",
+      "kind": "area"
+    },
+    {
+      "id": "frozen-hearts",
+      "name": "Frozen Hearts",
+      "image": "/images/atlas/map-frozen-hearts.jpg",
+      "width": 1920,
+      "height": 1080,
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/frozen-hearts",
+      "kind": "area"
+    },
+    {
+      "id": "esoteric-ruins",
+      "name": "Esoteric Ruins",
+      "image": "/images/atlas/map-esoteric-ruins.jpg",
+      "width": 1920,
+      "height": 1080,
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/esoteric-ruins",
+      "kind": "area"
+    },
+    {
+      "id": "endless-night-sanctuary",
+      "name": "Endless Night Sanctuary",
+      "image": "/images/atlas/map-endless-night-sanctuary.jpg",
+      "width": 1920,
+      "height": 1080,
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/endless-night-sanctuary",
+      "kind": "area"
+    },
+    {
+      "id": "the-reacher",
+      "name": "The Reacher",
+      "image": "/images/atlas/map-the-reacher.jpg",
+      "width": 1920,
+      "height": 1080,
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-reacher",
+      "kind": "area"
+    },
+    {
+      "id": "renoirs-draft",
+      "name": "Renoir's Draft",
+      "image": "/images/atlas/map-renoirs-draft.jpg",
+      "width": 1920,
+      "height": 1080,
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/renoirs-draft",
+      "kind": "area"
+    },
+    {
+      "id": "versos-drafts",
+      "name": "Verso's Drafts",
+      "image": "/images/atlas/map-versos-drafts.jpg",
+      "width": 1920,
+      "height": 1080,
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts",
+      "kind": "area"
+    }
+  ],
+  "pins": [
+    {
+      "id": "the-continent-marking-break-4",
+      "pictoId": "marking-break",
+      "mapId": "the-continent",
+      "x": 78.96367,
+      "y": 49.84195,
+      "image": "/images/atlas/the-continent-marking-break.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-charging-weakness-6",
+      "pictoId": "charging-weakness",
+      "mapId": "the-continent",
+      "x": 36.99602,
+      "y": 37.53161,
+      "image": "/images/atlas/the-continent-charging-weakness.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-first-offensive-9",
+      "pictoId": "first-offensive",
+      "mapId": "the-continent",
+      "x": 51.36509,
+      "y": 79.38625,
+      "image": "/images/atlas/the-continent-first-offensive.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-accelerating-last-stand-10",
+      "pictoId": "accelerating-last-stand",
+      "mapId": "the-continent",
+      "x": 51.6321,
+      "y": 78.07067,
+      "image": "/images/atlas/the-continent-accelerating-last-stand.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-empowering-break-11",
+      "pictoId": "empowering-break",
+      "mapId": "the-continent",
+      "x": 49.02166,
+      "y": 58.99688,
+      "image": "/images/atlas/the-continent-empowering-break.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-critical-vulnerability-18",
+      "pictoId": "critical-vulnerability",
+      "mapId": "the-continent",
+      "x": 36.58948,
+      "y": 55.05171,
+      "image": "/images/atlas/the-continent-critical-vulnerability.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-death-bomb-21",
+      "pictoId": "death-bomb",
+      "mapId": "the-continent",
+      "x": 51.10282,
+      "y": 76.26443,
+      "image": "/images/atlas/the-continent-death-bomb.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-teamwork-26",
+      "pictoId": "teamwork",
+      "mapId": "the-continent",
+      "x": 51.09979,
+      "y": 76.34338,
+      "image": "/images/atlas/the-continent-teamwork.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-powerful-shield-29",
+      "pictoId": "powerful-shield",
+      "mapId": "the-continent",
+      "x": 78.90174,
+      "y": 49.74144,
+      "image": "/images/atlas/the-continent-powerful-shield.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-charging-mark-33",
+      "pictoId": "charging-mark",
+      "mapId": "the-continent",
+      "x": 79.02887,
+      "y": 49.8012,
+      "image": "/images/atlas/the-continent-charging-mark.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-draining-cleanse-34",
+      "pictoId": "draining-cleanse",
+      "mapId": "the-continent",
+      "x": 36.89314,
+      "y": 37.68296,
+      "image": "/images/atlas/the-continent-draining-cleanse.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-anti-freeze-47",
+      "pictoId": "anti-freeze",
+      "mapId": "the-continent",
+      "x": 58.66725,
+      "y": 54.09188,
+      "image": "/images/atlas/the-continent-anti-freeze.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-survivor-53",
+      "pictoId": "survivor",
+      "mapId": "the-continent",
+      "x": 50.79772,
+      "y": 55.07342,
+      "image": "/images/atlas/the-continent-survivor.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-in-medias-res-57",
+      "pictoId": "in-medias-res",
+      "mapId": "the-continent",
+      "x": 50.34006,
+      "y": 84.13762,
+      "image": "/images/atlas/the-continent-in-medias-res.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-empowering-last-stand-59",
+      "pictoId": "empowering-last-stand",
+      "mapId": "the-continent",
+      "x": 51.18753,
+      "y": 77.70019,
+      "image": "/images/atlas/the-continent-empowering-last-stand.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-sos-rush-67",
+      "pictoId": "sos-rush",
+      "mapId": "the-continent",
+      "x": 44.09081,
+      "y": 61.22332,
+      "image": "/images/atlas/the-continent-sos-rush.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-breaking-death-73",
+      "pictoId": "breaking-death",
+      "mapId": "the-continent",
+      "x": 62.78823,
+      "y": 74.70986,
+      "image": "/images/atlas/the-continent-breaking-death.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-fueling-break-79",
+      "pictoId": "fueling-break",
+      "mapId": "the-continent",
+      "x": 55.69986,
+      "y": 52.42686,
+      "image": "/images/atlas/the-continent-fueling-break.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-breaking-slow-86",
+      "pictoId": "breaking-slow",
+      "mapId": "the-continent",
+      "x": 50.69475,
+      "y": 80.95578,
+      "image": "/images/atlas/the-continent-breaking-slow.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-anti-blight-88",
+      "pictoId": "anti-blight",
+      "mapId": "the-continent",
+      "x": 65.23483,
+      "y": 82.85593,
+      "image": null,
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-anti-burn-89",
+      "pictoId": "anti-burn",
+      "mapId": "the-continent",
+      "x": 58.79888,
+      "y": 53.99971,
+      "image": "/images/atlas/the-continent-anti-burn.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-burning-shots-92",
+      "pictoId": "burning-shots",
+      "mapId": "the-continent",
+      "x": 50.80292,
+      "y": 55.11774,
+      "image": "/images/atlas/the-continent-burning-shots.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-shared-care-95",
+      "pictoId": "shared-care",
+      "mapId": "the-continent",
+      "x": 46.47656,
+      "y": 76.28847,
+      "image": "/images/atlas/the-continent-shared-care.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-solidifying-99",
+      "pictoId": "solidifying",
+      "mapId": "the-continent",
+      "x": 50.28303,
+      "y": 73.91925,
+      "image": "/images/atlas/the-continent-solidifying.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-last-stand-critical-103",
+      "pictoId": "last-stand-critical",
+      "mapId": "the-continent",
+      "x": 51.40487,
+      "y": 78.07067,
+      "image": "/images/atlas/the-continent-last-stand-critical.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-charging-critical-106",
+      "pictoId": "charging-critical",
+      "mapId": "the-continent",
+      "x": 51.41201,
+      "y": 41.59936,
+      "image": "/images/atlas/the-continent-charging-critical.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-accelerating-tint-115",
+      "pictoId": "accelerating-tint",
+      "mapId": "the-continent",
+      "x": 79.02887,
+      "y": 49.8012,
+      "image": "/images/atlas/the-continent-accelerating-tint.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-greater-rush-125",
+      "pictoId": "greater-rush",
+      "mapId": "the-continent",
+      "x": 50.80292,
+      "y": 55.105,
+      "image": "/images/atlas/the-continent-greater-rush.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-shell-on-rush-130",
+      "pictoId": "shell-on-rush",
+      "mapId": "the-continent",
+      "x": 79.09081,
+      "y": 49.83923,
+      "image": "/images/atlas/the-continent-shell-on-rush.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-dead-energy-i-138",
+      "pictoId": "dead-energy-i",
+      "mapId": "the-continent",
+      "x": 50.5444,
+      "y": 85.05708,
+      "image": "/images/atlas/the-continent-dead-energy-i.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-longer-burn-146",
+      "pictoId": "longer-burn",
+      "mapId": "the-continent",
+      "x": 47.70574,
+      "y": 82.0373,
+      "image": "/images/atlas/the-continent-longer-burn.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-protecting-attack-148",
+      "pictoId": "protecting-attack",
+      "mapId": "the-continent",
+      "x": 78.91152,
+      "y": 49.79305,
+      "image": "/images/atlas/the-continent-protecting-attack.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-energising-death-149",
+      "pictoId": "energising-death",
+      "mapId": "the-continent",
+      "x": 50.80153,
+      "y": 55.08878,
+      "image": "/images/atlas/the-continent-energising-death.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-sniper-155",
+      "pictoId": "sniper",
+      "mapId": "the-continent",
+      "x": 55.74654,
+      "y": 55.20181,
+      "image": "/images/atlas/the-continent-sniper.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-quick-break-161",
+      "pictoId": "quick-break",
+      "mapId": "the-continent",
+      "x": 78.74404,
+      "y": 49.42776,
+      "image": "/images/atlas/the-continent-quick-break.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-greater-slow-168",
+      "pictoId": "greater-slow",
+      "mapId": "the-continent",
+      "x": 65.63069,
+      "y": 58.64654,
+      "image": "/images/atlas/the-continent-greater-slow.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-energy-master-174",
+      "pictoId": "energy-master",
+      "mapId": "the-continent",
+      "x": 67.79819,
+      "y": 61.63506,
+      "image": "/images/atlas/the-continent-energy-master.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-energising-gradient-176",
+      "pictoId": "energising-gradient",
+      "mapId": "the-continent",
+      "x": 57.77795,
+      "y": 57.4443,
+      "image": "/images/atlas/the-continent-energising-gradient.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-critical-stun-180",
+      "pictoId": "critical-stun",
+      "mapId": "the-continent",
+      "x": 51.94869,
+      "y": 51.82217,
+      "image": "/images/atlas/the-continent-critical-stun.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-warming-up-182",
+      "pictoId": "warming-up",
+      "mapId": "the-continent",
+      "x": 62.61207,
+      "y": 59.01468,
+      "image": "/images/atlas/the-continent-warming-up.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-healing-boon-192",
+      "pictoId": "healing-boon",
+      "mapId": "the-continent",
+      "x": 36.89043,
+      "y": 37.36077,
+      "image": "/images/atlas/the-continent-healing-boon.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-shielding-death-194",
+      "pictoId": "shielding-death",
+      "mapId": "the-continent",
+      "x": 37.56142,
+      "y": 39.61864,
+      "image": "/images/atlas/the-continent-shielding-death.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-accelerating-heal-202",
+      "pictoId": "accelerating-heal",
+      "mapId": "the-continent",
+      "x": 60.02977,
+      "y": 68.18972,
+      "image": "/images/atlas/the-continent-accelerating-heal.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-charging-tint-207",
+      "pictoId": "charging-tint",
+      "mapId": "the-continent",
+      "x": 48.29324,
+      "y": 57.90125,
+      "image": "/images/atlas/the-continent-charging-tint.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-effective-support-210",
+      "pictoId": "effective-support",
+      "mapId": "the-continent",
+      "x": 72.62105,
+      "y": 31.98453,
+      "image": "/images/atlas/the-continent-effective-support.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-beneficial-contamination-225",
+      "pictoId": "beneficial-contamination",
+      "mapId": "the-continent",
+      "x": 44.0986,
+      "y": 61.28853,
+      "image": "/images/atlas/the-continent-beneficial-contamination.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-exhausting-power-227",
+      "pictoId": "exhausting-power",
+      "mapId": "the-continent",
+      "x": 60.99682,
+      "y": 75.26891,
+      "image": "/images/atlas/the-continent-exhausting-power.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-clea-s-life-240",
+      "pictoId": "clea-s-life",
+      "mapId": "the-continent",
+      "x": 49.72593,
+      "y": 58.80664,
+      "image": "/images/atlas/the-continent-clea-s-life.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-charging-counter-242",
+      "pictoId": "charging-counter",
+      "mapId": "the-continent",
+      "x": 36.89618,
+      "y": 37.49526,
+      "image": "/images/atlas/the-continent-charging-counter.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-energising-stun-247",
+      "pictoId": "energising-stun",
+      "mapId": "the-continent",
+      "x": 49.52296,
+      "y": 58.92214,
+      "image": "/images/atlas/the-continent-energising-stun.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-shielding-tint-252",
+      "pictoId": "shielding-tint",
+      "mapId": "the-continent",
+      "x": 57.22479,
+      "y": 64.96519,
+      "image": "/images/atlas/the-continent-shielding-tint.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-recovery-256",
+      "pictoId": "recovery",
+      "mapId": "the-continent",
+      "x": 49.95152,
+      "y": 79.21203,
+      "image": "/images/atlas/the-continent-recovery.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-energising-shell-260",
+      "pictoId": "energising-shell",
+      "mapId": "the-continent",
+      "x": 68.13997,
+      "y": 76.80803,
+      "image": "/images/atlas/the-continent-energising-shell.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-protecting-tint-261",
+      "pictoId": "protecting-tint",
+      "mapId": "the-continent",
+      "x": 36.89072,
+      "y": 37.42463,
+      "image": "/images/atlas/the-continent-protecting-tint.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-slowing-break-262",
+      "pictoId": "slowing-break",
+      "mapId": "the-continent",
+      "x": 49.31332,
+      "y": 59.09225,
+      "image": "/images/atlas/the-continent-slowing-break.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-burning-death-269",
+      "pictoId": "burning-death",
+      "mapId": "the-continent",
+      "x": 42.08022,
+      "y": 53.9715,
+      "image": "/images/atlas/the-continent-burning-death.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-anti-blight-273",
+      "pictoId": "anti-blight",
+      "mapId": "the-continent",
+      "x": 36.9917,
+      "y": 37.47631,
+      "image": "/images/atlas/the-continent-anti-blight.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-healing-parry-277",
+      "pictoId": "healing-parry",
+      "mapId": "the-continent",
+      "x": 55.79484,
+      "y": 75.44822,
+      "image": "/images/atlas/the-continent-healing-parry.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-energising-heal-282",
+      "pictoId": "energising-heal",
+      "mapId": "the-continent",
+      "x": 46.6609,
+      "y": 72.84068,
+      "image": "/images/atlas/the-continent-energising-heal.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-base-shield-292",
+      "pictoId": "base-shield",
+      "mapId": "the-continent",
+      "x": 55.97822,
+      "y": 49.64456,
+      "image": "/images/atlas/the-continent-base-shield.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-auto-death-294",
+      "pictoId": "auto-death",
+      "mapId": "the-continent",
+      "x": 51.05622,
+      "y": 76.35735,
+      "image": "/images/atlas/the-continent-auto-death.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-solo-fighter-296",
+      "pictoId": "solo-fighter",
+      "mapId": "the-continent",
+      "x": 51.66174,
+      "y": 77.60963,
+      "image": "/images/atlas/the-continent-solo-fighter.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-auto-powerful-299",
+      "pictoId": "auto-powerful",
+      "mapId": "the-continent",
+      "x": 41.13084,
+      "y": 59.03123,
+      "image": "/images/atlas/the-continent-auto-powerful.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-burning-break-301",
+      "pictoId": "burning-break",
+      "mapId": "the-continent",
+      "x": 58.57015,
+      "y": 53.74718,
+      "image": "/images/atlas/the-continent-burning-break.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-energising-start-i-308",
+      "pictoId": "energising-start-i",
+      "mapId": "the-continent",
+      "x": 53.61153,
+      "y": 76.16459,
+      "image": "/images/atlas/the-continent-energising-start-i.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-break-specialist-313",
+      "pictoId": "break-specialist",
+      "mapId": "the-continent",
+      "x": 49.31056,
+      "y": 59.02329,
+      "image": "/images/atlas/the-continent-break-specialist.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-accelerating-shots-314",
+      "pictoId": "accelerating-shots",
+      "mapId": "the-continent",
+      "x": 49.31883,
+      "y": 59.21638,
+      "image": "/images/atlas/the-continent-accelerating-shots.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-exposing-break-316",
+      "pictoId": "exposing-break",
+      "mapId": "the-continent",
+      "x": 36.99314,
+      "y": 37.50757,
+      "image": "/images/atlas/the-continent-exposing-break.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-charging-attack-319",
+      "pictoId": "charging-attack",
+      "mapId": "the-continent",
+      "x": 36.89607,
+      "y": 37.57497,
+      "image": "/images/atlas/the-continent-charging-attack.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-critical-break-321",
+      "pictoId": "critical-break",
+      "mapId": "the-continent",
+      "x": 40.00675,
+      "y": 33.6211,
+      "image": "/images/atlas/the-continent-critical-break.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-anti-stun-324",
+      "pictoId": "anti-stun",
+      "mapId": "the-continent",
+      "x": 67.88974,
+      "y": 71.19515,
+      "image": null,
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-protecting-last-stand-325",
+      "pictoId": "protecting-last-stand",
+      "mapId": "the-continent",
+      "x": 51.40487,
+      "y": 77.63433,
+      "image": "/images/atlas/the-continent-protecting-last-stand.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-longer-rush-329",
+      "pictoId": "longer-rush",
+      "mapId": "the-continent",
+      "x": 55.22061,
+      "y": 55.29506,
+      "image": "/images/atlas/the-continent-longer-rush.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-burn-affinity-330",
+      "pictoId": "burn-affinity",
+      "mapId": "the-continent",
+      "x": 58.6684,
+      "y": 54.11202,
+      "image": "/images/atlas/the-continent-burn-affinity.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-powerful-revive-332",
+      "pictoId": "powerful-revive",
+      "mapId": "the-continent",
+      "x": 51.79132,
+      "y": 76.95633,
+      "image": "/images/atlas/the-continent-powerful-revive.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-energising-revive-338",
+      "pictoId": "energising-revive",
+      "mapId": "the-continent",
+      "x": 61.05852,
+      "y": 75.17193,
+      "image": "/images/atlas/the-continent-energising-revive.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-energising-attack-i-340",
+      "pictoId": "energising-attack-i",
+      "mapId": "the-continent",
+      "x": 50.959,
+      "y": 76.54451,
+      "image": "/images/atlas/the-continent-energising-attack-i.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-charging-burn-341",
+      "pictoId": "charging-burn",
+      "mapId": "the-continent",
+      "x": 51.40791,
+      "y": 41.56862,
+      "image": "/images/atlas/the-continent-charging-burn.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-protecting-heal-343",
+      "pictoId": "protecting-heal",
+      "mapId": "the-continent",
+      "x": 36.99747,
+      "y": 37.57007,
+      "image": "/images/atlas/the-continent-protecting-heal.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-gradient-break-344",
+      "pictoId": "gradient-break",
+      "mapId": "the-continent",
+      "x": 79.17117,
+      "y": 49.57739,
+      "image": "/images/atlas/the-continent-gradient-break.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-powerful-mark-346",
+      "pictoId": "powerful-mark",
+      "mapId": "the-continent",
+      "x": 49.33424,
+      "y": 58.96775,
+      "image": "/images/atlas/the-continent-powerful-mark.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-tainted-348",
+      "pictoId": "tainted",
+      "mapId": "the-continent",
+      "x": 36.99314,
+      "y": 37.55204,
+      "image": "/images/atlas/the-continent-tainted.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-empowering-dodge-357",
+      "pictoId": "empowering-dodge",
+      "mapId": "the-continent",
+      "x": 78.49152,
+      "y": 46.07718,
+      "image": "/images/atlas/the-continent-empowering-dodge.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-powerful-heal-358",
+      "pictoId": "powerful-heal",
+      "mapId": "the-continent",
+      "x": 78.83896,
+      "y": 49.61687,
+      "image": "/images/atlas/the-continent-powerful-heal.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-burning-death-370",
+      "pictoId": "burning-death",
+      "mapId": "the-continent",
+      "x": 58.53933,
+      "y": 53.6202,
+      "image": "/images/atlas/the-continent-burning-death.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-energising-shots-376",
+      "pictoId": "energising-shots",
+      "mapId": "the-continent",
+      "x": 49.42898,
+      "y": 58.95421,
+      "image": "/images/atlas/the-continent-energising-shots.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-breaking-burn-378",
+      "pictoId": "breaking-burn",
+      "mapId": "the-continent",
+      "x": 42.04054,
+      "y": 53.81937,
+      "image": "/images/atlas/the-continent-breaking-burn.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-cheater-381",
+      "pictoId": "cheater",
+      "mapId": "the-continent",
+      "x": 48.90255,
+      "y": 66.85457,
+      "image": "/images/atlas/the-continent-cheater.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-energising-burn-387",
+      "pictoId": "energising-burn",
+      "mapId": "the-continent",
+      "x": 58.60739,
+      "y": 54.1197,
+      "image": "/images/atlas/the-continent-energising-burn.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "the-continent-gradient-breaker-135",
+      "pictoId": "gradient-breaker",
+      "mapId": "the-continent",
+      "x": 49.31883,
+      "y": 59.14742,
+      "image": "/images/atlas/the-continent-gradient-breaker.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent"
+    },
+    {
+      "id": "spring-meadows-cleansing-tint-21",
+      "pictoId": "cleansing-tint",
+      "mapId": "spring-meadows",
+      "x": 39.90133,
+      "y": 31.60189,
+      "image": "/images/atlas/spring-meadows-cleansing-tint.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/spring-meadows"
+    },
+    {
+      "id": "spring-meadows-critical-burn-23",
+      "pictoId": "critical-burn",
+      "mapId": "spring-meadows",
+      "x": 73.01111,
+      "y": 37.52379,
+      "image": "/images/atlas/spring-meadows-critical-burn.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/spring-meadows"
+    },
+    {
+      "id": "spring-meadows-dead-energy-ii-28",
+      "pictoId": "dead-energy-ii",
+      "mapId": "spring-meadows",
+      "x": 43.99705,
+      "y": 48.59458,
+      "image": "/images/atlas/spring-meadows-dead-energy-ii.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/spring-meadows"
+    },
+    {
+      "id": "spring-meadows-augmented-attack-33",
+      "pictoId": "augmented-attack",
+      "mapId": "spring-meadows",
+      "x": 29.81134,
+      "y": 73.56829,
+      "image": "/images/atlas/spring-meadows-augmented-attack.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/spring-meadows"
+    },
+    {
+      "id": "spring-meadows-dodger-41",
+      "pictoId": "dodger",
+      "mapId": "spring-meadows",
+      "x": 79.44443,
+      "y": 70.80709,
+      "image": "/images/atlas/spring-meadows-dodger.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/spring-meadows"
+    },
+    {
+      "id": "spring-meadows-burning-shots-47",
+      "pictoId": "burning-shots",
+      "mapId": "spring-meadows",
+      "x": 38.24603,
+      "y": 49.6764,
+      "image": "/images/atlas/spring-meadows-burning-shots.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/spring-meadows"
+    },
+    {
+      "id": "spring-meadows-empowering-attack-58",
+      "pictoId": "empowering-attack",
+      "mapId": "spring-meadows",
+      "x": 33.20516,
+      "y": 18.68771,
+      "image": "/images/atlas/spring-meadows-empowering-attack.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/spring-meadows"
+    },
+    {
+      "id": "flying-waters-staggering-attack-8",
+      "pictoId": "staggering-attack",
+      "mapId": "flying-waters",
+      "x": 55.38685,
+      "y": 34.87494,
+      "image": "/images/atlas/flying-waters-staggering-attack.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-waters"
+    },
+    {
+      "id": "flying-waters-sos-shell-13",
+      "pictoId": "sos-shell",
+      "mapId": "flying-waters",
+      "x": 47.18666,
+      "y": 77.8646,
+      "image": "/images/atlas/flying-waters-sos-shell.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-waters"
+    },
+    {
+      "id": "flying-waters-versatile-17",
+      "pictoId": "versatile",
+      "mapId": "flying-waters",
+      "x": 34.91201,
+      "y": 29.62345,
+      "image": "/images/atlas/flying-waters-versatile.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-waters"
+    },
+    {
+      "id": "flying-waters-rewarding-mark-45",
+      "pictoId": "rewarding-mark",
+      "mapId": "flying-waters",
+      "x": 52.85087,
+      "y": 45.38489,
+      "image": "/images/atlas/flying-waters-rewarding-mark.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-waters"
+    },
+    {
+      "id": "flying-waters-energising-break-46",
+      "pictoId": "energising-break",
+      "mapId": "flying-waters",
+      "x": 34.64358,
+      "y": 43.97874,
+      "image": "/images/atlas/flying-waters-energising-break.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-waters"
+    },
+    {
+      "id": "flying-waters-augmented-aim-55",
+      "pictoId": "augmented-aim",
+      "mapId": "flying-waters",
+      "x": 64.67037,
+      "y": 25.13908,
+      "image": "/images/atlas/flying-waters-augmented-aim.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-waters"
+    },
+    {
+      "id": "flying-waters-marking-shots-56",
+      "pictoId": "marking-shots",
+      "mapId": "flying-waters",
+      "x": 47.77116,
+      "y": 58.36775,
+      "image": "/images/atlas/flying-waters-marking-shots.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-waters"
+    },
+    {
+      "id": "flying-waters-augmented-counter-i-58",
+      "pictoId": "augmented-counter-i",
+      "mapId": "flying-waters",
+      "x": 39.3167,
+      "y": 31.80317,
+      "image": "/images/atlas/flying-waters-augmented-counter-i.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-waters"
+    },
+    {
+      "id": "ancient-sanctuary-energising-jump-0",
+      "pictoId": "energising-jump",
+      "mapId": "ancient-sanctuary",
+      "x": 59.30312,
+      "y": 94.83625,
+      "image": "/images/atlas/ancient-sanctuary-energising-jump.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/ancient-sanctuary"
+    },
+    {
+      "id": "ancient-sanctuary-breaker-5",
+      "pictoId": "breaker",
+      "mapId": "ancient-sanctuary",
+      "x": 43.57637,
+      "y": 26.3909,
+      "image": "/images/atlas/ancient-sanctuary-breaker.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/ancient-sanctuary"
+    },
+    {
+      "id": "ancient-sanctuary-attack-lifesteal-8",
+      "pictoId": "attack-lifesteal",
+      "mapId": "ancient-sanctuary",
+      "x": 65.35805,
+      "y": 67.78853,
+      "image": "/images/atlas/ancient-sanctuary-attack-lifesteal.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/ancient-sanctuary"
+    },
+    {
+      "id": "ancient-sanctuary-burning-mark-12",
+      "pictoId": "burning-mark",
+      "mapId": "ancient-sanctuary",
+      "x": 51.97069,
+      "y": 78.2401,
+      "image": "/images/atlas/ancient-sanctuary-burning-mark.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/ancient-sanctuary"
+    },
+    {
+      "id": "ancient-sanctuary-energising-start-ii-19",
+      "pictoId": "energising-start-ii",
+      "mapId": "ancient-sanctuary",
+      "x": 67.77539,
+      "y": 55.05951,
+      "image": "/images/atlas/ancient-sanctuary-energising-start-ii.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/ancient-sanctuary"
+    },
+    {
+      "id": "ancient-sanctuary-stun-boost-26",
+      "pictoId": "stun-boost",
+      "mapId": "ancient-sanctuary",
+      "x": 46.51124,
+      "y": 33.46098,
+      "image": "/images/atlas/ancient-sanctuary-stun-boost.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/ancient-sanctuary"
+    },
+    {
+      "id": "village-of-gestral-healing-mark-1",
+      "pictoId": "healing-mark",
+      "mapId": "village-of-gestral",
+      "x": 35.38705,
+      "y": 65.34128,
+      "image": "/images/atlas/village-of-gestral-healing-mark.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/village-of-gestral"
+    },
+    {
+      "id": "village-of-gestral-roulette-5",
+      "pictoId": "roulette",
+      "mapId": "village-of-gestral",
+      "x": 79.09587,
+      "y": 19.18759,
+      "image": "/images/atlas/village-of-gestral-roulette.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/village-of-gestral"
+    },
+    {
+      "id": "village-of-gestral-critical-moment-7",
+      "pictoId": "critical-moment",
+      "mapId": "village-of-gestral",
+      "x": 42.32864,
+      "y": 66.5265,
+      "image": "/images/atlas/village-of-gestral-critical-moment.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/village-of-gestral"
+    },
+    {
+      "id": "village-of-gestral-powerful-shots-10",
+      "pictoId": "powerful-shots",
+      "mapId": "village-of-gestral",
+      "x": 39.4663,
+      "y": 28.76964,
+      "image": "/images/atlas/village-of-gestral-powerful-shots.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/village-of-gestral"
+    },
+    {
+      "id": "esquies-nest-augmented-first-strike-7",
+      "pictoId": "augmented-first-strike",
+      "mapId": "esquies-nest",
+      "x": 62.97104,
+      "y": 45.69973,
+      "image": "/images/atlas/esquies-nest-augmented-first-strike.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/esquies-nest"
+    },
+    {
+      "id": "esquies-nest-energising-start-iii-11",
+      "pictoId": "energising-start-iii",
+      "mapId": "esquies-nest",
+      "x": 49.35212,
+      "y": 70.53473,
+      "image": "/images/atlas/esquies-nest-energising-start-iii.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/esquies-nest"
+    },
+    {
+      "id": "stone-wave-cliffs-breaking-shots-8",
+      "pictoId": "breaking-shots",
+      "mapId": "stone-wave-cliffs",
+      "x": 74.87568,
+      "y": 67.01987,
+      "image": null,
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs"
+    },
+    {
+      "id": "stone-wave-cliffs-sos-power-13",
+      "pictoId": "sos-power",
+      "mapId": "stone-wave-cliffs",
+      "x": 33.71965,
+      "y": 34.07349,
+      "image": "/images/atlas/stone-wave-cliffs-sos-power.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs"
+    },
+    {
+      "id": "stone-wave-cliffs-confident-34",
+      "pictoId": "confident",
+      "mapId": "stone-wave-cliffs",
+      "x": 36.01673,
+      "y": 71.0721,
+      "image": "/images/atlas/stone-wave-cliffs-confident.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs"
+    },
+    {
+      "id": "stone-wave-cliffs-auto-shell-39",
+      "pictoId": "auto-shell",
+      "mapId": "stone-wave-cliffs",
+      "x": 57.311,
+      "y": 65.15799,
+      "image": null,
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs"
+    },
+    {
+      "id": "stone-wave-cliffs-energising-pain-41",
+      "pictoId": "energising-pain",
+      "mapId": "stone-wave-cliffs",
+      "x": 32.18057,
+      "y": 55.56967,
+      "image": "/images/atlas/stone-wave-cliffs-energising-pain.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs"
+    },
+    {
+      "id": "stone-wave-cliffs-enfeebling-mark-53",
+      "pictoId": "enfeebling-mark",
+      "mapId": "stone-wave-cliffs",
+      "x": 61.37028,
+      "y": 40.10327,
+      "image": "/images/atlas/stone-wave-cliffs-enfeebling-mark.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs"
+    },
+    {
+      "id": "stone-wave-cliffs-healing-tint-energy-55",
+      "pictoId": "healing-tint-energy",
+      "mapId": "stone-wave-cliffs",
+      "x": 65.78592,
+      "y": 52.2433,
+      "image": "/images/atlas/stone-wave-cliffs-healing-tint-energy.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs"
+    },
+    {
+      "id": "stone-wave-cliffs-breaking-counter-74",
+      "pictoId": "breaking-counter",
+      "mapId": "stone-wave-cliffs",
+      "x": 33.83209,
+      "y": 70.03644,
+      "image": "/images/atlas/stone-wave-cliffs-breaking-counter.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs"
+    },
+    {
+      "id": "stone-wave-cliffs-defensive-mode-80",
+      "pictoId": "defensive-mode",
+      "mapId": "stone-wave-cliffs",
+      "x": 80.02095,
+      "y": 20.14137,
+      "image": "/images/atlas/stone-wave-cliffs-defensive-mode.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs"
+    },
+    {
+      "id": "stone-wave-cliffs-first-strike-88",
+      "pictoId": "first-strike",
+      "mapId": "stone-wave-cliffs",
+      "x": 32.99249,
+      "y": 40.74953,
+      "image": "/images/atlas/stone-wave-cliffs-first-strike.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs"
+    },
+    {
+      "id": "stone-wave-cliffs-at-death-s-door-59",
+      "pictoId": "at-death-s-door",
+      "mapId": "stone-wave-cliffs",
+      "x": 77.08947,
+      "y": 36.84278,
+      "image": "/images/atlas/stone-wave-cliffs-at-death-s-door.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs"
+    },
+    {
+      "id": "forgotten-battlefield-combo-attack-i-19",
+      "pictoId": "combo-attack-i",
+      "mapId": "forgotten-battlefield",
+      "x": 50.99519,
+      "y": 31.45599,
+      "image": "/images/atlas/forgotten-battlefield-combo-attack-i.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/forgotten-battlefield"
+    },
+    {
+      "id": "forgotten-battlefield-sweet-kill-20",
+      "pictoId": "sweet-kill",
+      "mapId": "forgotten-battlefield",
+      "x": 42.85311,
+      "y": 68.87058,
+      "image": "/images/atlas/forgotten-battlefield-sweet-kill.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/forgotten-battlefield"
+    },
+    {
+      "id": "forgotten-battlefield-energising-death-33",
+      "pictoId": "energising-death",
+      "mapId": "forgotten-battlefield",
+      "x": 52.25619,
+      "y": 70.53319,
+      "image": null,
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/forgotten-battlefield"
+    },
+    {
+      "id": "forgotten-battlefield-revive-tint-energy-34",
+      "pictoId": "revive-tint-energy",
+      "mapId": "forgotten-battlefield",
+      "x": 53.1112,
+      "y": 20.47752,
+      "image": "/images/atlas/forgotten-battlefield-revive-tint-energy.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/forgotten-battlefield"
+    },
+    {
+      "id": "forgotten-battlefield-energising-start-iv-50",
+      "pictoId": "energising-start-iv",
+      "mapId": "forgotten-battlefield",
+      "x": 49.1213,
+      "y": 69.10317,
+      "image": null,
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/forgotten-battlefield"
+    },
+    {
+      "id": "forgotten-battlefield-longer-shell-54",
+      "pictoId": "longer-shell",
+      "mapId": "forgotten-battlefield",
+      "x": 47.37434,
+      "y": 74.56481,
+      "image": "/images/atlas/forgotten-battlefield-longer-shell.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/forgotten-battlefield"
+    },
+    {
+      "id": "forgotten-battlefield-empowering-tint-61",
+      "pictoId": "empowering-tint",
+      "mapId": "forgotten-battlefield",
+      "x": 52.34758,
+      "y": 49.60662,
+      "image": "/images/atlas/forgotten-battlefield-empowering-tint.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/forgotten-battlefield"
+    },
+    {
+      "id": "forgotten-battlefield-energising-parry-62",
+      "pictoId": "energising-parry",
+      "mapId": "forgotten-battlefield",
+      "x": 51.73742,
+      "y": 50.83356,
+      "image": "/images/atlas/forgotten-battlefield-energising-parry.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/forgotten-battlefield"
+    },
+    {
+      "id": "old-lumiere-healing-death-21",
+      "pictoId": "healing-death",
+      "mapId": "old-lumiere",
+      "x": 46.50262,
+      "y": 80.67787,
+      "image": "/images/atlas/old-lumiere-healing-death.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/old-lumiere"
+    },
+    {
+      "id": "old-lumiere-perilous-parry-37",
+      "pictoId": "perilous-parry",
+      "mapId": "old-lumiere",
+      "x": 46.99748,
+      "y": 79.31425,
+      "image": "/images/atlas/old-lumiere-perilous-parry.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/old-lumiere"
+    },
+    {
+      "id": "old-lumiere-auto-rush-53",
+      "pictoId": "auto-rush",
+      "mapId": "old-lumiere",
+      "x": 28.06896,
+      "y": 38.85948,
+      "image": "/images/atlas/old-lumiere-auto-rush.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/old-lumiere"
+    },
+    {
+      "id": "old-lumiere-revive-paradox-56",
+      "pictoId": "revive-paradox",
+      "mapId": "old-lumiere",
+      "x": 52.61824,
+      "y": 77.65321,
+      "image": "/images/atlas/old-lumiere-revive-paradox.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/old-lumiere"
+    },
+    {
+      "id": "visages-powered-attack-10",
+      "pictoId": "powered-attack",
+      "mapId": "visages",
+      "x": 86.0859,
+      "y": 81.88324,
+      "image": "/images/atlas/visages-powered-attack.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/visages"
+    },
+    {
+      "id": "visages-immaculate-16",
+      "pictoId": "immaculate",
+      "mapId": "visages",
+      "x": 62.59175,
+      "y": 14.41204,
+      "image": null,
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/visages"
+    },
+    {
+      "id": "visages-double-burn-22",
+      "pictoId": "double-burn",
+      "mapId": "visages",
+      "x": 71.64812,
+      "y": 95.3199,
+      "image": "/images/atlas/visages-double-burn.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/visages"
+    },
+    {
+      "id": "visages-confident-fighter-24",
+      "pictoId": "confident-fighter",
+      "mapId": "visages",
+      "x": 21.01925,
+      "y": 73.6961,
+      "image": "/images/atlas/visages-confident-fighter.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/visages"
+    },
+    {
+      "id": "visages-healing-share-29",
+      "pictoId": "healing-share",
+      "mapId": "visages",
+      "x": 46.87653,
+      "y": 68.89728,
+      "image": "/images/atlas/visages-healing-share.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/visages"
+    },
+    {
+      "id": "visages-glass-canon-56",
+      "pictoId": "glass-canon",
+      "mapId": "visages",
+      "x": 8.87049,
+      "y": 45.1554,
+      "image": "/images/atlas/visages-glass-canon.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/visages"
+    },
+    {
+      "id": "visages-augmented-counter-ii-79",
+      "pictoId": "augmented-counter-ii",
+      "mapId": "visages",
+      "x": 10.67062,
+      "y": 46.85149,
+      "image": "/images/atlas/visages-augmented-counter-ii.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/visages"
+    },
+    {
+      "id": "sirene-auto-regen-0",
+      "pictoId": "auto-regen",
+      "mapId": "sirene",
+      "x": 32.06856,
+      "y": 37.37287,
+      "image": "/images/atlas/sirene-auto-regen.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/sirene"
+    },
+    {
+      "id": "sirene-powerful-on-shell-8",
+      "pictoId": "powerful-on-shell",
+      "mapId": "sirene",
+      "x": 32.08416,
+      "y": 39.85667,
+      "image": "/images/atlas/sirene-powerful-on-shell.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/sirene"
+    },
+    {
+      "id": "sirene-protecting-death-18",
+      "pictoId": "protecting-death",
+      "mapId": "sirene",
+      "x": 45.57075,
+      "y": 20.93875,
+      "image": "/images/atlas/sirene-protecting-death.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/sirene"
+    },
+    {
+      "id": "sirene-energising-turn-26",
+      "pictoId": "energising-turn",
+      "mapId": "sirene",
+      "x": 86.12288,
+      "y": 66.15303,
+      "image": "/images/atlas/sirene-energising-turn.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/sirene"
+    },
+    {
+      "id": "sirene-effective-heal-35",
+      "pictoId": "effective-heal",
+      "mapId": "sirene",
+      "x": 66.29112,
+      "y": 37.91156,
+      "image": "/images/atlas/sirene-effective-heal.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/sirene"
+    },
+    {
+      "id": "sirene-energising-attack-ii-41",
+      "pictoId": "energising-attack-ii",
+      "mapId": "sirene",
+      "x": 85.47071,
+      "y": 57.98196,
+      "image": null,
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/sirene"
+    },
+    {
+      "id": "sirene-healing-fire-45",
+      "pictoId": "healing-fire",
+      "mapId": "sirene",
+      "x": 49.69364,
+      "y": 44.57859,
+      "image": "/images/atlas/sirene-healing-fire.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/sirene"
+    },
+    {
+      "id": "sirene-anti-charm-58",
+      "pictoId": "anti-charm",
+      "mapId": "sirene",
+      "x": 56.23597,
+      "y": 32.57496,
+      "image": "/images/atlas/sirene-anti-charm.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/sirene"
+    },
+    {
+      "id": "sirene-greater-powerful-71",
+      "pictoId": "greater-powerful",
+      "mapId": "sirene",
+      "x": 85.35665,
+      "y": 58.17774,
+      "image": null,
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/sirene"
+    },
+    {
+      "id": "sirene-double-mark-82",
+      "pictoId": "double-mark",
+      "mapId": "sirene",
+      "x": 85.21702,
+      "y": 58.398,
+      "image": null,
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/sirene"
+    },
+    {
+      "id": "sirene-shield-affinity-93",
+      "pictoId": "shield-affinity",
+      "mapId": "sirene",
+      "x": 59.66655,
+      "y": 74.09065,
+      "image": "/images/atlas/sirene-shield-affinity.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/sirene"
+    },
+    {
+      "id": "sirene-greater-shell-74",
+      "pictoId": "greater-shell",
+      "mapId": "sirene",
+      "x": 64.38596,
+      "y": 52.47386,
+      "image": "/images/atlas/sirene-greater-shell.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/sirene"
+    },
+    {
+      "id": "the-monolith-random-defense-0",
+      "pictoId": "random-defense",
+      "mapId": "the-monolith",
+      "x": 26.13199,
+      "y": 88.59294,
+      "image": "/images/atlas/the-monolith-random-defense.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-monolith"
+    },
+    {
+      "id": "the-monolith-painted-power-23",
+      "pictoId": "painted-power",
+      "mapId": "the-monolith",
+      "x": 81.94638,
+      "y": 40.02438,
+      "image": null,
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-monolith"
+    },
+    {
+      "id": "the-monolith-weakness-gain-33",
+      "pictoId": "weakness-gain",
+      "mapId": "the-monolith",
+      "x": 51.01329,
+      "y": 82.40111,
+      "image": "/images/atlas/the-monolith-weakness-gain.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-monolith"
+    },
+    {
+      "id": "the-monolith-enfeebling-attack-39",
+      "pictoId": "enfeebling-attack",
+      "mapId": "the-monolith",
+      "x": 47.8673,
+      "y": 28.99809,
+      "image": "/images/atlas/the-monolith-enfeebling-attack.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-monolith"
+    },
+    {
+      "id": "the-monolith-second-chance-67",
+      "pictoId": "second-chance",
+      "mapId": "the-monolith",
+      "x": 86.44458,
+      "y": 49.1801,
+      "image": "/images/atlas/the-monolith-second-chance.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-monolith"
+    },
+    {
+      "id": "the-monolith-stay-marked-145",
+      "pictoId": "stay-marked",
+      "mapId": "the-monolith",
+      "x": 30.89985,
+      "y": 84.18567,
+      "image": "/images/atlas/the-monolith-stay-marked.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-monolith"
+    },
+    {
+      "id": "the-monolith-breaking-attack-152",
+      "pictoId": "breaking-attack",
+      "mapId": "the-monolith",
+      "x": 82.74015,
+      "y": 66.23188,
+      "image": "/images/atlas/the-monolith-breaking-attack.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-monolith"
+    },
+    {
+      "id": "the-monolith-combo-attack-ii-164",
+      "pictoId": "combo-attack-ii",
+      "mapId": "the-monolith",
+      "x": 81.36831,
+      "y": 39.9137,
+      "image": "/images/atlas/the-monolith-combo-attack-ii.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-monolith"
+    },
+    {
+      "id": "the-monolith-cleansing-tint-16",
+      "pictoId": "cleansing-tint",
+      "mapId": "the-monolith",
+      "x": 44.8923,
+      "y": 56.3528,
+      "image": "/images/atlas/the-monolith-cleansing-tint.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-monolith"
+    },
+    {
+      "id": "the-monolith-energising-pain-128",
+      "pictoId": "energising-pain",
+      "mapId": "the-monolith",
+      "x": 51.90284,
+      "y": 76.42543,
+      "image": "/images/atlas/the-monolith-energising-pain.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-monolith"
+    },
+    {
+      "id": "lumiere-full-strength-36",
+      "pictoId": "full-strength",
+      "mapId": "lumiere",
+      "x": 37.40126,
+      "y": 40.87316,
+      "image": "/images/atlas/lumiere-full-strength.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/lumiere"
+    },
+    {
+      "id": "lumiere-shortcut-39",
+      "pictoId": "shortcut",
+      "mapId": "lumiere",
+      "x": 70.93891,
+      "y": 29.78335,
+      "image": "/images/atlas/lumiere-shortcut.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/lumiere"
+    },
+    {
+      "id": "lumiere-gradient-fighter-54",
+      "pictoId": "gradient-fighter",
+      "mapId": "lumiere",
+      "x": 43.58584,
+      "y": 57.64078,
+      "image": "/images/atlas/lumiere-gradient-fighter.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/lumiere"
+    },
+    {
+      "id": "lumiere-healing-stun-58",
+      "pictoId": "healing-stun",
+      "mapId": "lumiere",
+      "x": 28.39238,
+      "y": 44.41278,
+      "image": "/images/atlas/lumiere-healing-stun.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/lumiere"
+    },
+    {
+      "id": "lumiere-charging-stun-65",
+      "pictoId": "charging-stun",
+      "mapId": "lumiere",
+      "x": 69.70724,
+      "y": 69.73286,
+      "image": "/images/atlas/lumiere-charging-stun.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/lumiere"
+    },
+    {
+      "id": "lumiere-energising-powerful-67",
+      "pictoId": "energising-powerful",
+      "mapId": "lumiere",
+      "x": 67.15356,
+      "y": 23.14625,
+      "image": "/images/atlas/lumiere-energising-powerful.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/lumiere"
+    },
+    {
+      "id": "lumiere-faster-than-strong-69",
+      "pictoId": "faster-than-strong",
+      "mapId": "lumiere",
+      "x": 40.13239,
+      "y": 66.83752,
+      "image": "/images/atlas/lumiere-faster-than-strong.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/lumiere"
+    },
+    {
+      "id": "lumiere-augmented-counter-iii-79",
+      "pictoId": "augmented-counter-iii",
+      "mapId": "lumiere",
+      "x": 63.52926,
+      "y": 84.63836,
+      "image": "/images/atlas/lumiere-augmented-counter-iii.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/lumiere"
+    },
+    {
+      "id": "lumiere-healing-stun-90",
+      "pictoId": "healing-stun",
+      "mapId": "lumiere",
+      "x": 27.19501,
+      "y": 45.7279,
+      "image": "/images/atlas/lumiere-healing-stun.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/lumiere"
+    },
+    {
+      "id": "yellow-harvest-death-bomb-4",
+      "pictoId": "death-bomb",
+      "mapId": "yellow-harvest",
+      "x": 55.00507,
+      "y": 54.06243,
+      "image": "/images/atlas/yellow-harvest-death-bomb.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/yellow-harvest"
+    },
+    {
+      "id": "yellow-harvest-auto-death-15",
+      "pictoId": "auto-death",
+      "mapId": "yellow-harvest",
+      "x": 57.23804,
+      "y": 65.91675,
+      "image": "/images/atlas/yellow-harvest-auto-death.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/yellow-harvest"
+    },
+    {
+      "id": "yellow-harvest-teamwork-22",
+      "pictoId": "teamwork",
+      "mapId": "yellow-harvest",
+      "x": 57.34402,
+      "y": 66.19079,
+      "image": "/images/atlas/yellow-harvest-teamwork.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/yellow-harvest"
+    },
+    {
+      "id": "stone-wave-cliffs-cave-exhausting-power-3",
+      "pictoId": "exhausting-power",
+      "mapId": "stone-wave-cliffs-cave",
+      "x": 55.21399,
+      "y": 24.88719,
+      "image": "/images/atlas/stone-wave-cliffs-cave-exhausting-power.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs-cave"
+    },
+    {
+      "id": "stone-wave-cliffs-cave-energising-revive-5",
+      "pictoId": "energising-revive",
+      "mapId": "stone-wave-cliffs-cave",
+      "x": 56.97518,
+      "y": 27.47931,
+      "image": "/images/atlas/stone-wave-cliffs-cave-energising-revive.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs-cave"
+    },
+    {
+      "id": "falling-leaves-beneficial-contamination-2",
+      "pictoId": "beneficial-contamination",
+      "mapId": "falling-leaves",
+      "x": 43.50114,
+      "y": 48.81892,
+      "image": "/images/atlas/falling-leaves-beneficial-contamination.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/falling-leaves"
+    },
+    {
+      "id": "falling-leaves-sos-rush-15",
+      "pictoId": "sos-rush",
+      "mapId": "falling-leaves",
+      "x": 51.10388,
+      "y": 41.50629,
+      "image": "/images/atlas/falling-leaves-sos-rush.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/falling-leaves"
+    },
+    {
+      "id": "flying-manor-energising-stun-3",
+      "pictoId": "energising-stun",
+      "mapId": "flying-manor",
+      "x": 74.18943,
+      "y": 38.74654,
+      "image": "/images/atlas/flying-manor-energising-stun.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor"
+    },
+    {
+      "id": "flying-manor-powerful-revive-12",
+      "pictoId": "powerful-revive",
+      "mapId": "flying-manor",
+      "x": 25.39187,
+      "y": 50.98331,
+      "image": "/images/atlas/flying-manor-powerful-revive.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor"
+    },
+    {
+      "id": "flying-manor-empowering-break-23",
+      "pictoId": "empowering-break",
+      "mapId": "flying-manor",
+      "x": 14.69907,
+      "y": 24.73947,
+      "image": "/images/atlas/flying-manor-empowering-break.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor"
+    },
+    {
+      "id": "flying-manor-slowing-break-35",
+      "pictoId": "slowing-break",
+      "mapId": "flying-manor",
+      "x": 27.97165,
+      "y": 16.81399,
+      "image": "/images/atlas/flying-manor-slowing-break.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor"
+    },
+    {
+      "id": "flying-manor-powerful-mark-36",
+      "pictoId": "powerful-mark",
+      "mapId": "flying-manor",
+      "x": 35.68153,
+      "y": 19.51453,
+      "image": "/images/atlas/flying-manor-powerful-mark.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor"
+    },
+    {
+      "id": "flying-manor-roulette-50",
+      "pictoId": "roulette",
+      "mapId": "flying-manor",
+      "x": 68.17554,
+      "y": 67.12404,
+      "image": "/images/atlas/flying-manor-roulette.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor"
+    },
+    {
+      "id": "flying-manor-break-specialist-57",
+      "pictoId": "break-specialist",
+      "mapId": "flying-manor",
+      "x": 27.9106,
+      "y": 16.96204,
+      "image": "/images/atlas/flying-manor-break-specialist.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor"
+    },
+    {
+      "id": "flying-manor-accelerating-shots-60",
+      "pictoId": "accelerating-shots",
+      "mapId": "flying-manor",
+      "x": 28.12982,
+      "y": 16.48318,
+      "image": "/images/atlas/flying-manor-accelerating-shots.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor"
+    },
+    {
+      "id": "flying-manor-painter-74",
+      "pictoId": "painter",
+      "mapId": "flying-manor",
+      "x": 66.33959,
+      "y": 61.46421,
+      "image": "/images/atlas/flying-manor-painter.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor"
+    },
+    {
+      "id": "flying-manor-clea-s-life-76",
+      "pictoId": "clea-s-life",
+      "mapId": "flying-manor",
+      "x": 52.73809,
+      "y": 27.45085,
+      "image": "/images/atlas/flying-manor-clea-s-life.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor"
+    },
+    {
+      "id": "flying-manor-energising-shots-82",
+      "pictoId": "energising-shots",
+      "mapId": "flying-manor",
+      "x": 34.43424,
+      "y": 27.1205,
+      "image": "/images/atlas/flying-manor-energising-shots.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor"
+    },
+    {
+      "id": "flying-manor-gradient-breaker-65",
+      "pictoId": "gradient-breaker",
+      "mapId": "flying-manor",
+      "x": 28.0442,
+      "y": 16.68159,
+      "image": "/images/atlas/flying-manor-gradient-breaker.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor"
+    },
+    {
+      "id": "frozen-hearts-burning-death-8",
+      "pictoId": "burning-death",
+      "mapId": "frozen-hearts",
+      "x": 59.38005,
+      "y": 63.41623,
+      "image": "/images/atlas/frozen-hearts-burning-death.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/frozen-hearts"
+    },
+    {
+      "id": "frozen-hearts-energising-burn-15",
+      "pictoId": "energising-burn",
+      "mapId": "frozen-hearts",
+      "x": 59.66173,
+      "y": 46.30571,
+      "image": "/images/atlas/frozen-hearts-energising-burn.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/frozen-hearts"
+    },
+    {
+      "id": "frozen-hearts-burning-break-16",
+      "pictoId": "burning-break",
+      "mapId": "frozen-hearts",
+      "x": 46.17385,
+      "y": 55.09409,
+      "image": "/images/atlas/frozen-hearts-burning-break.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/frozen-hearts"
+    },
+    {
+      "id": "frozen-hearts-anti-freeze-27",
+      "pictoId": "anti-freeze",
+      "mapId": "frozen-hearts",
+      "x": 70.29454,
+      "y": 52.04601,
+      "image": "/images/atlas/frozen-hearts-anti-freeze.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/frozen-hearts"
+    },
+    {
+      "id": "frozen-hearts-anti-burn-68",
+      "pictoId": "anti-burn",
+      "mapId": "frozen-hearts",
+      "x": 36.14395,
+      "y": 14.87467,
+      "image": "/images/atlas/frozen-hearts-anti-burn.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/frozen-hearts"
+    },
+    {
+      "id": "frozen-hearts-burn-affinity-77",
+      "pictoId": "burn-affinity",
+      "mapId": "frozen-hearts",
+      "x": 57.05693,
+      "y": 52.01868,
+      "image": "/images/atlas/frozen-hearts-burn-affinity.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/frozen-hearts"
+    },
+    {
+      "id": "esoteric-ruins-protecting-heal-7",
+      "pictoId": "protecting-heal",
+      "mapId": "esoteric-ruins",
+      "x": 60.72526,
+      "y": 71.49512,
+      "image": "/images/atlas/esoteric-ruins-protecting-heal.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/esoteric-ruins"
+    },
+    {
+      "id": "endless-night-sanctuary-shell-on-rush-1",
+      "pictoId": "shell-on-rush",
+      "mapId": "endless-night-sanctuary",
+      "x": 69.82297,
+      "y": 15.34453,
+      "image": "/images/atlas/endless-night-sanctuary-shell-on-rush.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/endless-night-sanctuary"
+    },
+    {
+      "id": "endless-night-sanctuary-quick-break-5",
+      "pictoId": "quick-break",
+      "mapId": "endless-night-sanctuary",
+      "x": 72.41052,
+      "y": 40.70084,
+      "image": "/images/atlas/endless-night-sanctuary-quick-break.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/endless-night-sanctuary"
+    },
+    {
+      "id": "endless-night-sanctuary-marking-break-12",
+      "pictoId": "marking-break",
+      "mapId": "endless-night-sanctuary",
+      "x": 69.95476,
+      "y": 15.63426,
+      "image": "/images/atlas/endless-night-sanctuary-marking-break.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/endless-night-sanctuary"
+    },
+    {
+      "id": "endless-night-sanctuary-gradient-break-17",
+      "pictoId": "gradient-break",
+      "mapId": "endless-night-sanctuary",
+      "x": 51.6451,
+      "y": 50.08073,
+      "image": "/images/atlas/endless-night-sanctuary-gradient-break.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/endless-night-sanctuary"
+    },
+    {
+      "id": "endless-night-sanctuary-powerful-heal-29",
+      "pictoId": "powerful-heal",
+      "mapId": "endless-night-sanctuary",
+      "x": 69.95916,
+      "y": 15.18706,
+      "image": "/images/atlas/endless-night-sanctuary-powerful-heal.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/endless-night-sanctuary"
+    },
+    {
+      "id": "endless-night-sanctuary-accelerating-tint-31",
+      "pictoId": "accelerating-tint",
+      "mapId": "endless-night-sanctuary",
+      "x": 69.83451,
+      "y": 15.24197,
+      "image": "/images/atlas/endless-night-sanctuary-accelerating-tint.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/endless-night-sanctuary"
+    },
+    {
+      "id": "endless-night-sanctuary-protecting-attack-37",
+      "pictoId": "protecting-attack",
+      "mapId": "endless-night-sanctuary",
+      "x": 69.95476,
+      "y": 15.49242,
+      "image": "/images/atlas/endless-night-sanctuary-protecting-attack.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/endless-night-sanctuary"
+    },
+    {
+      "id": "endless-night-sanctuary-powerful-shield-41",
+      "pictoId": "powerful-shield",
+      "mapId": "endless-night-sanctuary",
+      "x": 69.95916,
+      "y": 15.34346,
+      "image": "/images/atlas/endless-night-sanctuary-powerful-shield.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/endless-night-sanctuary"
+    },
+    {
+      "id": "the-reacher-charging-counter-0",
+      "pictoId": "charging-counter",
+      "mapId": "the-reacher",
+      "x": 37.97494,
+      "y": 65.5977,
+      "image": "/images/atlas/the-reacher-charging-counter.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-reacher"
+    },
+    {
+      "id": "the-reacher-healing-boon-20",
+      "pictoId": "healing-boon",
+      "mapId": "the-reacher",
+      "x": 55.29998,
+      "y": 34.4987,
+      "image": "/images/atlas/the-reacher-healing-boon.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-reacher"
+    },
+    {
+      "id": "the-reacher-charging-weakness-23",
+      "pictoId": "charging-weakness",
+      "mapId": "the-reacher",
+      "x": 60.65954,
+      "y": 69.16115,
+      "image": "/images/atlas/the-reacher-charging-weakness.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-reacher"
+    },
+    {
+      "id": "the-reacher-exposing-break-39",
+      "pictoId": "exposing-break",
+      "mapId": "the-reacher",
+      "x": 60.66383,
+      "y": 68.97813,
+      "image": "/images/atlas/the-reacher-exposing-break.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-reacher"
+    },
+    {
+      "id": "the-reacher-draining-cleanse-40",
+      "pictoId": "draining-cleanse",
+      "mapId": "the-reacher",
+      "x": 23.5627,
+      "y": 49.24663,
+      "image": "/images/atlas/the-reacher-draining-cleanse.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-reacher"
+    },
+    {
+      "id": "the-reacher-longer-shell-48",
+      "pictoId": "longer-shell",
+      "mapId": "the-reacher",
+      "x": 36.21653,
+      "y": 41.11524,
+      "image": null,
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-reacher"
+    },
+    {
+      "id": "the-reacher-tainted-68",
+      "pictoId": "tainted",
+      "mapId": "the-reacher",
+      "x": 60.65525,
+      "y": 69.3213,
+      "image": "/images/atlas/the-reacher-tainted.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-reacher"
+    },
+    {
+      "id": "the-reacher-protecting-heal-74",
+      "pictoId": "protecting-heal",
+      "mapId": "the-reacher",
+      "x": 60.52556,
+      "y": 68.73618,
+      "image": "/images/atlas/the-reacher-protecting-heal.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-reacher"
+    },
+    {
+      "id": "the-reacher-protecting-tint-75",
+      "pictoId": "protecting-tint",
+      "mapId": "the-reacher",
+      "x": 57.07037,
+      "y": 78.66984,
+      "image": "/images/atlas/the-reacher-protecting-tint.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-reacher"
+    },
+    {
+      "id": "the-reacher-anti-blight-83",
+      "pictoId": "anti-blight",
+      "mapId": "the-reacher",
+      "x": 60.65575,
+      "y": 68.79979,
+      "image": "/images/atlas/the-reacher-anti-blight.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-reacher"
+    },
+    {
+      "id": "the-reacher-charging-attack-85",
+      "pictoId": "charging-attack",
+      "mapId": "the-reacher",
+      "x": 37.12147,
+      "y": 57.77677,
+      "image": "/images/atlas/the-reacher-charging-attack.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-reacher"
+    },
+    {
+      "id": "renoirs-draft-rush-on-powerful-12",
+      "pictoId": "rush-on-powerful",
+      "mapId": "renoirs-draft",
+      "x": 44.49025,
+      "y": 13.52026,
+      "image": "/images/atlas/renoirs-draft-rush-on-powerful.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/renoirs-draft"
+    },
+    {
+      "id": "renoirs-draft-charging-critical-13",
+      "pictoId": "charging-critical",
+      "mapId": "renoirs-draft",
+      "x": 38.17616,
+      "y": 38.94358,
+      "image": "/images/atlas/renoirs-draft-charging-critical.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/renoirs-draft"
+    },
+    {
+      "id": "renoirs-draft-quick-break-29",
+      "pictoId": "quick-break",
+      "mapId": "renoirs-draft",
+      "x": 30.20314,
+      "y": 85.87825,
+      "image": null,
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/renoirs-draft"
+    },
+    {
+      "id": "versos-drafts-gradient-overcharge-2",
+      "pictoId": "gradient-overcharge",
+      "mapId": "versos-drafts",
+      "x": 62.09798,
+      "y": 32.1307,
+      "image": "/images/atlas/versos-drafts-gradient-overcharge.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts"
+    },
+    {
+      "id": "versos-drafts-gradient-parry-5",
+      "pictoId": "gradient-parry",
+      "mapId": "versos-drafts",
+      "x": 43.12474,
+      "y": 75.00495,
+      "image": "/images/atlas/versos-drafts-gradient-parry.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts"
+    },
+    {
+      "id": "versos-drafts-empowering-jumps-10",
+      "pictoId": "empowering-jumps",
+      "mapId": "versos-drafts",
+      "x": 49.35052,
+      "y": 47.50755,
+      "image": null,
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts"
+    },
+    {
+      "id": "versos-drafts-alternating-critical-21",
+      "pictoId": "alternating-critical",
+      "mapId": "versos-drafts",
+      "x": 42.72909,
+      "y": 26.53742,
+      "image": "/images/atlas/versos-drafts-alternating-critical.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts"
+    },
+    {
+      "id": "versos-drafts-ap-discount-23",
+      "pictoId": "ap-discount",
+      "mapId": "versos-drafts",
+      "x": 62.72541,
+      "y": 51.0064,
+      "image": "/images/atlas/versos-drafts-ap-discount.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts"
+    },
+    {
+      "id": "versos-drafts-empowered-healer-26",
+      "pictoId": "empowered-healer",
+      "mapId": "versos-drafts",
+      "x": 45.79391,
+      "y": 83.69801,
+      "image": "/images/atlas/versos-drafts-empowered-healer.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts"
+    },
+    {
+      "id": "versos-drafts-frenzy-52",
+      "pictoId": "frenzy",
+      "mapId": "versos-drafts",
+      "x": 75.95917,
+      "y": 66.87976,
+      "image": "/images/atlas/versos-drafts-frenzy.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts"
+    },
+    {
+      "id": "versos-drafts-longer-break-66",
+      "pictoId": "longer-break",
+      "mapId": "versos-drafts",
+      "x": 47.25805,
+      "y": 78.54732,
+      "image": "/images/atlas/versos-drafts-longer-break.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts"
+    },
+    {
+      "id": "versos-drafts-feint-71",
+      "pictoId": "feint",
+      "mapId": "versos-drafts",
+      "x": 52.9468,
+      "y": 27.41393,
+      "image": "/images/atlas/versos-drafts-feint.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts"
+    },
+    {
+      "id": "versos-drafts-slowing-attack-78",
+      "pictoId": "slowing-attack",
+      "mapId": "versos-drafts",
+      "x": 40.98173,
+      "y": 71.4029,
+      "image": "/images/atlas/versos-drafts-slowing-attack.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts"
+    },
+    {
+      "id": "versos-drafts-damage-share-87",
+      "pictoId": "damage-share",
+      "mapId": "versos-drafts",
+      "x": 48.79691,
+      "y": 67.83076,
+      "image": "/images/atlas/versos-drafts-damage-share.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts"
+    },
+    {
+      "id": "versos-drafts-trigger-happy-105",
+      "pictoId": "trigger-happy",
+      "mapId": "versos-drafts",
+      "x": 52.7513,
+      "y": 48.77467,
+      "image": "/images/atlas/versos-drafts-trigger-happy.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts"
+    },
+    {
+      "id": "versos-drafts-consuming-attack-109",
+      "pictoId": "consuming-attack",
+      "mapId": "versos-drafts",
+      "x": 62.00145,
+      "y": 50.9206,
+      "image": "/images/atlas/versos-drafts-consuming-attack.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts"
+    },
+    {
+      "id": "versos-drafts-sos-healing-tint-120",
+      "pictoId": "sos-healing-tint",
+      "mapId": "versos-drafts",
+      "x": 50.07724,
+      "y": 74.06653,
+      "image": "/images/atlas/versos-drafts-sos-healing-tint.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts"
+    },
+    {
+      "id": "flying-manor-empowering-parry-acquisition",
+      "pictoId": "empowering-parry",
+      "mapId": "flying-manor",
+      "x": 27.77083772547826,
+      "y": 16.830090406610054,
+      "image": "/images/atlas/flying-manor-empowering-parry.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor",
+      "acquisitionUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/517708",
+      "noteFr": "Vaincre Fusoka, puis acheter pour 97 800 Chromas.",
+      "noteEn": "Defeat Fusoka, then buy for 97,800 Chroma."
+    },
+    {
+      "id": "renoirs-draft-aegis-revival-acquisition",
+      "pictoId": "aegis-revival",
+      "mapId": "renoirs-draft",
+      "x": 44.22622986236391,
+      "y": 37.366810799593964,
+      "image": "/images/atlas/renoirs-draft-aegis-revival.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/renoirs-draft",
+      "acquisitionUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/519168",
+      "noteFr": "Acheter chez Grour pour 117 240 Chromas.",
+      "noteEn": "Buy from Grour for 117,240 Chroma."
+    },
+    {
+      "id": "the-monolith-energising-cleanse-acquisition",
+      "pictoId": "energising-cleanse",
+      "mapId": "the-monolith",
+      "x": 43.72105747237551,
+      "y": 61.74586162063349,
+      "image": "/images/atlas/the-monolith-energising-cleanse.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-monolith",
+      "acquisitionUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/517974",
+      "noteFr": "Vaincre Mistra, puis acheter pour 40 800 Chromas.",
+      "noteEn": "Defeat Mistra, then buy for 40,800 Chroma."
+    },
+    {
+      "id": "the-monolith-greater-defenceless-acquisition",
+      "pictoId": "greater-defenceless",
+      "mapId": "the-monolith",
+      "x": 47.29051069725454,
+      "y": 29.96506340797822,
+      "image": "/images/atlas/the-monolith-greater-defenceless.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-monolith",
+      "acquisitionUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/519219",
+      "noteFr": "Vaincre Melosh, puis acheter pour 47 600 Chromas.",
+      "noteEn": "Defeat Melosh, then buy for 47,600 Chroma."
+    },
+    {
+      "id": "old-lumiere-healing-counter-acquisition",
+      "pictoId": "healing-counter",
+      "mapId": "old-lumiere",
+      "x": 49.31030482557048,
+      "y": 87.62175197146149,
+      "image": "/images/atlas/old-lumiere-healing-counter.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/old-lumiere",
+      "acquisitionUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/517452",
+      "noteFr": "Acheter chez Mandelgo pour 20 400 Chromas.",
+      "noteEn": "Buy from Mandelgo for 20,400 Chroma."
+    },
+    {
+      "id": "old-lumiere-longer-powerful-acquisition",
+      "pictoId": "longer-powerful",
+      "mapId": "old-lumiere",
+      "x": 49.31030482557048,
+      "y": 87.62175197146149,
+      "image": "/images/atlas/old-lumiere-longer-powerful.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/old-lumiere",
+      "acquisitionUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/517442",
+      "noteFr": "Acheter chez Mandelgo pour 20 400 Chromas.",
+      "noteEn": "Buy from Mandelgo for 20,400 Chroma."
+    },
+    {
+      "id": "forgotten-battlefield-inverted-affinity-acquisition",
+      "pictoId": "inverted-affinity",
+      "mapId": "forgotten-battlefield",
+      "x": 51.69340222904939,
+      "y": 43.32702971701252,
+      "image": "/images/atlas/forgotten-battlefield-inverted-affinity.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/forgotten-battlefield",
+      "acquisitionUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/517456",
+      "noteFr": "Acheter chez Kasumi pour 9 870 Chromas.",
+      "noteEn": "Buy from Kasumi for 9,870 Chroma."
+    },
+    {
+      "id": "flying-waters-exposing-attack-acquisition",
+      "pictoId": "exposing-attack",
+      "mapId": "flying-waters",
+      "x": 66.3853823186436,
+      "y": 39.806712882067075,
+      "image": "/images/atlas/flying-waters-exposing-attack.jpg",
+      "precision": "area",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-waters",
+      "acquisitionUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/517407",
+      "noteFr": "Vaincre Noco, puis acheter pour 3 600 Chromas.",
+      "noteEn": "Defeat Noco, then buy for 3,600 Chroma."
+    },
+    {
+      "id": "the-continent-combo-attack-iii-acquisition",
+      "pictoId": "combo-attack-iii",
+      "mapId": "the-continent",
+      "x": 50.111952848161536,
+      "y": 76.83340412367698,
+      "image": "/images/atlas/the-continent-combo-attack-iii.jpg",
+      "precision": "region",
+      "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent",
+      "acquisitionUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/517739",
+      "noteFr": "Vaincre Sakapatate robuste chromatique dans l’Arène sombre des Gestrals.",
+      "noteEn": "Defeat Chromatic Robust Sakapatate in the Dark Gestral Arena."
+    }
+  ],
+  "videos": [
+    {
+      "pictoId": "sos-shell",
+      "url": "https://www.youtube.com/watch?v=0ZDNQ4S1pvQ&t=0s",
+      "seconds": 0,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-2-flying-waters-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "marking-shots",
+      "url": "https://www.youtube.com/watch?v=0ZDNQ4S1pvQ&t=66s",
+      "seconds": 66,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-2-flying-waters-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "exposing-attack",
+      "url": "https://www.youtube.com/watch?v=0ZDNQ4S1pvQ&t=193s",
+      "seconds": 193,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-2-flying-waters-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "augmented-aim",
+      "url": "https://www.youtube.com/watch?v=0ZDNQ4S1pvQ&t=363s",
+      "seconds": 363,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-2-flying-waters-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "staggering-attack",
+      "url": "https://www.youtube.com/watch?v=0ZDNQ4S1pvQ&t=432s",
+      "seconds": 432,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-2-flying-waters-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "rewarding-mark",
+      "url": "https://www.youtube.com/watch?v=0ZDNQ4S1pvQ&t=440s",
+      "seconds": 440,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-2-flying-waters-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "augmented-counter-i",
+      "url": "https://www.youtube.com/watch?v=0ZDNQ4S1pvQ&t=609s",
+      "seconds": 609,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-2-flying-waters-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "versatile",
+      "url": "https://www.youtube.com/watch?v=0ZDNQ4S1pvQ&t=633s",
+      "seconds": 633,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-2-flying-waters-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "energising-break",
+      "url": "https://www.youtube.com/watch?v=0ZDNQ4S1pvQ&t=742s",
+      "seconds": 742,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-2-flying-waters-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "augmented-first-strike",
+      "url": "https://www.youtube.com/watch?v=SVISoqa3d0I&t=125s",
+      "seconds": 125,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-5-esquies-nest-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "energising-start-iii",
+      "url": "https://www.youtube.com/watch?v=SVISoqa3d0I&t=243s",
+      "seconds": 243,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-5-esquies-nest-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "confident",
+      "url": "https://www.youtube.com/watch?v=PkOOPIl6mL8&t=5s",
+      "seconds": 5,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-6-stone-wave-cliffs-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "breaking-counter",
+      "url": "https://www.youtube.com/watch?v=PkOOPIl6mL8&t=22s",
+      "seconds": 22,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-6-stone-wave-cliffs-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "energising-pain",
+      "url": "https://www.youtube.com/watch?v=PkOOPIl6mL8&t=136s",
+      "seconds": 136,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-6-stone-wave-cliffs-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "first-strike",
+      "url": "https://www.youtube.com/watch?v=PkOOPIl6mL8&t=178s",
+      "seconds": 178,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-6-stone-wave-cliffs-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "sos-power",
+      "url": "https://www.youtube.com/watch?v=PkOOPIl6mL8&t=262s",
+      "seconds": 262,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-6-stone-wave-cliffs-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "auto-shell",
+      "url": "https://www.youtube.com/watch?v=PkOOPIl6mL8&t=493s",
+      "seconds": 493,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-6-stone-wave-cliffs-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "perilous-parry",
+      "url": "https://www.youtube.com/watch?v=PkOOPIl6mL8&t=749s",
+      "seconds": 749,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-6-stone-wave-cliffs-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "breaking-shots",
+      "url": "https://www.youtube.com/watch?v=PkOOPIl6mL8&t=793s",
+      "seconds": 793,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-6-stone-wave-cliffs-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "enfeebling-mark",
+      "url": "https://www.youtube.com/watch?v=PkOOPIl6mL8&t=891s",
+      "seconds": 891,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-6-stone-wave-cliffs-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "healing-tint-energy",
+      "url": "https://www.youtube.com/watch?v=PkOOPIl6mL8&t=938s",
+      "seconds": 938,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-6-stone-wave-cliffs-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "at-death-s-door",
+      "url": "https://www.youtube.com/watch?v=PkOOPIl6mL8&t=972s",
+      "seconds": 972,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-6-stone-wave-cliffs-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "defensive-mode",
+      "url": "https://www.youtube.com/watch?v=PkOOPIl6mL8&t=1047s",
+      "seconds": 1047,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-6-stone-wave-cliffs-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "longer-shell",
+      "url": "https://www.youtube.com/watch?v=yxeI68szlKs&t=17s",
+      "seconds": 17,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-7-forgotten-battlefield-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "energising-start-iv",
+      "url": "https://www.youtube.com/watch?v=yxeI68szlKs&t=48s",
+      "seconds": 48,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-7-forgotten-battlefield-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "sweet-kill",
+      "url": "https://www.youtube.com/watch?v=yxeI68szlKs&t=133s",
+      "seconds": 133,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-7-forgotten-battlefield-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "energising-death",
+      "url": "https://www.youtube.com/watch?v=yxeI68szlKs&t=206s",
+      "seconds": 206,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-7-forgotten-battlefield-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "energising-parry",
+      "url": "https://www.youtube.com/watch?v=yxeI68szlKs&t=327s",
+      "seconds": 327,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-7-forgotten-battlefield-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "empowering-tint",
+      "url": "https://www.youtube.com/watch?v=yxeI68szlKs&t=347s",
+      "seconds": 347,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-7-forgotten-battlefield-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "inverted-affinity",
+      "url": "https://www.youtube.com/watch?v=yxeI68szlKs&t=425s",
+      "seconds": 425,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-7-forgotten-battlefield-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "combo-attack-i",
+      "url": "https://www.youtube.com/watch?v=yxeI68szlKs&t=468s",
+      "seconds": 468,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-7-forgotten-battlefield-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "revive-tint-energy",
+      "url": "https://www.youtube.com/watch?v=yxeI68szlKs&t=545s",
+      "seconds": 545,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-7-forgotten-battlefield-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "piercing-shot",
+      "url": "https://www.youtube.com/watch?v=yxeI68szlKs&t=804s",
+      "seconds": 804,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-7-forgotten-battlefield-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "powerful-shots",
+      "url": "https://www.youtube.com/watch?v=yxeI68szlKs&t=812s",
+      "seconds": 812,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-7-forgotten-battlefield-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "tainted",
+      "url": "https://www.youtube.com/watch?v=yxeI68szlKs&t=858s",
+      "seconds": 858,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-7-forgotten-battlefield-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    },
+    {
+      "pictoId": "rejuvenating-revive",
+      "url": "https://www.youtube.com/watch?v=yxeI68szlKs&t=895s",
+      "seconds": 895,
+      "sourceUrl": "https://www.weareplaystation.fr/communautes/clair-obscur-expedition-33/astuces/wiki/clair-obscur-expedition-33-chapter-7-forgotten-battlefield-all-collectible-locations",
+      "author": "Guide vidéo référencé par Sakurasoull sur WeArePlayStation"
+    }
+  ],
+  "extras": [
+    {
+      "pictoId": "clea-s-death",
+      "image": "/images/atlas/guide-clea-s-death.png",
+      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/570987",
+      "noteFr": "Vaincre Cléa déchaînée via son tableau de la Tour éternelle. Cléa originale doit déjà être vaincue.",
+      "noteEn": "Defeat Clea Unleashed through her Endless Tower painting. First defeat the original Clea."
+    },
+    {
+      "pictoId": "first-life",
+      "image": "/images/atlas/guide-first-life.png",
+      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/570986",
+      "noteFr": "Vaincre le Maître des lampes chromatique via son tableau de la Tour éternelle.",
+      "noteEn": "Defeat Chromatic Lampmaster through his Endless Tower painting."
+    },
+    {
+      "pictoId": "double-third",
+      "image": "/images/atlas/guide-double-third.png",
+      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/570894",
+      "noteFr": "Après le drapeau Terrain de jeux ouvert, vaincre le groupe Barbasucette et Machinepieds sur la falaise.",
+      "noteEn": "Past the Open Playground flag, defeat the Barbasucette and Machinepieds group on the cliff."
+    }
+  ]
+}
