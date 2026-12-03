@@ -185,6 +185,14 @@
       "supplied_by": "Noam",
       "attribution": "Visuel de Clair Obscur: Expedition 33 fourni pour cette mise en page. Jeu © Sandfall Interactive / Kepler Interactive.",
       "integration_note": "Ouverture du site ; la provenance précise de cette capture n’a pas été vérifiée."
+    },
+    {
+      "file": "monolith-index-noam.png",
+      "subject": "Monolithe doré — image exacte fournie par Noam pour l’accueil",
+      "kind": "user-supplied game image, original PNG",
+      "supplied_by": "Noam",
+      "attribution": "Visuel de Clair Obscur: Expedition 33 fourni pour cette mise en page. Jeu © Sandfall Interactive / Kepler Interactive.",
+      "integration_note": "Image principale de l’index ; fichier conservé sans conversion."
     }
   ],
   "verification": "All eight images opened successfully and visually inspected; PNG portraits have alpha transparency around decorative cards; JPEG backgrounds are full 3840x2160 scenes.",
