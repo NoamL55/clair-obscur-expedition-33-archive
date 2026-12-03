@@ -168,6 +168,23 @@
       "created": "2026-10-01",
       "attribution": "Décor original créé pour L’Archive ; illustration générée, pas une capture du jeu.",
       "integration_note": "Fond panoramique, complété par des fragments géométriques animés en WebGL / Three.js."
+    },
+    {
+      "file": "paintress-lumiere-4k.webp",
+      "subject": "Panorama officiel de l’expédition face à la Peintresse",
+      "source_page": "https://www.expedition33.com/",
+      "image_url": "https://static.wixstatic.com/media/52610a_616db57d1b224cf6a448ee70ac849708~mv2.jpg",
+      "kind": "official widescreen scene, converted to WebP",
+      "dimensions": [3840, 2160],
+      "attribution": "Clair Obscur: Expedition 33 © Sandfall Interactive / Kepler Interactive."
+    },
+    {
+      "file": "monolith-gommage.webp",
+      "subject": "Monolithe doré et fragments — référence fournie par Noam",
+      "kind": "user-supplied game image, converted to WebP",
+      "supplied_by": "Noam",
+      "attribution": "Visuel de Clair Obscur: Expedition 33 fourni pour cette mise en page. Jeu © Sandfall Interactive / Kepler Interactive.",
+      "integration_note": "Ouverture du site ; la provenance précise de cette capture n’a pas été vérifiée."
     }
   ],
   "verification": "All eight images opened successfully and visually inspected; PNG portraits have alpha transparency around decorative cards; JPEG backgrounds are full 3840x2160 scenes.",
