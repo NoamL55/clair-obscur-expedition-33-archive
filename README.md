@@ -1,89 +1,144 @@
-# L’Archive — Clair Obscur: Expedition 33
+<div align="center">
 
-Projet de **Noam**.
+<img src="public/favicon.png" alt="Logo de L'Archive" width="96" height="96" />
 
-Guide français avec portraits officiels, décor panoramique surréaliste original, scène WebGL / Three.js (fragments éclairés, anneaux et poussière en profondeur), caméra au pointeur, recherche et filtres. Les cartes ont plusieurs plans de profondeur ; les boutons réagissent avec des éclats lumineux. Interface responsive et mode Calme ; la préférence système de réduction des mouvements est respectée. Le décor reste visible si WebGL est indisponible.
+# L'Archive — Clair Obscur: Expedition 33
 
-## Interactions et réseaux
-- « La Toile » : exploration du décor, lumière dorée ou lunaire, réglage de profondeur et dispersion des fragments.
-- « La Toile décide » : tirage d’un build fun, sans répéter immédiatement le même résultat.
-- « L’art de la parade » : mini-jeu de rythme local avec série et record de session. Ce ne sont pas les timings des boss du jeu.
-- Page Réseaux : YouTube @Nomanetantho, Twitch nomanlv, TikTok noam.l.l et invitation Discord fournie par le propriétaire. Liens externes, sans intégrations ni traceurs.
-- Le moteur 3D est chargé séparément, limité à environ 30 images/s et à une densité de pixels de 1 à 1,5. Les ressources GPU et écouteurs sont libérés au démontage. Animation suspendue en arrière-plan et en mode Calme.
+**Un guide de fan, sourcé et immersif, du jeu *Clair Obscur: Expedition 33*.**
+Personnages, builds, Pictos, atlas, boss, bestiaire et astuces, dans une interface cinématographique.
+
+[Voir le site](https://clair-obscur-expedition-33-archive.vercel.app/?lang=fr) · [Fonctionnalités](#fonctionnalités) · [Contenu](#contenu) · [Démarrage rapide](#démarrage-rapide) · [API Rust](#api-rust-optionnelle) · [Structure](#structure-du-projet) · [Crédits](#crédits-et-mentions)
+
+![React](https://img.shields.io/badge/React-19-61dafb?logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178c6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-8-646cff?logo=vite&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-WebGL-000000?logo=threedotjs&logoColor=white)
+![Rust](https://img.shields.io/badge/API-Rust%20%2B%20Axum-dea584?logo=rust&logoColor=black)
+
+</div>
+
+> [!WARNING]
+> Ce guide **contient des spoilers** sur l'histoire, les personnages et les boss.
+
+## Fonctionnalités
+
+- **Interface immersive** : décor panoramique surréaliste, scène WebGL / Three.js (fragments éclairés, anneaux, poussière), caméra pilotée au pointeur, effets lumineux sur les boutons.
+- **Parcours scrollé** : présentation des personnages un par un sur la page d'accueil, descente cinématique vers les boss.
+- **Bilingue** : français et anglais (`frontend/locales/`).
+- **Recherche et filtres** sur les Pictos, builds, boss et bestiaire.
+- **Atlas du Continent** avec zoom, index régional et liens vers des cartes interactives externes.
+- **Playground** : « La Toile » (exploration du décor), « La Toile décide » (tirage de build fun) et « L'art de la parade » (mini-jeu de rythme local).
+- **Accessibilité et performance** : interface responsive, mode Calme, respect de `prefers-reduced-motion`, décor de secours sans WebGL, moteur 3D chargé à part (≈ 30 images/s, ressources GPU libérées au démontage).
+- **Fonctionne sans serveur** : le catalogue statique suffit. L'API Rust est un bonus.
 
 ## Contenu
-- 6 personnages, 12 propositions de builds (puissants et fun), compétences, armes, rotations et coûts de Luminas.
-- 210 Pictos : effet en français, coût, région et source ; parcours détaillés pour une sélection.
-- Vraie carte du Continent avec zoom et index régional. Les coffres ne sont pas positionnés artificiellement ; des liens ouvrent les cartes interactives externes.
-- 12 fiches de grands boss avec équipes ; 33 épreuves de Tour ; index de 152 rencontres, variantes comprises.
-- 30 Névrons avec affinités ; attaques inconnues signalées, sans invention.
-- 8 fiches d’astuces dont deux pistes de farm des couleurs de Lumina.
 
-Les builds sont des recommandations éditoriales, pas des résultats de tests sur une sauvegarde. Certaines appellations restent en anglais pour correspondre aux guides. Contient des spoilers.
+| Rubrique | Détail |
+| --- | --- |
+| Personnages | 6 personnages : compétences, armes, rotations, coûts de Luminas |
+| Builds | 12 propositions, puissantes et fun |
+| Pictos | 210 fiches : effet en français, coût, région, source |
+| Boss | 12 grands boss avec équipes conseillées, 33 épreuves de Tour, index de 152 rencontres (variantes comprises) |
+| Bestiaire | 30 Névrons avec affinités ; les attaques inconnues sont signalées, jamais inventées |
+| Astuces | 8 fiches, dont deux pistes de farm des couleurs de Lumina |
+| Atlas, Collectibles, Chapitres, Gestrals | Carte, objets à trouver, récit par chapitre, guide des Gestrals |
+| Fleurs | 10 fiches FR/EN issues du PDF d'un contributeur ([`public/documents/`](public/documents)) |
+| Réseaux | YouTube, Twitch, TikTok et Discord de l'auteur (liens externes, aucun traceur) |
 
-## Fichiers
-- index.html : point d’entrée HTML
-- frontend/main.tsx et App.tsx : application React / TypeScript
-- frontend/pages/ : rubriques du guide
-- frontend/components/ : fiches, portraits et effets
-- frontend/styles.css et immersion.css : styles, responsive et animations
-- frontend/components/world-engine.ts : scène 3D Three.js
-- frontend/components/Playground.tsx : explorateur, tirage de builds et mini-jeu
-- frontend/pages/Socials.tsx : liens des réseaux
-- public/data/catalog.json : catalogue et sources par entrée
-- public/data/image-credits.json : provenance et droits des images
-- tools/check-data.mjs : validation des références
-- backend/src/ : API Rust Axum
-- backend/tests/ : tests de l’API
-- backend/Dockerfile et compose.yaml : conteneurisation de l’API
+> [!NOTE]
+> Les builds sont des **recommandations éditoriales**, pas des résultats de tests sur une sauvegarde. Certaines appellations restent en anglais pour correspondre aux guides communautaires. Les coffres ne sont pas positionnés artificiellement.
 
-## Démarrer le frontend
-Node.js 22.13 ou plus récent :
-~~~sh
+## Démarrage rapide
+
+**Prérequis** : Node.js 22.13 ou plus récent.
+
+```sh
 npm ci
 npm run dev
-~~~
-Ouvrir http://127.0.0.1:5173. Le catalogue statique permet d’utiliser tout le guide sans serveur Rust.
+```
 
-~~~sh
-npm run test:data
-npm run build
-npm run start
-~~~
+Ouvrir <http://127.0.0.1:5173>.
 
-## Démarrer l’API Rust
-Rust stable avec sa chaîne native de compilation :
-~~~sh
+| Commande | Rôle |
+| --- | --- |
+| `npm run dev` | Serveur de développement Vite |
+| `npm run test:data` | Valide les références, identifiants uniques et images du catalogue |
+| `npm run build` | Vérification TypeScript puis build de production |
+| `npm run start` | Prévisualisation du build |
+
+## API Rust (optionnelle)
+
+L'API Axum expose le même catalogue en JSON. **Prérequis** : Rust stable.
+
+```sh
 cargo test --locked --manifest-path backend/Cargo.toml
 cargo run --locked --manifest-path backend/Cargo.toml
-~~~
-L’API écoute par défaut sur 127.0.0.1:8080. Les variables du fichier backend/.env.example sont à définir dans le shell ou dans l’hébergeur ; elles ne sont pas chargées automatiquement.
+```
 
-Routes :
-- GET /health
-- GET /api/catalog
-- GET /api/pictos?q=painted&limit=20&offset=0
-- GET /api/pictos/painted-power
-- Même schéma pour characters, builds, bosses, enemies, towerTrials, tips et bossIndex.
+Elle écoute par défaut sur `127.0.0.1:8080`. Les variables de [`backend/.env.example`](backend/.env.example) sont à définir dans le shell ou chez l'hébergeur : elles ne sont pas chargées automatiquement.
 
-Pour utiliser l’API depuis Vite, créer .env.development.local avec :
-~~~dotenv
+| Route | Description |
+| --- | --- |
+| `GET /health` | État du service |
+| `GET /api/catalog` | Catalogue complet |
+| `GET /api/pictos?q=painted&limit=20&offset=0` | Recherche paginée |
+| `GET /api/pictos/painted-power` | Fiche par identifiant |
+
+Le même schéma s'applique à `characters`, `builds`, `bosses`, `enemies`, `towerTrials`, `tips` et `bossIndex`.
+
+Pour brancher le frontend sur l'API en développement, créer `.env.development.local` :
+
+```dotenv
 VITE_API_BASE_URL=http://127.0.0.1:5173
-~~~
-Vite relaie /api vers le port 8080. Si l’API devient indisponible, le frontend utilise le catalogue local et l’indique en bas de page.
+```
 
-## Hébergement
-Le déploiement Sites prévu correspond à une édition frontend statique et privée. La publication n’a pas encore été effectuée. L’API Rust est un service natif séparé ; elle ne s’exécute pas sur l’hébergement statique.
+Vite relaie `/api` vers le port 8080. Si l'API devient indisponible, le frontend bascule sur le catalogue local et l'indique en bas de page.
 
-Pour un déploiement Rust :
-~~~sh
-# Définir FRONTEND_ORIGIN=https://votre-site.example dans l’environnement
-docker compose up --build -d
-~~~
-Configurer ensuite un reverse proxy HTTPS, puis VITE_API_BASE_URL au build frontend et la directive CSP connect-src pour cette origine d’API. Lire SECURITY.md pour le périmètre des protections.
+## Déploiement
 
-## Images et sources
-Clair Obscur: Expedition 33 appartient à Sandfall Interactive / Kepler Interactive. Portraits et décors proviennent du site officiel ; la carte est une capture publiée par GMTreks. Aucune licence libre des images n’a été identifiée. Conserver les crédits. Ce guide n’est pas affilié au studio.
+- **Frontend** : édition statique, hébergeable sur n'importe quel service de fichiers statiques. L'API Rust ne s'exécute pas sur ce type d'hébergement.
+- **API** avec Docker :
 
-La date de recherche et les limites de couverture sont disponibles dans le catalogue et affichées dans l’interface.
+  ```sh
+  # Définir FRONTEND_ORIGIN=https://votre-site.example dans l'environnement
+  docker compose up --build -d
+  ```
 
+  Placer ensuite un reverse proxy HTTPS, définir `VITE_API_BASE_URL` au build du frontend et ajouter l'origine de l'API à la directive CSP `connect-src`.
+
+> [!IMPORTANT]
+> Lire [SECURITY.md](SECURITY.md) pour le périmètre des protections avant toute mise en ligne de l'API.
+
+## Structure du projet
+
+```text
+index.html                 Point d'entrée HTML
+frontend/
+  main.tsx, App.tsx        Application React / TypeScript
+  pages/                   Une rubrique du guide par fichier
+  components/              Fiches, portraits, effets, scène 3D (world-engine.ts)
+  locales/                 Traductions fr.json et en.json
+  *.css                    Styles, responsive et animations
+public/
+  data/                    Catalogue (catalog.json) et crédits d'images
+  images/, fonts/          Visuels et polices (licences incluses)
+backend/                   API Rust Axum, migrations, tests, Dockerfile
+tools/check-data.mjs       Validation du catalogue
+compose.yaml               Conteneurisation de l'API
+VALIDATION.md              Journal des vérifications réalisées
+```
+
+## Qualité et limites
+
+Le détail des contrôles (build, catalogue, API, affichage mobile et bureau) est consigné dans [VALIDATION.md](VALIDATION.md). Les stratégies ne sont pas testées en jeu, et aucun audit de pénétration ni test de charge n'a été effectué.
+
+## Crédits et mentions
+
+*Clair Obscur: Expedition 33* appartient à Sandfall Interactive / Kepler Interactive. Ce guide est un projet de fan **non affilié** au studio.
+
+- Portraits et décors : site officiel du jeu. Aucune licence libre n'a été identifiée, conservez les crédits.
+- Carte du Continent : capture publiée par GMTreks.
+- Provenance détaillée : [`public/data/image-credits.json`](public/data/image-credits.json) et les fichiers `*-credits.json` voisins.
+- Date de recherche et limites de couverture : disponibles dans le catalogue et affichées dans l'interface.
+
+Projet de **Noam**.

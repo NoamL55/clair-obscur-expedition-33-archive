@@ -9,7 +9,8 @@
       "Les builds sont des recommandations éditoriales fondées sur les mécaniques sourcées, sans garantie de dégâts ni validation sur une sauvegarde réelle.",
       "null signifie non vérifié ; une liste vide de faiblesses signifie aucune selon la source.",
       "Les points d’atlas représentent des régions, pas les coordonnées exactes des collectibles.",
-      "Les effets importés sont des résumés français de mécaniques. Les catégories Offensif/Défensif/Soutien sont éditoriales. Une région ne vaut pas un emplacement précis."
+      "Les effets importés sont des résumés français de mécaniques. Les catégories Offensif/Défensif/Soutien sont éditoriales. Une région ne vaut pas un emplacement précis.",
+      "Faiblesses et résistances de l’index des rencontres : tableau Maxroll (hors boss d’histoire). Une rencontre numérotée (ex. Goblu 2) reprend les affinités de sa variante de base ; les lignes vides du tableau ne sont pas lues comme « aucune »."
     ]
   },
   "characters": [
@@ -5133,6 +5134,9 @@
     },
     {
       "url": "https://www.reddit.com/r/expedition33/comments/1t1wnwp/any_tips_for_a_certain_endless_tower_battle/"
+    },
+    {
+      "url": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide"
     }
   ],
   "bossIndex": [
@@ -5212,8 +5216,12 @@
       "id": "encounter-009-eveque",
       "name": "Eveque",
       "region": "Vallons fleuris",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Glace"
+      ],
+      "resistances": [
+        "Terre"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5221,8 +5229,12 @@
       "id": "encounter-010-eveque-2",
       "name": "Eveque",
       "region": "Le Monolithe",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Glace"
+      ],
+      "resistances": [
+        "Terre"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5239,8 +5251,12 @@
       "id": "encounter-012-goblu",
       "name": "Goblu",
       "region": "Eaux volantes",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Foudre"
+      ],
+      "resistances": [
+        "Glace"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5248,8 +5264,12 @@
       "id": "encounter-013-ultimate-sakapatate",
       "name": "Ultimate Sakapatate",
       "region": "Sanctuaire ancien",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Feu"
+      ],
+      "resistances": [
+        "Foudre"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5257,8 +5277,12 @@
       "id": "encounter-014-ultimate-sakapatate-2",
       "name": "Ultimate Sakapatate",
       "region": "Le Monolithe",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Feu"
+      ],
+      "resistances": [
+        "Foudre"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5284,8 +5308,10 @@
       "id": "encounter-017-lampmaster",
       "name": "Lampmaster",
       "region": "Falaises de Rochevague",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [],
+      "resistances": [
+        "Lumière"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5313,8 +5339,10 @@
       "id": "encounter-020-stalact",
       "name": "Stalact",
       "region": "Gare de Monoco",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Glace"
+      ],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5322,8 +5350,13 @@
       "id": "encounter-021-jovial-moissonneuse",
       "name": "Jovial Moissonneuse",
       "region": "Visages",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Feu",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Glace"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5331,8 +5364,13 @@
       "id": "encounter-022-seething-boucheclier",
       "name": "Seething Boucheclier",
       "region": "Visages",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Feu",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Glace"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5340,8 +5378,13 @@
       "id": "encounter-023-sorrowful-chapelier",
       "name": "Sorrowful Chapelier",
       "region": "Visages",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Feu",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Glace"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5349,8 +5392,13 @@
       "id": "encounter-024-visages",
       "name": "Visages",
       "region": "Visages",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Feu",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Glace"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5358,8 +5406,13 @@
       "id": "encounter-025-mask-keeper",
       "name": "Mask Keeper",
       "region": "Visages",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Feu",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Glace"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5367,8 +5420,15 @@
       "id": "encounter-026-tisseur",
       "name": "Tisseur",
       "region": "Sirène",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Lumière",
+        "Feu"
+      ],
+      "resistances": [
+        "Glace",
+        "Terre",
+        "Ténèbres"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5376,8 +5436,14 @@
       "id": "encounter-027-glissando",
       "name": "Glissando",
       "region": "Sirène",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Glace",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Terre",
+        "Lumière"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5385,8 +5451,14 @@
       "id": "encounter-028-sirene",
       "name": "Sirene",
       "region": "Sirène",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Glace",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Terre",
+        "Lumière"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5394,8 +5466,10 @@
       "id": "encounter-029-gargant",
       "name": "Gargant",
       "region": "Cœurs gelés",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Feu"
+      ],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5403,8 +5477,10 @@
       "id": "encounter-030-gargant-2",
       "name": "Gargant",
       "region": "Le Monolithe",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Feu"
+      ],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5475,8 +5551,14 @@
       "id": "encounter-038-benisseur",
       "name": "Benisseur",
       "region": "Bois pourpres",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Glace",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Terre",
+        "Lumière"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5484,8 +5566,14 @@
       "id": "encounter-039-benisseur-2",
       "name": "Benisseur 2",
       "region": "Le Chemin élu",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Glace",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Terre",
+        "Lumière"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5502,8 +5590,10 @@
       "id": "encounter-041-bourgeon-1",
       "name": "Bourgeon 1",
       "region": "Eaux volantes",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Foudre"
+      ],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5511,8 +5601,10 @@
       "id": "encounter-042-bourgeon-2",
       "name": "Bourgeon 2",
       "region": null,
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Foudre"
+      ],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5520,8 +5612,10 @@
       "id": "encounter-043-bourgeon-3",
       "name": "Bourgeon 3",
       "region": null,
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Foudre"
+      ],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5529,8 +5623,10 @@
       "id": "encounter-044-bourgeon-4",
       "name": "Bourgeon 4",
       "region": null,
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Foudre"
+      ],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5538,8 +5634,10 @@
       "id": "encounter-045-bourgeon-5",
       "name": "Bourgeon 5",
       "region": null,
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Foudre"
+      ],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5547,8 +5645,10 @@
       "id": "encounter-046-bourgeon-6",
       "name": "Bourgeon 6",
       "region": "Manoir suspendu",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Foudre"
+      ],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5556,8 +5656,10 @@
       "id": "encounter-047-bourgeon-7",
       "name": "Bourgeon 7",
       "region": "Manoir suspendu",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Foudre"
+      ],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5565,8 +5667,10 @@
       "id": "encounter-048-bourgeon-8",
       "name": "Bourgeon 8",
       "region": "Manoir suspendu",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Foudre"
+      ],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5605,8 +5709,13 @@
       "id": "encounter-052-contorsionniste",
       "name": "Contorsionniste",
       "region": "Le Chemin élu",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Feu",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Glace"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5641,8 +5750,13 @@
       "id": "encounter-056-dualliste-2",
       "name": "Dualliste 2",
       "region": "Manoir suspendu",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Lumière"
+      ],
+      "resistances": [
+        "Feu",
+        "Ténèbres"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5650,8 +5764,16 @@
       "id": "encounter-057-flame-eveque",
       "name": "Flame Eveque",
       "region": "Manoir suspendu",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Glace"
+      ],
+      "resistances": [
+        "Physique",
+        "Foudre",
+        "Terre",
+        "Ténèbres",
+        "Lumière"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5659,8 +5781,16 @@
       "id": "encounter-058-frost-eveque",
       "name": "Frost Eveque",
       "region": "Le Continent",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Foudre"
+      ],
+      "resistances": [
+        "Physique",
+        "Feu",
+        "Terre",
+        "Ténèbres",
+        "Lumière"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5668,8 +5798,10 @@
       "id": "encounter-059-gargant-2",
       "name": "Gargant 2",
       "region": "Manoir suspendu",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Feu"
+      ],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5677,8 +5809,13 @@
       "id": "encounter-060-glaise-2",
       "name": "Glaise 2",
       "region": "Le Chemin élu",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Feu",
+        "Glace"
+      ],
+      "resistances": [
+        "Foudre"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5686,8 +5823,12 @@
       "id": "encounter-061-goblu-2",
       "name": "Goblu 2",
       "region": "Manoir suspendu",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Foudre"
+      ],
+      "resistances": [
+        "Glace"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5704,8 +5845,13 @@
       "id": "encounter-063-glaise",
       "name": "Glaise",
       "region": "Moisson dorée",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Feu",
+        "Glace"
+      ],
+      "resistances": [
+        "Foudre"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5740,8 +5886,10 @@
       "id": "encounter-067-grown-bourgeon",
       "name": "Grown Bourgeon",
       "region": "The Small Bourgeon",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Foudre"
+      ],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5749,8 +5897,15 @@
       "id": "encounter-068-jar",
       "name": "Jar",
       "region": "Le Chemin élu",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Feu",
+        "Glace",
+        "Terre",
+        "Foudre"
+      ],
+      "resistances": [
+        "Physique"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5803,8 +5958,15 @@
       "id": "encounter-074-scavenger",
       "name": "Scavenger",
       "region": "Feuilles tombantes",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Lumière"
+      ],
+      "resistances": [
+        "Feu",
+        "Glace",
+        "Foudre",
+        "Terre"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5835,8 +5997,10 @@
       "id": "encounter-077-stalact-3",
       "name": "Stalact 3",
       "region": "Le Chemin élu",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Glace"
+      ],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5853,8 +6017,16 @@
       "id": "encounter-079-thunder-eveque",
       "name": "Thunder Eveque",
       "region": "Le Continent",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Terre"
+      ],
+      "resistances": [
+        "Physique",
+        "Feu",
+        "Glace",
+        "Ténèbres",
+        "Lumière"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5862,8 +6034,12 @@
       "id": "encounter-080-ultimate-sakapatate-3",
       "name": "Ultimate Sakapatate 3",
       "region": "Village des Gestrals",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Feu"
+      ],
+      "resistances": [
+        "Foudre"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5871,8 +6047,12 @@
       "id": "encounter-081-ultimate-sakapatate-4",
       "name": "Ultimate Sakapatate 4",
       "region": "Sanctuaire de la nuit éternelle",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Feu"
+      ],
+      "resistances": [
+        "Foudre"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5880,8 +6060,13 @@
       "id": "encounter-082-chromatic-abbest",
       "name": "Chromatic Abbest",
       "region": "Grotte des Abbest",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Lumière",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Physique"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5889,8 +6074,10 @@
       "id": "encounter-083-chromatic-aberration",
       "name": "Chromatic Aberration",
       "region": "Le Continent",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [],
+      "resistances": [
+        "Ténèbres"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5898,8 +6085,14 @@
       "id": "encounter-084-chromatic-ballet",
       "name": "Chromatic Ballet",
       "region": "Feuilles tombantes",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Glace",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Terre",
+        "Lumière"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5907,8 +6100,14 @@
       "id": "encounter-085-chromatic-benisseur",
       "name": "Chromatic Benisseur",
       "region": "Le Continent",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Glace",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Terre",
+        "Lumière"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5916,8 +6115,13 @@
       "id": "encounter-086-chromatic-boucheclier",
       "name": "Chromatic Boucheclier",
       "region": "Isle of The Eyes",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Feu",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Glace"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5934,8 +6138,10 @@
       "id": "encounter-088-chromatic-braseleur",
       "name": "Chromatic Braseleur",
       "region": "L’Aspirante",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Glace"
+      ],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5943,8 +6149,15 @@
       "id": "encounter-089-chromatic-bruler",
       "name": "Chromatic Bruler",
       "region": "Le Continent",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Feu",
+        "Glace",
+        "Terre",
+        "Foudre",
+        "Lumière",
+        "Ténèbres"
+      ],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5952,8 +6165,12 @@
       "id": "encounter-090-chromatic-catapult-sakapatate",
       "name": "Chromatic Catapult Sakapatate",
       "region": "Arène sombre des Gestrals",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Feu"
+      ],
+      "resistances": [
+        "Foudre"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5961,8 +6178,15 @@
       "id": "encounter-091-chromatic-ceramic-chevaliere",
       "name": "Chromatic Ceramic Chevaliere",
       "region": "Tour éternelle",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Feu",
+        "Glace",
+        "Foudre",
+        "Terre",
+        "Ténèbres",
+        "Lumière"
+      ],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5970,8 +6194,12 @@
       "id": "encounter-092-chromatic-chalier",
       "name": "Chromatic Chalier",
       "region": "Sinister Cave",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Lumière"
+      ],
+      "resistances": [
+        "Ténèbres"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -5979,8 +6207,8 @@
       "id": "encounter-093-chromatic-chapelier",
       "name": "Chromatic Chapelier",
       "region": "Les Corbeaux",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -6006,8 +6234,10 @@
       "id": "encounter-096-chromatic-cruler",
       "name": "Chromatic Cruler",
       "region": "Sanctuaire de la nuit éternelle",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Foudre"
+      ],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -6015,8 +6245,10 @@
       "id": "encounter-097-chromatic-danseuse",
       "name": "Chromatic Danseuse",
       "region": "Ancienne Lumière",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Glace"
+      ],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -6024,8 +6256,10 @@
       "id": "encounter-098-chromatic-demineur",
       "name": "Chromatic Demineur",
       "region": "Le Continent",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Glace"
+      ],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -6033,8 +6267,10 @@
       "id": "encounter-099-chromatic-echassier",
       "name": "Chromatic Echassier",
       "region": "Lumiere",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Feu"
+      ],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -6042,8 +6278,16 @@
       "id": "encounter-100-chromatic-eveque",
       "name": "Chromatic Eveque",
       "region": "Tour éternelle",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Glace"
+      ],
+      "resistances": [
+        "Physique",
+        "Feu",
+        "Foudre",
+        "Ténèbres",
+        "Lumière"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -6051,8 +6295,15 @@
       "id": "encounter-101-chromatic-gault",
       "name": "Chromatic Gault",
       "region": "Falaises de Rochevague",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Feu"
+      ],
+      "resistances": [
+        "Glace",
+        "Foudre",
+        "Lumière",
+        "Ténèbres"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -6060,8 +6311,13 @@
       "id": "encounter-102-chromatic-glaise",
       "name": "Chromatic Glaise",
       "region": "Île céleste",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Feu",
+        "Glace"
+      ],
+      "resistances": [
+        "Foudre"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -6069,8 +6325,14 @@
       "id": "encounter-103-chromatic-glissando",
       "name": "Chromatic Glissando",
       "region": "Sirene's Dress",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Glace",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Terre",
+        "Lumière"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -6078,8 +6340,12 @@
       "id": "encounter-104-chromatic-goblu",
       "name": "Chromatic Goblu",
       "region": "Le Continent",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Foudre"
+      ],
+      "resistances": [
+        "Glace"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -6087,8 +6353,14 @@
       "id": "encounter-105-chromatic-gold-chevaliere",
       "name": "Chromatic Gold Chevaliere",
       "region": "Crimson Forest",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Lumière",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Feu",
+        "Glace"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -6096,8 +6368,12 @@
       "id": "encounter-106-chromatic-greatsword-cultist",
       "name": "Chromatic Greatsword Cultist",
       "region": "Sirène",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Lumière"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -6105,8 +6381,12 @@
       "id": "encounter-107-chromatic-hexga",
       "name": "Chromatic Hexga",
       "region": "Grotte de Rochevague",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Glace"
+      ],
+      "resistances": [
+        "Feu"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -6114,8 +6394,15 @@
       "id": "encounter-108-chromatic-jar",
       "name": "Chromatic Jar",
       "region": "Le Continent",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Feu",
+        "Glace",
+        "Terre",
+        "Foudre"
+      ],
+      "resistances": [
+        "Physique"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -6123,8 +6410,10 @@
       "id": "encounter-109-chromatic-lancelier",
       "name": "Chromatic Lancelier",
       "region": "Vallons fleuris",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Glace"
+      ],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -6132,8 +6421,10 @@
       "id": "encounter-110-chromatic-luster",
       "name": "Chromatic Luster",
       "region": "Champ de bataille oublié",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Foudre"
+      ],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -6141,8 +6432,13 @@
       "id": "encounter-111-chromatic-moissonneuse",
       "name": "Chromatic Moissonneuse",
       "region": "Le Continent",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Feu",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Glace"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -6150,8 +6446,10 @@
       "id": "encounter-112-chromatic-orphelin",
       "name": "Chromatic Orphelin",
       "region": "Moisson dorée",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Terre"
+      ],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -6177,8 +6475,12 @@
       "id": "encounter-115-chromatic-ramasseur",
       "name": "Chromatic Ramasseur",
       "region": "Visages",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Lumière"
+      ],
+      "resistances": [
+        "Ténèbres"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -6195,8 +6497,12 @@
       "id": "encounter-117-chromatic-reaper-cultist",
       "name": "Chromatic Reaper Cultist",
       "region": "Le Continent",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Lumière"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -6204,8 +6510,12 @@
       "id": "encounter-118-chromatic-robust-sakapatate",
       "name": "Chromatic Robust Sakapatate",
       "region": "Arène sombre des Gestrals",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Feu"
+      ],
+      "resistances": [
+        "Foudre"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -6213,8 +6523,10 @@
       "id": "encounter-119-chromatic-steel-chevaliere",
       "name": "Chromatic Steel Chevaliere",
       "region": "Tour éternelle",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Physique"
+      ],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -6222,8 +6534,12 @@
       "id": "encounter-120-chromatic-troubadour",
       "name": "Chromatic Troubadour",
       "region": "Eaux volantes",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Lumière"
+      ],
+      "resistances": [
+        "Ténèbres"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },
@@ -6231,8 +6547,13 @@
       "id": "encounter-121-chromatic-veilleur",
       "name": "Chromatic Veilleur",
       "region": "Cœurs gelés",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Foudre",
+        "Lumière"
+      ],
+      "resistances": [
+        "Ténèbres"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
       "confidence": "sourced-index"
     },

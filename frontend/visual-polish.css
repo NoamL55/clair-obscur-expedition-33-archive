@@ -90,3 +90,6 @@
 @media(max-width:470px){.is-home-story .gateway-v2-panel{height:73svh;min-height:500px}.is-home-story .gateway-v2-panel.is-active{height:850px}.is-home-story .gateway-v2-panel.is-active .gateway-v2-select{height:275px}.is-home-story .gateway-v2-panel.is-active .gateway-v2-detail{top:275px}}
 @media(prefers-reduced-motion:reduce){.is-home-story.has-scroll-reveal .gateway-v2-panel:not([data-revealed=true]){opacity:1;transform:none}}
 [data-motion=reduced] .is-home-story.has-scroll-reveal .gateway-v2-panel:not([data-revealed=true]){opacity:1;transform:none}
+
+.gommage-petal{position:fixed;width:7px;height:14px;background:linear-gradient(#f6dca2,#c58d4c);box-shadow:0 0 10px #f3d59899;border-radius:80% 20% 80% 20%;pointer-events:none;z-index:900}
+@media(prefers-reduced-motion:reduce){.gommage-petal{display:none}}

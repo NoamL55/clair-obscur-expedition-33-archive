@@ -35,7 +35,7 @@ export default function Atlas({data,query,initial,initialMap,initialPicto,onPict
      onPointerMove={e=>{if(!drag.current)return;e.currentTarget.scrollLeft=drag.current.left-(e.clientX-drag.current.x);e.currentTarget.scrollTop=drag.current.top-(e.clientY-drag.current.y);}}
      onPointerUp={()=>{drag.current=null;}} onPointerCancel={()=>{drag.current=null;}} onLostPointerCapture={()=>{drag.current=null;}}>
      <div className="map-canvas" style={{width:zoom*100+'%',aspectRatio:map.width+'/'+map.height}}>
-      {imageFailed?<p role="alert">{tr('La carte ne peut pas être chargée. Utilisez le lien source.')}</p>:<img src={map.image} alt={tr(map.name)} draggable={false} onError={()=>setImageFailed(true)}/>}
+      {imageFailed?<p role="alert">{tr('La carte ne peut pas être chargée. Utilisez le lien source.')}</p>:<img loading="lazy" decoding="async" src={map.image} alt={tr(map.name)} draggable={false} onError={()=>setImageFailed(true)}/>}
       {!imageFailed&&pins.map((p,i)=>{const item=data.pictos.find(x=>x.id===p.pictoId)!;return <button key={p.id} className={'map-pin '+(selectedId===p.id?'selected':'')} style={{left:p.x+'%',top:p.y+'%'}} aria-label={item.name+' · '+tr(p.precision==='region'?'Repère de région':'Repère dans la zone')} aria-pressed={selectedId===p.id} title={item.name} onClick={()=>{setSelectedId(p.id);setMissing(false);}}><span>{i+1}</span></button>;})}
      </div>
     </div>
