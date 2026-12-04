@@ -7,7 +7,7 @@
 **Un guide de fan, sourcé et immersif, du jeu *Clair Obscur: Expedition 33*.**
 Personnages, builds, Pictos, atlas, boss, bestiaire et astuces, dans une interface cinématographique.
 
-[Fonctionnalités](#fonctionnalités) · [Contenu](#contenu) · [Démarrage rapide](#démarrage-rapide) · [API Rust](#api-rust-optionnelle) · [Structure](#structure-du-projet) · [Crédits](#crédits-et-mentions)
+[Voir le site](https://clair-obscur-expedition-33-archive.vercel.app/?lang=fr) · [Fonctionnalités](#fonctionnalités) · [Contenu](#contenu) · [Démarrage rapide](#démarrage-rapide) · [API Rust](#api-rust-optionnelle) · [Structure](#structure-du-projet) · [Crédits](#crédits-et-mentions)
 
 ![React](https://img.shields.io/badge/React-19-61dafb?logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178c6?logo=typescript&logoColor=white)
