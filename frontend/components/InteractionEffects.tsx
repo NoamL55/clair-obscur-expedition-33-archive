@@ -27,8 +27,21 @@ export default function InteractionEffects({motion}:{motion:boolean}) {
         animation.onfinish=()=>spark.remove();
       }
     };
+    // « Gommage » : à chaque changement de rubrique, quelques pétales dorés s'envolent puis disparaissent.
+    let lastSection=location.hash.split('?')[0];
+    const gommage=()=>{
+      const section=location.hash.split('?')[0];if(section===lastSection)return;lastSection=section;
+      for(let i=0;i<22;i++){
+        const petal=document.createElement('i');petal.className='gommage-petal';petal.setAttribute('aria-hidden','true');
+        petal.style.left=(5+Math.random()*90)+'vw';petal.style.top=(55+Math.random()*40)+'vh';document.body.appendChild(petal);
+        const dx=(Math.random()-.5)*160,dy=-(140+Math.random()*220),spin=(Math.random()-.5)*540;
+        const animation=petal.animate([{transform:'translate(0,0) rotate(0deg) scale(1)',opacity:0},{opacity:.9,offset:.18},{transform:`translate(${dx}px,${dy}px) rotate(${spin}deg) scale(.2)`,opacity:0}],{duration:1100+Math.random()*700,delay:Math.random()*220,easing:'cubic-bezier(.2,.6,.3,1)',fill:'backwards'});
+        animation.onfinish=()=>petal.remove();
+      }
+    };
     document.addEventListener('pointermove',move,{passive:true});document.addEventListener('click',click);
-    return()=>{reset();document.removeEventListener('pointermove',move);document.removeEventListener('click',click);document.querySelectorAll('.paint-spark').forEach(e=>e.remove());};
+    window.addEventListener('hashchange',gommage);
+    return()=>{reset();document.removeEventListener('pointermove',move);document.removeEventListener('click',click);window.removeEventListener('hashchange',gommage);document.querySelectorAll('.gommage-petal').forEach(e=>e.remove());document.querySelectorAll('.paint-spark').forEach(e=>e.remove());};
   },[motion]);
   return null;
 }

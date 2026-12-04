@@ -1,24 +1,25 @@
-import Credits from './pages/Credits';
-import Chapters from './pages/Chapters';
-import Collectibles from './pages/Collectibles';
+const Credits=lazy(()=>import('./pages/Credits'));
+const Chapters=lazy(()=>import('./pages/Chapters'));
+const Collectibles=lazy(()=>import('./pages/Collectibles'));
 import MusicPlayer from './components/MusicPlayer';
 import {useI18n,localizeCatalog} from './i18n';
-import {useEffect,useState,useMemo,type CSSProperties} from 'react';
+import {lazy,Suspense,useEffect,useState,useMemo,type CSSProperties} from 'react';
 import {useCatalog} from './useCatalog';
 import type {Section} from './types';
 import CharacterGateway from './components/CharacterGateway';
 import SurrealScene from './components/SurrealScene';
 import InteractionEffects from './components/InteractionEffects';
 import Playground,{CanvasExplorer} from './components/Playground';
-import Characters from './pages/Characters';
-import Pictos,{PictoModal} from './pages/Pictos';
-import Atlas from './pages/Atlas';
-import Bosses from './pages/Bosses';
-import Bestiary from './pages/Bestiary';
-import Tips from './pages/Tips';
-import Gestrals from './pages/Gestrals';
-import Socials from './pages/Socials';
-import Flowers from './pages/Flowers';
+const Characters=lazy(()=>import('./pages/Characters'));
+const Pictos=lazy(()=>import('./pages/Pictos'));
+const PictoModal=lazy(()=>import('./pages/Pictos').then(m=>({default:m.PictoModal})));
+const Atlas=lazy(()=>import('./pages/Atlas'));
+const Bosses=lazy(()=>import('./pages/Bosses'));
+const Bestiary=lazy(()=>import('./pages/Bestiary'));
+const Tips=lazy(()=>import('./pages/Tips'));
+const Gestrals=lazy(()=>import('./pages/Gestrals'));
+const Socials=lazy(()=>import('./pages/Socials'));
+const Flowers=lazy(()=>import('./pages/Flowers'));
 import Legal,{isLegalPage,legalPages} from './pages/Legal';
 
 const sections:[Section,string][]=[['accueil','Accueil'],['personnages','Personnages'],['builds','Builds'],['pictos','Pictos'],['atlas','Atlas'],['collections','Collections'],['chapitres','Chapitres'],['boss','Boss'],['bestiaire','Bestiaire'],['astuces','Astuces'],['gestrals','Gestrals'],['fleurs','Fleurs'],['reseaux','Réseaux']];
@@ -54,7 +55,7 @@ export default function App(){const {tr,locale,setLocale}=useI18n();
     <main>{(current.section==='accueil'||current.section==='personnages')&&<CharacterGateway key={current.section} motion={motion} data={data} initial={current.params.get('perso')??''} showPrelude={current.section==='accueil'}/>}
       {current.section!=='personnages'&&current.section!=='accueil'&&<>
       <div className="guide-toolbar" id="guide" tabIndex={-1}><div className="guide-location"><span className="gold-text">{tr("◇")}</span> {tr(" GUIDE DE L’EXPÉDITION ")}<span className="toolbar-divider">{tr("/")}</span> <span>{tr(sectionLabel)}</span></div>{tr(current.section!=='reseaux'&&current.section!=='chapitres'&&!isLegalPage(current.section)&&<label className="search-box"><span aria-hidden="true">{tr("⌕")}</span><input type="search" maxLength={100} value={query} onChange={e=>setQuery(e.target.value)} placeholder={tr('Rechercher dans')+' '+tr(sectionLabel).toLowerCase()} aria-label={tr("Rechercher dans la rubrique")}/>{tr(query&&<button onClick={()=>setQuery('')} aria-label={tr("Effacer la recherche")}>{tr("×")}</button>)}</label>)}</div>
-      <div className="content page-reveal" key={current.section+current.params.toString()+locale}>
+      <div className="content page-reveal" key={current.section+current.params.toString()+locale}><Suspense fallback={<p role="status" className="loading">{tr("Ouverture des archives…")}</p>}>
         {tr(isLegalPage(current.section)?<Legal page={current.section}/>:current.section==='credits'?<Credits/>:current.section==='fleurs'?<Flowers query={query} motion={motion}/>:error?<div role="alert" className="empty"><h2>{tr("Les archives sont momentanément indisponibles.")}</h2><p>{tr(error)}</p><button className="primary-button" onClick={()=>location.reload()}>{tr("Réessayer")}</button></div>:!data?<p role="status" className="loading">{tr("Ouverture des archives…")}</p>:<>
           {tr(current.section==='builds'&&<Playground data={data} onExplore={()=>setExplore(true)}/>)}
           {tr(current.section==='builds'&&<Characters key={current.section+current.params.toString()+locale} data={data} initial={current.params.get('perso')??''} initialStyle={current.params.get('style')??'tous'} allBuilds query={query} motion={motion} onPicto={setPicto}/>)}
@@ -70,10 +71,10 @@ export default function App(){const {tr,locale,setLocale}=useI18n();
           {tr(current.section!=='builds'&&<Playground data={data} onExplore={()=>setExplore(true)}/>)}
           <div className="archive-note"><span className="archive-symbol">{tr("33")}</span><div><strong>{tr("Un carnet à consulter. Un monde à explorer.")}</strong><p>{tr(data.meta.coverage)} {tr(" Les builds sont des propositions éditoriales. Cette édition contient des spoilers de fin de jeu.")}</p><small>{tr("Recherche du ")}{tr(new Date(data.meta.researchedAt+'T12:00:00').toLocaleDateString(locale==='fr'?'fr-FR':'en-GB'))} {tr(" · ")}{tr(mode)}</small></div><a href="/data/catalog.json" download="expedition33-catalogue.json" className="source-link">{tr("Données & sources ↗")}</a></div>
         </>)}
-      </div></>}
+      </Suspense></div></>}
     </main>
     <footer><div>{tr("POUR CEUX QUI VIENDRONT APRÈS.")}<small>Noam · {tr("Guide non officiel, sans affiliation à Sandfall Interactive.")}</small></div><a className="footer-community" href="#reseaux">{tr("Retrouvons-nous au camp ↗")}</a><div>{tr("Clair Obscur: Expedition 33 © Sandfall Interactive / Kepler Interactive.")}<br/><a href="#credits">{tr("Crédits des images et de la carte ↗")}</a></div><nav className="footer-legal" aria-label={tr("Confidentialité et informations légales")}>{tr(legalPages.map(([id,label])=><a key={id} href={'#'+id}>{tr(label)}</a>))}</nav></footer>
-    {tr(selected&&<PictoModal picto={selected} onClose={()=>setPicto(null)}/>)}
+    {tr(selected&&<Suspense fallback={null}><PictoModal picto={selected} onClose={()=>setPicto(null)}/></Suspense>)}
     {tr(explore&&<CanvasExplorer moon={moon} setMoon={setMoon} zoom={zoom} setZoom={setZoom} motion={motion} onBurst={()=>setBurst(n=>n+1)} onClose={()=>setExplore(false)}/>)}
   </div>;
 }
