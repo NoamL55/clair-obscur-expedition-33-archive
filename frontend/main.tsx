@@ -12,4 +12,5 @@ import './styles.css';
 import './immersion.css';
 import './site-redesign.css';
 import './gateway-v2.css';
+import './home-redesign.css';
 createRoot(document.getElementById('root')!).render(<React.StrictMode><LanguageProvider><App /></LanguageProvider></React.StrictMode>);
