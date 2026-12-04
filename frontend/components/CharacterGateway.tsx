@@ -27,8 +27,10 @@ export default function CharacterGateway({motion,data,initial='',showPrelude=fal
  const [search,setSearch]=useState('');
  const [buildIndex,setBuildIndex]=useState(0);
  const preludeRef=useRef<HTMLElement>(null);
+ const galleryRef=useRef<HTMLElement>(null);
  useEffect(()=>{if(initial&&people.some(([id])=>id===initial)){setSelected(initial);setTab('story');}},[initial]);
  useEffect(()=>{const scene=preludeRef.current;if(!scene||!motion)return;let frame=0;const update=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>{const rect=scene.getBoundingClientRect();const distance=Math.max(1,rect.height-window.innerHeight);const progress=Math.min(1,Math.max(0,-rect.top/distance));scene.style.setProperty('--prelude-progress',progress.toFixed(3));scene.dataset.step=progress<.18?'intro':progress<.49?'gommage':progress<.79?'expedition':'end';});};update();window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);return()=>{cancelAnimationFrame(frame);window.removeEventListener('scroll',update);window.removeEventListener('resize',update);};},[motion,showPrelude]);
+ useEffect(()=>{const gallery=galleryRef.current;if(!gallery||!showPrelude||!motion||!('IntersectionObserver' in window))return;const panels=[...gallery.querySelectorAll<HTMLElement>('.gateway-v2-panel')];const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting){(entry.target as HTMLElement).dataset.revealed='true';observer.unobserve(entry.target);}}},{threshold:.12,rootMargin:'0px 0px -8% 0px'});panels.forEach(panel=>observer.observe(panel));gallery.classList.add('has-scroll-reveal');return()=>observer.disconnect();},[showPrelude,motion]);
  const character=data?.characters.find(person=>person.id===selected);
  const builds=data?.builds.filter(build=>build.characterId===selected)??[];
  const build=builds[buildIndex]??builds[0];
@@ -44,16 +46,17 @@ export default function CharacterGateway({motion,data,initial='',showPrelude=fal
    <div className="gateway-prelude-end"><span>{fr?'LA SUITE DE L’HISTOIRE':'THE STORY CONTINUES'}</span><a href="#personnages-galerie" onClick={event=>{event.preventDefault();document.getElementById('personnages-galerie')?.scrollIntoView({behavior:motion?'smooth':'instant'});}}>{fr?'Rencontrer l’expédition':'Meet the expedition'} <span aria-hidden="true">↓</span></a></div>
    <div className="gateway-prelude-scroll" aria-hidden="true"><span>{fr?'DÉFILER POUR ENTRER':'SCROLL TO ENTER'}</span><i/></div>
   </div>
- </section>}<section id="personnages-galerie" tabIndex={-1} className={'character-gateway-v2'+(selected?' has-selection':'')} aria-label={fr?'Choisir parmi les six personnages':'Choose from six characters'}>
+ </section>}<section ref={galleryRef} id="personnages-galerie" tabIndex={-1} className={'character-gateway-v2'+(selected?' has-selection':'')+(showPrelude?' is-home-story':'')} aria-label={fr?'Choisir parmi les six personnages':'Choose from six characters'}>
   <div className="gateway-v2-heading"><div><span className="gateway-v2-kicker">CLAIR OBSCUR · EXPEDITION 33</span><h1>{fr?'Choisis ton expéditionnaire.':'Choose your expeditioner.'}</h1></div><p>{fr?'Six destins. Touchez un portrait : son histoire et son arsenal restent dans son cadre.':'Six destinies. Select a portrait: their story and arsenal stay inside their frame.'}</p></div>
   <div className="gateway-v2-panels">{people.map(([id,name],index)=>{
-   const active=selected===id, lore=characterLore[id];
+   const active=selected===id, lore=characterLore[id], role=data?.characters.find(person=>person.id===id)?.role;
    return <div key={id} className={'gateway-v2-panel'+(active?' is-active':'')} onPointerMove={parallax} onPointerLeave={event=>{for(const key of ['--shift-x','--shift-y','--tilt-x','--tilt-y'])event.currentTarget.style.removeProperty(key);}}>
     <button className="gateway-v2-select" type="button" onClick={()=>choose(id)} aria-expanded={active} aria-label={(fr?'Afficher les informations de ':'Show details for ')+name}>
      <span className="gateway-v2-plane gateway-v2-plane-back" aria-hidden="true"/><span className="gateway-v2-plane gateway-v2-plane-mid" aria-hidden="true"/>
      <img className="gateway-v2-person" src={'/images/portraits/'+id+'-hd.webp'} alt=""/>
      <span className="gateway-v2-index">{String(index+1).padStart(2,'0')} / 06</span>
      <span className="gateway-v2-name"><small>{fr?lore.motif:englishMotif[id]}</small><strong>{name}</strong><em>{active?fr?'Refermer':'Close':fr?'Découvrir':'Discover'} <span aria-hidden="true">{active?'−':'+'}</span></em></span>
+     {showPrelude&&!active&&<span className="gateway-v2-teaser"><small>{fr?'RENCONTRE '+String(index+1).padStart(2,'0'):'ENCOUNTER '+String(index+1).padStart(2,'0')}</small><strong>{role?tr(role):fr?lore.motif:englishMotif[id]}</strong><span>{fr?'Ouvrir son dossier':'Open their dossier'} ↗</span></span>}
     </button>
     {active&&<div className="gateway-v2-detail" key={id}>
       <header className="gateway-v2-detail-head"><div><small>{fr?'DOSSIER DE L’EXPÉDITION':'EXPEDITION DOSSIER'}</small><h2>{tr(name)}</h2><p>{character?tr(character.role):fr?'Chargement des archives…':'Loading the archive…'}</p></div><a href={videos[id]} target="_blank" rel="noopener noreferrer" aria-label={(fr?'Voir une vidéo de ':'Watch a video of ')+name}>{fr?'Voir la vidéo':'Watch video'} ↗<small>{id==='verso'?(fr?'Bande-annonce du jeu':'Game trailer'):(fr?'Bande-annonce du personnage':'Character trailer')}</small></a></header>
