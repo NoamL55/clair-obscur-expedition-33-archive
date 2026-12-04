@@ -5,6 +5,7 @@ import type {Catalog,Build} from '../types';
 import {matches} from '../types';
 import {Heading,Empty,Evidence} from '../components/Shared';
 import BuildCard from '../components/BuildCard';
+import VideoLinks from '../components/VideoLinks';
 import CharacterCollection from '../components/CharacterCollection';
 import {characterLore} from '../character-lore';
 
@@ -30,6 +31,7 @@ export default function Characters({data,initial,initialStyle='tous',allBuilds=f
   </>}
   <div className="dossier-chapter"><span>Ⅲ</span><div><small>{fr?'STRATÉGIE':'STRATEGY'}</small><h2>{allBuilds?fr?'Les builds de l’expédition.':'Expedition builds.':fr?'Ses builds, votre manière de jouer.':'Their builds, your way to play.'}</h2></div></div>
   <ShinraCredit/>
+  <VideoLinks topic="builds" characterId={allBuilds?undefined:c.id}/>
   <div className="filter-row"><div className="segmented" aria-label={tr('Style de build')}>{['tous','puissant','fun'].map(s=><button aria-pressed={style===s} className={style===s?'active':''} onClick={()=>setStyle(s)} key={s}>{tr(s==='tous'?'Tous les builds':s==='puissant'?'Puissants':'Fun & créatifs')}</button>)}</div><span className="muted">{tr('Propositions éditoriales · équipements requis')}</span></div>
   {builds.length?builds.map((b:Build)=><BuildCard key={b.id} build={b} data={data} onPicto={onPicto}/>):<Empty/>}
  </section>;
