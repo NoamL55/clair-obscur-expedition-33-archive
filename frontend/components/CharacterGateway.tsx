@@ -28,7 +28,7 @@ export default function CharacterGateway({motion,data,initial='',showPrelude=fal
  const [buildIndex,setBuildIndex]=useState(0);
  const preludeRef=useRef<HTMLElement>(null);
  useEffect(()=>{if(initial&&people.some(([id])=>id===initial)){setSelected(initial);setTab('story');}},[initial]);
- useEffect(()=>{const scene=preludeRef.current;if(!scene||!motion)return;let frame=0;const update=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>{const rect=scene.getBoundingClientRect();const distance=Math.max(1,rect.height-window.innerHeight);const progress=Math.min(1,Math.max(0,-rect.top/distance));scene.style.setProperty('--prelude-progress',progress.toFixed(3));});};update();window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);return()=>{cancelAnimationFrame(frame);window.removeEventListener('scroll',update);window.removeEventListener('resize',update);};},[motion,showPrelude]);
+ useEffect(()=>{const scene=preludeRef.current;if(!scene||!motion)return;let frame=0;const update=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>{const rect=scene.getBoundingClientRect();const distance=Math.max(1,rect.height-window.innerHeight);const progress=Math.min(1,Math.max(0,-rect.top/distance));scene.style.setProperty('--prelude-progress',progress.toFixed(3));scene.dataset.step=progress<.18?'intro':progress<.49?'gommage':progress<.79?'expedition':'end';});};update();window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);return()=>{cancelAnimationFrame(frame);window.removeEventListener('scroll',update);window.removeEventListener('resize',update);};},[motion,showPrelude]);
  const character=data?.characters.find(person=>person.id===selected);
  const builds=data?.builds.filter(build=>build.characterId===selected)??[];
  const build=builds[buildIndex]??builds[0];
@@ -51,7 +51,7 @@ export default function CharacterGateway({motion,data,initial='',showPrelude=fal
    return <div key={id} className={'gateway-v2-panel'+(active?' is-active':'')} onPointerMove={parallax} onPointerLeave={event=>{for(const key of ['--shift-x','--shift-y','--tilt-x','--tilt-y'])event.currentTarget.style.removeProperty(key);}}>
     <button className="gateway-v2-select" type="button" onClick={()=>choose(id)} aria-expanded={active} aria-label={(fr?'Afficher les informations de ':'Show details for ')+name}>
      <span className="gateway-v2-plane gateway-v2-plane-back" aria-hidden="true"/><span className="gateway-v2-plane gateway-v2-plane-mid" aria-hidden="true"/>
-     <img className="gateway-v2-person" src={'/images/'+id+'.webp'} alt=""/>
+     <img className="gateway-v2-person" src={'/images/portraits/'+id+'-hd.webp'} alt=""/>
      <span className="gateway-v2-index">{String(index+1).padStart(2,'0')} / 06</span>
      <span className="gateway-v2-name"><small>{fr?lore.motif:englishMotif[id]}</small><strong>{name}</strong><em>{active?fr?'Refermer':'Close':fr?'Découvrir':'Discover'} <span aria-hidden="true">{active?'−':'+'}</span></em></span>
     </button>
