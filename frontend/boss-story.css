@@ -1,0 +1,52 @@
+.boss-journey{--boss-gold:#e5c28a;display:grid;gap:0;max-width:1500px;margin:40px auto 110px;color:#f6eee0}
+.boss-journey-intro{max-width:880px;padding:clamp(65px,10vh,140px) clamp(20px,5vw,85px);border-left:1px solid #c9ab7a59}
+.boss-journey-intro>span,.boss-simon-intro>span,.boss-warning>span{display:block;color:#e3c18d;font-size:11px;font-weight:700;letter-spacing:.28em}
+.boss-journey-intro h2{margin:23px 0;font:400 clamp(58px,7vw,110px)/.87 var(--serif);letter-spacing:-.06em;overflow-wrap:normal}
+.boss-journey-intro p{max-width:560px;color:#c9c4b8;font-size:16px;line-height:1.75}
+.boss-story-stack{display:grid;gap:22px}
+.boss-journey-card,.boss-challenge-card,.boss-simon-card,.boss-divergent-card{position:relative;display:block;width:100%;overflow:hidden;border:1px solid #d5b5824d;background:#101419;color:#f5ebdb;text-align:left;cursor:pointer;isolation:isolate;box-shadow:0 25px 70px #0009;transition:border-color .3s,box-shadow .3s}
+.boss-journey-card:hover,.boss-challenge-card:hover,.boss-simon-card:hover,.boss-divergent-card:hover{border-color:#f0d093;box-shadow:0 35px 90px #000c}
+.boss-journey-card:before,.boss-challenge-card:before,.boss-simon-card:before,.boss-divergent-card:before{content:'';position:absolute;inset:0;background-image:var(--boss-image);background-position:center;background-size:cover;filter:saturate(.8) contrast(1.13);transform:scale(1.01);transition:transform .8s cubic-bezier(.16,1,.3,1)}
+.boss-journey-card:hover:before,.boss-challenge-card:hover:before,.boss-simon-card:hover:before,.boss-divergent-card:hover:before{transform:scale(1.065)}
+.boss-journey-card:after,.boss-challenge-card:after,.boss-simon-card:after,.boss-divergent-card:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#090b10f2 0%,#090b10c0 34%,#090b1032 76%),linear-gradient(0deg,#080a0ee8,transparent 28%,#080a0e44)}
+.boss-journey-card{height:clamp(500px,78svh,840px);position:sticky;top:132px}
+.boss-story-stack .boss-journey-card:nth-child(n+3):after{background:linear-gradient(90deg,#090b10f5 0%,#090b10cc 38%,#090b1055 82%),linear-gradient(0deg,#080a0eeb,transparent 35%,#080a0e99)}
+.boss-story-stack .boss-journey-card:nth-child(n+5):after{background:linear-gradient(90deg,#06070af8 0%,#08090bdc 40%,#08090b80 100%),linear-gradient(0deg,#050608ec,transparent 43%,#050608b3)}
+.boss-journey-number{position:absolute;z-index:2;top:clamp(25px,4vw,55px);right:clamp(25px,4vw,55px);color:#e4cc9e;font:italic 20px var(--serif);letter-spacing:.12em}
+.boss-journey-copy{position:absolute;z-index:3;left:clamp(26px,7vw,105px);right:24px;bottom:clamp(38px,9vh,115px);display:grid;justify-items:start;gap:16px;text-shadow:0 3px 25px #000}
+.boss-journey-copy small{color:#e4c48f;font-size:11px;font-weight:700;letter-spacing:.25em}
+.boss-journey-copy strong{max-width:min(900px,85vw);font:400 clamp(72px,10vw,160px)/.8 var(--serif);letter-spacing:-.065em;overflow-wrap:normal}
+.boss-journey-copy>span{color:#e1d7c6;font:400 clamp(23px,2.4vw,36px)/1.1 var(--serif)}
+.boss-journey-copy em,.boss-challenge-card em,.boss-simon-card em,.boss-divergent-card em{display:inline-block;margin-top:12px;padding:13px 18px;border:1px solid #e0c4938a;background:#0a0e12b8;color:#f7d99f;font:700 11px Manrope,Arial,sans-serif;font-style:normal;letter-spacing:.08em}
+.boss-beyond-intro{margin-top:110px}
+.boss-challenge-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:0 clamp(0px,2vw,30px)}
+.boss-challenge-card{height:clamp(360px,43vw,560px);padding:clamp(20px,3vw,45px);display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:12px}
+.boss-challenge-card:after{background:linear-gradient(0deg,#080a0efa 0%,#080a0ed1 25%,#080a0e42 75%),linear-gradient(90deg,#080a0e77,transparent)}
+.boss-challenge-card>*{position:relative;z-index:2;text-shadow:0 2px 12px #000}
+.boss-challenge-card>span{position:absolute;top:25px;left:30px;font:italic 21px var(--serif);color:#e5c48d}
+.boss-challenge-card strong{font:400 clamp(47px,5vw,82px)/.85 var(--serif);letter-spacing:-.05em}
+.boss-challenge-card small{font-size:13px;color:#d4cab9}
+.boss-challenge-card em{margin-top:6px}
+.boss-warning{min-height:110svh;margin:120px 0 0;padding:clamp(80px,12vh,180px) 25px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(ellipse at 50% 70%,#45251b3d,transparent 43%),linear-gradient(#0b0c0f,#040506 70%)}
+.boss-warning h2{margin:35px 0 10px;font:400 clamp(70px,10vw,155px)/.85 var(--serif);letter-spacing:-.07em}
+.boss-warning p{font:italic 400 clamp(27px,3vw,46px) var(--serif);color:#d8b69b}
+.boss-warning i{margin-top:80px;color:#c99c68;font:400 44px var(--serif);animation:boss-down 2.4s ease-in-out infinite}
+@keyframes boss-down{50%{transform:translateY(17px);opacity:.4}}
+.boss-simon-intro{text-align:center;background:#040506;padding:15vh 15px 65px}
+.boss-simon-intro p{color:#cfbda5;font:italic 400 28px var(--serif)}
+.boss-simon-card,.boss-divergent-card{min-height:clamp(570px,92svh,950px);padding:clamp(25px,6vw,90px);display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:20px}
+.boss-simon-card:after{background:linear-gradient(0deg,#040506f5 0%,#040506a8 24%,transparent 65%),linear-gradient(90deg,#040506a8,transparent 70%)}
+.boss-simon-card>*,.boss-divergent-card>*{z-index:2;position:relative;text-shadow:0 4px 23px #000}
+.boss-simon-card>span,.boss-divergent-card>span{color:#e6c18c;font-size:12px;font-weight:700;letter-spacing:.28em}
+.boss-simon-card strong{font:400 clamp(110px,21vw,330px)/.7 var(--serif);letter-spacing:-.08em}
+.boss-simon-card em,.boss-divergent-card em{margin-top:20px}
+.boss-after-intro{margin:0 auto 20px;padding-top:18vh;padding-bottom:12vh;border:0;text-align:center}
+.boss-after-intro p{margin-inline:auto}
+.boss-after-intro button{margin-top:25px;padding:14px 20px;border:1px solid #d9b87977;background:#17130d;color:#e7cd9c;cursor:pointer}
+.boss-divergent-card{margin-top:110px;min-height:80svh}
+.boss-divergent-card:after{background:linear-gradient(0deg,#05080bf8 0%,#05080bb3 35%,#05080b55 100%)}
+.boss-divergent-card strong{max-width:850px;font:400 clamp(70px,9vw,150px)/.82 var(--serif);letter-spacing:-.065em}
+.boss-supplied-credit{margin:18px 0 0;color:#a89d8b;font-size:11px;line-height:1.5}
+@media(max-width:700px){.boss-journey{margin:20px auto 65px}.boss-journey-intro{padding:75px 22px}.boss-journey-intro h2{font-size:clamp(48px,12vw,75px)}.boss-story-stack{gap:12px}.boss-journey-card{height:calc(100svh - 122px);min-height:530px;top:122px}.boss-journey-copy{left:23px;right:20px;bottom:48px;gap:12px}.boss-journey-copy strong{font-size:clamp(60px,15vw,98px);max-width:100%}.boss-journey-copy small{font-size:9px}.boss-journey-number{top:20px;right:20px}.boss-challenge-grid{grid-template-columns:1fr;gap:14px;margin:0}.boss-challenge-card{height:460px}.boss-warning{min-height:85svh;margin-top:70px}.boss-warning h2{font-size:clamp(65px,15vw,100px)}.boss-simon-card,.boss-divergent-card{min-height:690px;padding:30px}.boss-simon-card strong{font-size:clamp(100px,28vw,170px)}.boss-divergent-card strong{font-size:clamp(62px,13vw,100px)}.boss-divergent-card{margin-top:70px}}
+@media(max-width:420px){.boss-journey-copy strong{font-size:clamp(55px,13vw,80px)}.boss-challenge-card{height:400px}.boss-challenge-card strong{font-size:58px}.boss-simon-card,.boss-divergent-card{min-height:570px}}
+@media(prefers-reduced-motion:reduce){.boss-warning i{animation:none}.boss-journey-card:before,.boss-challenge-card:before,.boss-simon-card:before,.boss-divergent-card:before{transition:none}}

@@ -16,11 +16,12 @@ import Atlas from './pages/Atlas';
 import Bosses from './pages/Bosses';
 import Bestiary from './pages/Bestiary';
 import Tips from './pages/Tips';
+import Gestrals from './pages/Gestrals';
 import Socials from './pages/Socials';
 import Flowers from './pages/Flowers';
 import Legal,{isLegalPage,legalPages} from './pages/Legal';
 
-const sections:[Section,string][]=[['accueil','Accueil'],['personnages','Personnages'],['builds','Builds'],['pictos','Pictos'],['atlas','Atlas'],['collections','Collections'],['chapitres','Chapitres'],['boss','Boss'],['bestiaire','Bestiaire'],['astuces','Astuces'],['fleurs','Fleurs'],['reseaux','Réseaux']];
+const sections:[Section,string][]=[['accueil','Accueil'],['personnages','Personnages'],['builds','Builds'],['pictos','Pictos'],['atlas','Atlas'],['collections','Collections'],['chapitres','Chapitres'],['boss','Boss'],['bestiaire','Bestiaire'],['astuces','Astuces'],['gestrals','Gestrals'],['fleurs','Fleurs'],['reseaux','Réseaux']];
 function route(){const [raw,params]=location.hash.slice(1).split('?');return {section:((sections.some(([s])=>s===raw)||isLegalPage(raw)||raw==='credits')?raw:'accueil') as Section,params:new URLSearchParams(params)};}
 export default function App(){const {tr,locale,setLocale}=useI18n();
   const {data:rawData,error,mode}=useCatalog();
@@ -64,6 +65,7 @@ export default function App(){const {tr,locale,setLocale}=useI18n();
           {tr(current.section==='boss'&&<Bosses data={data} query={query}/>)}
           {tr(current.section==='bestiaire'&&<Bestiary data={data} query={query}/>)}
           {tr(current.section==='astuces'&&<Tips data={data} query={query}/>)}
+          {current.section==='gestrals'&&<Gestrals query={query}/>}
           {tr(current.section==='reseaux'&&<Socials/>)}
           {tr(current.section!=='builds'&&<Playground data={data} onExplore={()=>setExplore(true)}/>)}
           <div className="archive-note"><span className="archive-symbol">{tr("33")}</span><div><strong>{tr("Un carnet à consulter. Un monde à explorer.")}</strong><p>{tr(data.meta.coverage)} {tr(" Les builds sont des propositions éditoriales. Cette édition contient des spoilers de fin de jeu.")}</p><small>{tr("Recherche du ")}{tr(new Date(data.meta.researchedAt+'T12:00:00').toLocaleDateString(locale==='fr'?'fr-FR':'en-GB'))} {tr(" · ")}{tr(mode)}</small></div><a href="/data/catalog.json" download="expedition33-catalogue.json" className="source-link">{tr("Données & sources ↗")}</a></div>

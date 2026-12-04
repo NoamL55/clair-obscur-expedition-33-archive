@@ -15,4 +15,6 @@ import './gateway-v2.css';
 import './home-redesign.css';
 import './visual-polish.css';
 import './character-scroll-story.css';
+import './boss-story.css';
+import './gestral-guide.css';
 createRoot(document.getElementById('root')!).render(<React.StrictMode><LanguageProvider><App /></LanguageProvider></React.StrictMode>);

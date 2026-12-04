@@ -11,6 +11,8 @@
 .character-scroll-progress i{display:block;width:100%;height:100%;background:#e8c482;transform:scaleX(var(--story-progress));transform-origin:left}
 .character-scroll-slide{position:absolute;z-index:2;inset:0;display:grid;grid-template-columns:55% 45%;align-items:center;opacity:0;visibility:hidden;transform:translateY(38px) scale(.975);transition:opacity .55s ease,transform .75s cubic-bezier(.16,1,.3,1);pointer-events:none}
 .character-scroll-slide.is-current{opacity:1;visibility:visible;transform:none;pointer-events:auto}
+.character-scroll-scene{position:absolute;inset:0;background-position:center;background-size:cover;opacity:.38;filter:saturate(.78) contrast(1.13);transform:scale(1.06)}
+.character-scroll-scene:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#090c10c4 0%,#090c1099 49%,#090c10e8 100%),linear-gradient(0deg,#090c10e8,transparent 35%,#090c1088)}
 .character-scroll-art{position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .character-scroll-art:before{content:'';position:absolute;inset:14% 12% 8%;border:1px solid #d5b87b2c;clip-path:polygon(24% 0,79% 0,100% 20%,100% 79%,74% 100%,20% 100%,0 76%,0 25%);background:radial-gradient(ellipse at 50% 45%,#ad875138,transparent 65%)}
 .character-scroll-art img{position:relative;width:100%;height:84%;object-fit:contain;object-position:center bottom;mask-image:linear-gradient(#000 0%,#000 82%,transparent 99%);filter:drop-shadow(0 26px 40px #000b) contrast(1.08);transform:scale(1.02)}
