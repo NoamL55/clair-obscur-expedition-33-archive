@@ -1,6 +1,7 @@
 import {useState} from 'react';
 import {useI18n} from '../i18n';
 import {matches} from '../types';
+import VideoLinks from '../components/VideoLinks';
 
 const places=[
  {fr:'À côté de l’entrée du Nid d’Esquie, sur le Continent. Parle-lui et propose-lui de rejoindre le camp.',en:'Beside the entrance to Esquie’s Nest on the Continent. Speak to the Gestral and invite them to camp.',nearFr:'Nid d’Esquie',nearEn:'Esquie’s Nest',gateFr:'Accessible pendant l’histoire',gateEn:'Reachable during the story',rewardFr:'Coiffure Gestral pour Maëlle',rewardEn:'Gestral haircut for Maëlle'},
@@ -22,5 +23,6 @@ export default function Gestrals({query}:{query:string}){
  return <div className="gestral-guide"><header className="gestral-hero"><span>{fr?'LES ENFANTS DU CONTINENT':'CHILDREN OF THE CONTINENT'}</span><h1>{fr?'Les neuf Gestrals perdus.':'The nine Lost Gestrals.'}</h1><p>{fr?'Ils attendent tous sur la carte du Continent. Retrouve-les, puis va voir Sastro au camp pour recevoir les récompenses.':'All nine wait on the Continent world map. Find them, then visit Sastro at camp to collect rewards.'}</p><strong>{found.size} / 09 {fr?'RETROUVÉS':'FOUND'}</strong></header>
   <div className="gestral-grid">{shown.map(place=><article key={place.index} className={'gestral-place'+(found.has(place.index)?' is-found':'')}><div><span>{String(place.index+1).padStart(2,'0')}</span><small>{fr?place.gateFr:place.gateEn}</small></div><h2>{fr?place.nearFr:place.nearEn}</h2><p>{fr?place.fr:place.en}</p><footer><span>{fr?place.rewardFr:place.rewardEn}</span><button type="button" aria-pressed={found.has(place.index)} onClick={()=>toggle(place.index)}>{found.has(place.index)?fr?'Retrouvé ✓':'Found ✓':fr?'Marquer trouvé':'Mark found'}</button></footer></article>)}</div>
   <div className="gestral-sources"><p>{fr?'Les numéros suivent l’ordre de découverte proposé par PowerPyx. Les trois derniers demandent le vol ; les récompenses sont remises par Sastro au camp.':'Numbers follow PowerPyx’s discovery order. The last three require flight; Sastro gives the rewards at camp.'}</p><a href="https://www.powerpyx.com/clair-obscur-expedition-33-lost-gestral-locations-guide/" target="_blank" rel="noopener noreferrer">PowerPyx · {fr?'itinéraire détaillé':'detailed route'} ↗</a><a href="https://maps.tildrix.dev/en/clair-obscur-expedition-33/lost-gestrals" target="_blank" rel="noopener noreferrer">{fr?'Carte interactive des 9 Gestrals':'Interactive map of all 9 Gestrals'} ↗</a><a href="https://www.rpgsite.net/guide/17260-clair-obscur-expedition-33-all-lost-gestral-locations" target="_blank" rel="noopener noreferrer">RPG Site · {fr?'prérequis et récompenses':'abilities and rewards'} ↗</a></div>
+ <VideoLinks topic="gestrals"/>
  </div>;
 }
