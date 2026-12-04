@@ -50,3 +50,20 @@
 @media(max-width:700px){.boss-journey{margin:20px auto 65px}.boss-journey-intro{padding:75px 22px}.boss-journey-intro h2{font-size:clamp(48px,12vw,75px)}.boss-story-stack{gap:12px}.boss-journey-card{height:calc(100svh - 122px);min-height:530px;top:122px}.boss-journey-copy{left:23px;right:20px;bottom:48px;gap:12px}.boss-journey-copy strong{font-size:clamp(60px,15vw,98px);max-width:100%}.boss-journey-copy small{font-size:9px}.boss-journey-number{top:20px;right:20px}.boss-challenge-grid{grid-template-columns:1fr;gap:14px;margin:0}.boss-challenge-card{height:460px}.boss-warning{min-height:85svh;margin-top:70px}.boss-warning h2{font-size:clamp(65px,15vw,100px)}.boss-simon-card,.boss-divergent-card{min-height:690px;padding:30px}.boss-simon-card strong{font-size:clamp(100px,28vw,170px)}.boss-divergent-card strong{font-size:clamp(62px,13vw,100px)}.boss-divergent-card{margin-top:70px}}
 @media(max-width:420px){.boss-journey-copy strong{font-size:clamp(55px,13vw,80px)}.boss-challenge-card{height:400px}.boss-challenge-card strong{font-size:58px}.boss-simon-card,.boss-divergent-card{min-height:570px}}
 @media(prefers-reduced-motion:reduce){.boss-warning i{animation:none}.boss-journey-card:before,.boss-challenge-card:before,.boss-simon-card:before,.boss-divergent-card:before{transition:none}}
+.boss-journey{display:block;height:calc(var(--boss-steps)*95svh + 100svh);margin-bottom:0;position:relative}
+.boss-journey-stage{position:sticky;top:132px;height:calc(100svh - 132px);min-height:540px;overflow:hidden;isolation:isolate;background:#06080b}
+.boss-journey-vignette{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 80%,#3b251f3d,transparent 58%),#080b0f}
+.boss-journey-panel{position:absolute;inset:0;visibility:hidden;opacity:0;transform:translateY(7%) scale(1.035);transition:opacity .65s ease,transform .85s cubic-bezier(.16,1,.3,1),visibility .65s;pointer-events:none}
+.boss-journey-panel.is-current{visibility:visible;opacity:1;transform:none;pointer-events:auto}
+.boss-journey-panel>.boss-journey-card,.boss-journey-panel>.boss-challenge-card,.boss-journey-panel>.boss-simon-card,.boss-journey-panel>.boss-divergent-card{height:100%;min-height:0;margin:0;position:relative;top:auto;border:0;border-radius:0}
+.boss-journey-panel>.boss-journey-intro,.boss-journey-panel>.boss-warning{width:100%;height:100%;min-height:0;margin:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:clamp(35px,8vw,130px);background:radial-gradient(ellipse at 70% 40%,#5f442626,transparent 50%),#0a0d11}
+.boss-journey-panel>.boss-warning{align-items:center;background:radial-gradient(ellipse at center,#51251845,transparent 58%),#040506}
+.boss-journey-panel>.boss-after-intro{align-items:center;text-align:center}
+.boss-journey-panel>.boss-challenge-card{padding:clamp(30px,7vw,100px)}
+.boss-journey-panel>.boss-challenge-card strong{font-size:clamp(75px,11vw,155px)}
+.boss-journey-progress{position:absolute;z-index:5;left:clamp(20px,4vw,70px);right:clamp(20px,4vw,70px);bottom:14px;display:flex;align-items:center;gap:18px;color:#ebd5ac;font:700 10px Manrope,Arial,sans-serif;letter-spacing:.18em;text-shadow:0 2px 8px #000}
+.boss-journey-progress i{height:2px;flex:1;background:#e6c69158;overflow:hidden}.boss-journey-progress b{display:block;height:100%;background:#e8c68b;transform:scaleX(var(--boss-progress));transform-origin:left}
+.boss-journey>.boss-supplied-credit{position:absolute;bottom:0;left:0;right:0;margin:0;padding:16px 0}
+@media(max-width:700px){.boss-journey{height:calc(var(--boss-steps)*90svh + 100svh)}.boss-journey-stage{top:122px;height:calc(100svh - 122px);min-height:480px}.boss-journey-panel>.boss-journey-intro{padding:35px 24px}.boss-journey-panel>.boss-journey-intro h2{font-size:clamp(52px,12vw,80px)}.boss-journey-panel>.boss-challenge-card strong{font-size:clamp(65px,12vw,100px)}.boss-journey-panel>.boss-simon-card strong{font-size:clamp(100px,28vw,170px)}.boss-journey-progress{left:18px;right:18px;bottom:10px;font-size:8px}}
+@media(prefers-reduced-motion:reduce){.boss-journey-panel{transition:none}}
+[data-motion=reduced] .boss-journey-panel{transition:none}
