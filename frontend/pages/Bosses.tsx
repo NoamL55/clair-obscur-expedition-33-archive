@@ -1,4 +1,4 @@
-import {useEffect,useRef,useState,type CSSProperties,type ReactNode} from 'react';
+import {useEffect,useRef,useState,type CSSProperties,type ReactNode,isValidElement} from 'react';
 import EncounterImage from '../components/EncounterImage';
 import TeamPlan from '../components/TeamPlan';
 import BossIndex from '../components/BossIndex';
@@ -51,6 +51,10 @@ export default function Bosses({data,query}:{data:Catalog;query:string}){
  ].filter(Boolean);
  useEffect(()=>{const scene=journeyRef.current;if(view!=='parcours'||!scene)return;let frame=0;const update=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>{const rect=scene.getBoundingClientRect();const distance=Math.max(1,rect.height-window.innerHeight);const progress=Math.min(1,Math.max(0,-rect.top/distance));const position=progress*panels.length;const phase=position%1;setJourneyIndex(Math.min(panels.length-1,Math.floor(position)));scene.style.setProperty('--boss-progress',progress.toFixed(3));scene.style.setProperty('--boss-scale',(1.08+phase*.055).toFixed(3));scene.style.setProperty('--boss-drift',`${(-phase*1.6).toFixed(2)}%`);});};update();window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);return()=>{cancelAnimationFrame(frame);window.removeEventListener('scroll',update);window.removeEventListener('resize',update);};},[view,panels.length,query]);
  useStepScroll(journeyRef,panels.length,journeyIndex,view==='parcours',true);
+ // Simon a son thème : arriver sur lui (ou ouvrir sa fiche) lance « We Lost » dans le lecteur.
+ const simonStep=simon?panels.findIndex(panel=>isValidElement(panel)&&(panel.props as {className?:string}).className==='boss-simon-card'):-1;
+ const facingSimon=(view==='parcours'&&simonStep>=0&&journeyIndex===simonStep)||selected?.id==='simon';
+ useEffect(()=>{if(facingSimon)window.dispatchEvent(new CustomEvent('archive-music-cue',{detail:'gwAL9RG5YK8'}));},[facingSimon]);
  return <>
   <Heading index="05" title={fr?'La descente vers l’impossible.':'The descent into the impossible.'} subtitle={fr?'Des affrontements de l’histoire aux tableaux les plus cruels. Choisis un boss pour découvrir ses faiblesses et ton plan de combat.':'From the story battles to the cruelest paintings. Select a boss to see weaknesses and a battle plan.'}/>
   <div className="segmented boss-tabs" role="group" aria-label={fr?'Explorer les boss':'Explore bosses'}><button className={view==='parcours'?'active':''} aria-pressed={view==='parcours'} onClick={()=>setView('parcours')}>{fr?'Le parcours':'The journey'}</button><button className={view==='tour'?'active':''} aria-pressed={view==='tour'} onClick={()=>setView('tour')}>{fr?'Les 33 épreuves':'The 33 trials'}</button><button className={view==='index'?'active':''} aria-pressed={view==='index'} onClick={()=>setView('index')}>{fr?'Tous les boss':'All bosses'}</button></div>
