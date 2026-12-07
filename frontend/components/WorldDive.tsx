@@ -27,22 +27,28 @@ export default function WorldDive({motion}:{motion:boolean}){
     if(!motion){el.style.setProperty('--dive','0');return;}
     gsap.registerPlugin(ScrollTrigger);
     const petals=[...el.querySelectorAll<HTMLElement>('.world-dive-petal')];
+    const layers=[...el.querySelectorAll<HTMLElement>('.world-dive-layer')];
     const seeds=petals.map((_,i)=>({z:(i*0.618)%1,x:((i*37)%100)/100-.5,y:((i*53)%100)/100-.5,r:(i*47)%360}));
     let jolt=0;const state={d:0};
     const paint=()=>{
       el.style.setProperty('--dive',state.d.toFixed(4));
       el.style.setProperty('--progress',(state.d/(shots.length-1)).toFixed(4));
+      layers.forEach((l,i)=>{const near=i>=Math.floor(state.d)-0&&i<=Math.floor(state.d)+1;if(l.hidden===near)l.hidden=!near;});
       // Pétales du Gommage : chacun avance vers la caméra à sa propre profondeur, puis la dépasse.
       petals.forEach((pe,i)=>{const sd=seeds[i];const t=(sd.z+state.d*.55)%1;const sc=.25+Math.pow(t,3)*9;const op=t>.86?(1-t)/.14:Math.min(1,t*3);
         pe.style.transform='translate3d('+(sd.x*t*160)+'vw,'+(sd.y*t*120)+'vh,0) rotate('+(sd.r+state.d*90)+'deg) scale('+sc.toFixed(3)+')';
-        pe.style.opacity=(op*.9).toFixed(3);pe.style.filter='blur('+(t>.7?(t-.7)*30:0).toFixed(1)+'px)';});
+        pe.style.opacity=(op*(t>.75?.55:.9)).toFixed(3);});
     };
     // scrub : la caméra rattrape le défilement avec un temps de retard, comme un vrai travelling.
-    const tween=gsap.to(state,{d:shots.length-1,ease:'none',onUpdate:paint,scrollTrigger:{trigger:el,start:'top top',end:'bottom bottom',scrub:1.4,
+    const head=()=>parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--header-h'))||62;
+    const tween=gsap.to(state,{d:shots.length-1,ease:'none',onUpdate:paint,scrollTrigger:{trigger:el,start:()=>'top '+head()+'px',end:'bottom bottom',scrub:1.4,
       onUpdate:self=>{jolt=Math.min(1,Math.max(jolt,Math.abs(self.getVelocity())/2600));}}});
     const settle=gsap.ticker.add(()=>{if(jolt>.005){jolt*=.9;el.style.setProperty('--jolt',jolt.toFixed(3));}});
     paint();
-    return()=>{tween.scrollTrigger?.kill();tween.kill();gsap.ticker.remove(settle as never);};
+    // Dès que la scène se fixe sous la barre, le film prend la place de la dernière rencontre, sans défilement visible.
+    const gate=()=>{el.classList.toggle('is-on',el.getBoundingClientRect().top<=head()+.5);};
+    gate();window.addEventListener('scroll',gate,{passive:true});
+    return()=>{window.removeEventListener('scroll',gate);tween.scrollTrigger?.kill();tween.kill();gsap.ticker.remove(settle as never);};
   },[motion]);
   return <section className={'world-dive'+(motion?'':' is-static')} ref={ref} style={{'--layers':shots.length} as CSSProperties} aria-label={fr?'Travelling à travers le monde du jeu':'Tracking shot through the game world'}>
     <div className="world-dive-stage">
