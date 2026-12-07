@@ -183,3 +183,17 @@ button.tower-foe:focus-visible{outline:2px solid #e3c18d;outline-offset:-2px}
 .boss-journey-panel[data-fx=tower].is-before{transform:translateY(-8%) scale(1.04)}
 @media(max-width:700px){.tower-stage{padding:16px 12px 46px}.tower-stage-trials{grid-template-columns:1fr;gap:10px;overflow:auto}.tower-foe{max-height:none;height:110px}.tower-foes-grid{grid-template-columns:repeat(3,1fr)}}
 html,body{overflow-x:clip}
+
+/* Explorateur de la Tour : paliers, épreuves, adversaires. */
+.tower-explorer{grid-template-rows:auto auto auto 1fr}
+.tower-picker{display:flex;flex-wrap:wrap;gap:6px}
+.tower-picker button{min-width:46px;height:42px;border:1px solid #ffffff26;background:#0b0e12cc;color:#d9cfbb;font:400 20px var(--serif);cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.tower-picker button:hover{border-color:#e3c18d}
+.tower-picker button[aria-pressed=true]{background:#e3c18d;border-color:#e3c18d;color:#14110b}
+.tower-trial-tabs{display:flex;gap:4px;border-bottom:1px solid #ffffff22}
+.tower-trial-tabs button{padding:10px 18px;border:0;border-bottom:2px solid transparent;background:none;color:#a9a08c;font:600 14px Manrope,Arial,sans-serif;cursor:pointer}
+.tower-trial-tabs button[aria-selected=true]{color:#f4e9d4;border-bottom-color:#e3c18d}
+.tower-foes-big{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.6vw,22px)}
+.tower-foes-big .tower-foe{max-height:none;min-height:240px}
+.tower-foe-name small{display:block;margin-top:4px;font-weight:500;font-size:11.5px;color:#cdbb98}
+@media(max-width:700px){.tower-foes-big{grid-template-columns:1fr}.tower-foes-big .tower-foe{min-height:150px}.tower-picker button{min-width:36px;height:36px;font-size:16px}}
