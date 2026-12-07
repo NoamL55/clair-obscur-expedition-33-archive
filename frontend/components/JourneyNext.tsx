@@ -23,7 +23,7 @@ const THRESHOLD=300;
 /** Fin de rubrique : la suite de la traversée. Continuer à défiler au bas de la page fait entrer dans la rubrique suivante. */
 export default function JourneyNext({section,motion}:{section:string;motion:boolean}){
   const {locale}=useI18n(),fr=locale==='fr';
-  const at=section==='accueil'?0:stops.findIndex(stop=>stop.id===section);
+  const at=section==='accueil'?-1:stops.findIndex(stop=>stop.id===section);
   const next=at<0?null:stops[(at+1)%stops.length];
   const box=useRef<HTMLAnchorElement>(null);
   const [leaving,setLeaving]=useState(false);
