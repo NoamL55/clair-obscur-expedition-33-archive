@@ -14,18 +14,46 @@ export default function MusicPlayer(){
  const {locale}=useI18n(),en=locale==='en';
  const [active,setActive]=useState(false),[playing,setPlaying]=useState(false),[index,setIndex]=useState(0);
  const [position,setPosition]=useState(0),[duration,setDuration]=useState(0),[photoVisible,setPhotoVisible]=useState(false),[failed,setFailed]=useState(false);
- const player=useRef<Player|null>(null),mount=useRef<HTMLDivElement>(null),indexRef=useRef(0),switching=useRef(false);
+ const player=useRef<Player|null>(null),mount=useRef<HTMLDivElement>(null),indexRef=useRef(0),switching=useRef(false),playingRef=useRef(false),userPaused=useRef(false);
+ playingRef.current=playing;
+ const remember=(on:boolean)=>{userPaused.current=!on;try{localStorage.setItem('archive-music',on?'on':'off');}catch{/* stockage indisponible */}};
  const song=spotifyTracks[index];
- const select=(next:number)=>{
+ const select=(next:number,showCover=true)=>{
   const i=(next+youtubeTracks.length)%youtubeTracks.length;
+  remember(true);
   switching.current=true;indexRef.current=i;setIndex(i);setPosition(0);setDuration(youtubeTracks[i].seconds);setFailed(false);setPlaying(true);
-  if(!active){setActive(true);setPhotoVisible(true);}
+  if(!active){setActive(true);if(showCover)setPhotoVisible(true);}
   else player.current?.loadVideoById(youtubeTracks[i].youtubeId);
  };
  const toggle=()=>{
-  if(!active){setActive(true);setPhotoVisible(true);return;}
-  if(playing)player.current?.pauseVideo();else player.current?.playVideo();
+  if(!active){remember(true);setActive(true);setPhotoVisible(true);return;}
+  if(playing){remember(false);player.current?.pauseVideo();}else{remember(true);player.current?.playVideo();}
  };
+ // La musique est allumée par défaut (« Lumière » en premier), sauf si la personne l'a coupée lors d'une visite précédente.
+ useEffect(()=>{
+  let off=false;try{off=localStorage.getItem('archive-music')==='off';}catch{/* stockage indisponible */}
+  if(off){userPaused.current=true;return;}
+  const timer=window.setTimeout(()=>setActive(true),1200);
+  return()=>clearTimeout(timer);
+ },[]);
+ // Les navigateurs bloquent le son tant que la page n'a reçu ni clic ni touche : on relance à la première interaction.
+ useEffect(()=>{
+  if(!active)return;
+  const kick=()=>{if(!playingRef.current&&!userPaused.current)player.current?.playVideo?.();};
+  window.addEventListener('pointerdown',kick);window.addEventListener('keydown',kick);
+  return()=>{window.removeEventListener('pointerdown',kick);window.removeEventListener('keydown',kick);};
+ },[active]);
+ // Une page peut demander un morceau précis (ex. « We Lost » face à Simon), sauf si la musique a été coupée.
+ const selectRef=useRef(select);selectRef.current=select;
+ useEffect(()=>{
+  const cue=(event:Event)=>{
+   const i=youtubeTracks.findIndex(track=>track.youtubeId===(event as CustomEvent<string>).detail);
+   if(i<0||userPaused.current||(i===indexRef.current&&playingRef.current))return;
+   selectRef.current(i,false);
+  };
+  window.addEventListener('archive-music-cue',cue);
+  return()=>window.removeEventListener('archive-music-cue',cue);
+ },[]);
  useEffect(()=>{
   if(!active)return;
   const yt=window as Window & {YT?:YTApi};

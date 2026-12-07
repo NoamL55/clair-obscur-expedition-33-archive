@@ -1,5 +1,5 @@
 .gestral-guide{max-width:1450px;margin:0 auto 100px;color:#eee4d3}
-.gestral-hero{position:relative;min-height:480px;margin:20px 0 45px;padding:clamp(35px,6vw,90px);display:flex;flex-direction:column;justify-content:center;overflow:hidden;border:1px solid #d5bd8b55;background:linear-gradient(90deg,#090e12f2,#090e12b2 65%,#090e124d),url('/images/noam-scenes/monoco-bg.png') center/cover no-repeat}
+.gestral-hero{position:relative;min-height:480px;margin:20px 0 45px;padding:clamp(35px,6vw,90px);display:flex;flex-direction:column;justify-content:center;overflow:hidden;border:1px solid #d5bd8b55;background:linear-gradient(90deg,#090e12f2,#090e12b2 65%,#090e124d),url('/images/noam-scenes/monoco-bg.webp') center/cover no-repeat}
 .gestral-hero>span{color:#e2c48e;font-size:11px;font-weight:700;letter-spacing:.3em}
 .gestral-hero h1{max-width:780px;margin:18px 0;font:400 clamp(60px,8vw,130px)/.82 var(--serif);letter-spacing:-.06em}
 .gestral-hero p{max-width:560px;color:#d4c9b8;font-size:16px;line-height:1.75}

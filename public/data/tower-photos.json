@@ -1,0 +1,87 @@
+{
+ "luster": {
+  "image": "/images/tower/luster.webp",
+  "sourceUrl": "https://clairobscur.wiki.gg/wiki/File:Reynaud-alan-enemy-03flying-luster-bg.jpg",
+  "author": "Clair Obscur Wiki (wiki.gg) - file name credits Alan Reynaud (Sandfall Interactive)"
+ },
+ "ramasseur": {
+  "image": "/images/tower/ramasseur.webp",
+  "sourceUrl": "https://clairobscur.wiki.gg/wiki/File:Reynaud-alan-enemy-08forgotten-ramasseur-bg.jpg",
+  "author": "Clair Obscur Wiki (wiki.gg) - file name credits Alan Reynaud (Sandfall Interactive)"
+ },
+ "potier": {
+  "image": "/images/tower/potier.webp",
+  "sourceUrl": "https://clairobscur.wiki.gg/wiki/File:Reynaud-alan-enemy-00yellow-potier-bg.jpg",
+  "author": "Clair Obscur Wiki (wiki.gg) - file name credits Alan Reynaud (Sandfall Interactive)"
+ },
+ "troubadour": {
+  "image": "/images/tower/troubadour.webp",
+  "sourceUrl": "https://clairobscur.wiki.gg/wiki/File:Reynaud-alan-enemy-08forgotten-troubadour-bg.jpg",
+  "author": "Clair Obscur Wiki (wiki.gg) - file name credits Alan Reynaud (Sandfall Interactive)"
+ },
+ "reaper-cultist": {
+  "image": "/images/tower/reaper-cultist.webp",
+  "sourceUrl": "https://clairobscur.wiki.gg/wiki/File:T_UI_HUD_Portrait_CultistMage.png",
+  "author": "Clair Obscur Wiki (wiki.gg) - game asset (Sandfall Interactive)"
+ },
+ "ceramic-chevaliere": {
+  "image": "/images/tower/ceramic-chevaliere.webp",
+  "sourceUrl": "https://clair-obscur.fandom.com/wiki/File:Coe33_Ceramic_Chevali%C3%A8re.png",
+  "author": "Clair Obscur Wiki (Fandom)"
+ },
+ "moissonneuse": {
+  "image": "/images/tower/moissonneuse.webp",
+  "sourceUrl": "https://clairobscur.wiki.gg/wiki/File:T_UI_HUD_Portrait_Moissoneusse.png",
+  "author": "Clair Obscur Wiki (wiki.gg) - game asset (Sandfall Interactive)"
+ },
+ "orphelin": {
+  "image": "/images/tower/orphelin.webp",
+  "sourceUrl": "https://clairobscur.wiki.gg/wiki/File:Reynaud-alan-enemy-00reacher-orphelin-bg.jpg",
+  "author": "Clair Obscur Wiki (wiki.gg) - file name credits Alan Reynaud (Sandfall Interactive)"
+ },
+ "sapling": {
+  "image": "/images/tower/sapling.webp",
+  "sourceUrl": "https://clair-obscur.fandom.com/wiki/File:Coe33_Sapling.png",
+  "author": "Clair Obscur Wiki (Fandom)"
+ },
+ "portier": {
+  "image": "/images/tower/portier.webp",
+  "sourceUrl": "https://clair-obscur.fandom.com/wiki/File:Portier.png",
+  "author": "Clair Obscur Wiki (Fandom)"
+ },
+ "pelerin": {
+  "image": "/images/tower/pelerin.webp",
+  "sourceUrl": "https://clairobscur.wiki.gg/wiki/File:Reynaud-alan-enemy-09monoco-pelerin-bg.jpg",
+  "author": "Clair Obscur Wiki (wiki.gg) - file name credits Alan Reynaud (Sandfall Interactive)"
+ },
+ "noire": {
+  "image": "/images/tower/noire.webp",
+  "sourceUrl": "https://clairobscur.wiki.gg/wiki/File:Reynaud-alan-enemy-00world-noire-bg.jpg",
+  "author": "Clair Obscur Wiki (wiki.gg) - file name credits Alan Reynaud (Sandfall Interactive)"
+ },
+ "flame-eveque": {
+  "image": "/images/tower/flame-eveque.webp",
+  "sourceUrl": "https://clairobscur.wiki.gg/wiki/File:T_UI_HUD_Portrait_EvequeFire.png",
+  "author": "Clair Obscur Wiki (wiki.gg) - game asset (Sandfall Interactive)"
+ },
+ "francois": {
+  "image": "/images/tower/francois.webp",
+  "sourceUrl": "https://clairobscur.wiki.gg/wiki/File:Reynaud-alan-enemy-06esquie-francois-bg.jpg",
+  "author": "Clair Obscur Wiki (wiki.gg) - file name credits Alan Reynaud (Sandfall Interactive)"
+ },
+ "obscur": {
+  "image": "/images/tower/obscur.webp",
+  "sourceUrl": "https://clair-obscur.fandom.com/wiki/File:Coe33_Obscur.png",
+  "author": "Clair Obscur Wiki (Fandom)"
+ },
+ "thunder-eveque": {
+  "image": "/images/tower/thunder-eveque.webp",
+  "sourceUrl": "https://clairobscur.wiki.gg/wiki/File:T_UI_HUD_Portrait_EvequeLightning.png",
+  "author": "Clair Obscur Wiki (wiki.gg) - game asset (Sandfall Interactive)"
+ },
+ "frost-eveque": {
+  "image": "/images/tower/frost-eveque.webp",
+  "sourceUrl": "https://clairobscur.wiki.gg/wiki/File:T_UI_HUD_Portrait_EvequeIce.png",
+  "author": "Clair Obscur Wiki (wiki.gg) - game asset (Sandfall Interactive)"
+ }
+}

@@ -1,5 +1,11 @@
 [
   {
+    "title": "Lumière",
+    "artist": "Lorien Testard, Alice Duport-Percier",
+    "uri": "spotify:track:1A1XuDIYZxSKrQ6mzkWwAT",
+    "duration": 222000
+  },
+  {
     "title": "Monoco",
     "artist": "Lorien Testard",
     "uri": "spotify:track:7dzHZQQ69XpP6M3ifGeIJs",
@@ -34,12 +40,6 @@
     "artist": "Lorien Testard, Alice Duport-Percier",
     "uri": "spotify:track:3j1lvwbdfj3xflDnQazc8n",
     "duration": 170000
-  },
-  {
-    "title": "Lumière",
-    "artist": "Lorien Testard, Alice Duport-Percier",
-    "uri": "spotify:track:1A1XuDIYZxSKrQ6mzkWwAT",
-    "duration": 222000
   },
   {
     "title": "Renoir",
