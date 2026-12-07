@@ -1,0 +1,27 @@
+import {useEffect,useRef} from 'react';
+
+type Player={seekTo(s:number,a:boolean):void;playVideo():void;pauseVideo():void;mute():void;destroy():void};
+type YTApi={Player:new (el:HTMLElement,o:object)=>Player};
+
+/** Extrait YouTube muet, en boucle entre deux secondes, en fond de scène. Il ne se charge que quand la scène est à l'écran. */
+export default function VideoLoop({id,start,end,active}:{id:string;start:number;end:number;active:boolean}){
+  const host=useRef<HTMLDivElement>(null),player=useRef<Player|null>(null);
+  useEffect(()=>{
+    if(!active||player.current||!host.current)return;
+    const w=window as Window&{YT?:YTApi};
+    if(!document.getElementById('archive-youtube-api')){const s=document.createElement('script');s.id='archive-youtube-api';s.src='https://www.youtube.com/iframe_api';document.head.append(s);}
+    let loop=0;
+    const timer=window.setInterval(()=>{
+      if(!w.YT?.Player||!host.current)return;clearInterval(timer);
+      const target=document.createElement('div');host.current.append(target);
+      player.current=new w.YT.Player(target,{videoId:id,host:'https://www.youtube-nocookie.com',playerVars:{autoplay:1,mute:1,controls:0,disablekb:1,modestbranding:1,rel:0,playsinline:1,start,end,iv_load_policy:3,origin:location.origin},events:{
+        onReady:(e:{target:Player})=>{e.target.mute();e.target.seekTo(start,true);e.target.playVideo();loop=window.setInterval(()=>{const p=player.current as unknown as {getCurrentTime?:()=>number};if(p?.getCurrentTime&&p.getCurrentTime()>=end-.25)player.current?.seekTo(start,true);},250);},
+        onStateChange:(e:{target:Player;data:number})=>{host.current?.classList.toggle('is-playing',e.data===1||e.data===3&&host.current.classList.contains('is-playing'));if(e.data===0){e.target.seekTo(start,true);e.target.playVideo();}}
+      }});
+    },150);
+    return()=>{clearInterval(timer);clearInterval(loop);};
+  },[active,id,start,end]);
+  useEffect(()=>{if(!active)player.current?.pauseVideo?.();else player.current?.playVideo?.();},[active]);
+  useEffect(()=>()=>{player.current?.destroy();player.current=null;},[]);
+  return <div className="video-loop" ref={host} aria-hidden="true"/>;
+}
