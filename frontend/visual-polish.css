@@ -302,3 +302,10 @@ html body .music-controls{gap:4px}html body .music-controls .music-play{border:0
 .scene-band p{margin:0;padding:clamp(22px,5vw,70px);max-width:30ch;font:italic 400 clamp(24px,2.8vw,40px)/1.2 var(--serif);color:#efe5d2;text-shadow:0 4px 24px #000;opacity:clamp(0,calc((var(--band) - .2)*3),1);transform:translateY(calc((1 - var(--band))*30px))}
 .scene-band+.journey-next{margin-top:0}
 @media(prefers-reduced-motion:reduce){.scene-band-image,.scene-band p{transform:none;opacity:1}}
+
+/* Premier plan : pétales du Gommage que la caméra traverse (comme les rideaux et branches de la référence). */
+.world-dive-fore{position:absolute;inset:0;z-index:22;pointer-events:none;overflow:hidden}
+.world-dive-petal{position:absolute;left:50%;top:50%;width:26px;height:40px;margin:-20px 0 0 -13px;border-radius:70% 0 70% 0;background:radial-gradient(ellipse at 30% 30%,#f6e7c8,#d9a85f 55%,#8c5a24);box-shadow:0 0 18px #e9b46a55;opacity:0;will-change:transform,opacity}
+.world-dive-petal:nth-child(3n){background:radial-gradient(ellipse at 30% 30%,#fff2f2,#e7a1a8 55%,#9a4a57)}
+.world-dive.is-static .world-dive-fore{display:none}
+@media(prefers-reduced-motion:reduce){.world-dive-fore{display:none}}

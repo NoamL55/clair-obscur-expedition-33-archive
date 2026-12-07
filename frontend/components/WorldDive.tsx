@@ -1,5 +1,7 @@
 import {useEffect,useRef,type CSSProperties} from 'react';
 import {useI18n} from '../i18n';
+import gsap from 'gsap';
+import {ScrollTrigger} from 'gsap/ScrollTrigger';
 
 /** Un plan du film : image (ou carton noir), point vers lequel avance la caméra, et texte court. */
 type Shot={href?:string;image?:string;focus?:string;portal?:boolean;kickerFr?:string;kickerEn?:string;fr:string;en:string;factFr?:string;factEn?:string};
@@ -23,19 +25,24 @@ export default function WorldDive({motion}:{motion:boolean}){
   useEffect(()=>{
     const el=ref.current;if(!el)return;
     if(!motion){el.style.setProperty('--dive','0');return;}
-    let frame=0,lastY=window.scrollY,lastT=performance.now(),jolt=0;
-    const update=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>{
-      const r=el.getBoundingClientRect(),total=Math.max(1,r.height-window.innerHeight);
-      const p=Math.min(1,Math.max(0,-r.top/total));
-      const now=performance.now(),speed=Math.abs(window.scrollY-lastY)/Math.max(16,now-lastT);lastY=window.scrollY;lastT=now;
-      jolt=Math.min(1,Math.max(jolt*.85,speed*.9));
-      el.style.setProperty('--dive',(p*(shots.length-1)).toFixed(4));
-      el.style.setProperty('--jolt',jolt.toFixed(3));
-      el.style.setProperty('--progress',p.toFixed(4));
-    });};
-    const settle=window.setInterval(()=>{if(jolt>.01){jolt*=.8;el.style.setProperty('--jolt',jolt.toFixed(3));}},80);
-    update();window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);
-    return()=>{cancelAnimationFrame(frame);clearInterval(settle);window.removeEventListener('scroll',update);window.removeEventListener('resize',update);};
+    gsap.registerPlugin(ScrollTrigger);
+    const petals=[...el.querySelectorAll<HTMLElement>('.world-dive-petal')];
+    const seeds=petals.map((_,i)=>({z:(i*0.618)%1,x:((i*37)%100)/100-.5,y:((i*53)%100)/100-.5,r:(i*47)%360}));
+    let jolt=0;const state={d:0};
+    const paint=()=>{
+      el.style.setProperty('--dive',state.d.toFixed(4));
+      el.style.setProperty('--progress',(state.d/(shots.length-1)).toFixed(4));
+      // Pétales du Gommage : chacun avance vers la caméra à sa propre profondeur, puis la dépasse.
+      petals.forEach((pe,i)=>{const sd=seeds[i];const t=(sd.z+state.d*.55)%1;const sc=.25+Math.pow(t,3)*9;const op=t>.86?(1-t)/.14:Math.min(1,t*3);
+        pe.style.transform='translate3d('+(sd.x*t*160)+'vw,'+(sd.y*t*120)+'vh,0) rotate('+(sd.r+state.d*90)+'deg) scale('+sc.toFixed(3)+')';
+        pe.style.opacity=(op*.9).toFixed(3);pe.style.filter='blur('+(t>.7?(t-.7)*30:0).toFixed(1)+'px)';});
+    };
+    // scrub : la caméra rattrape le défilement avec un temps de retard, comme un vrai travelling.
+    const tween=gsap.to(state,{d:shots.length-1,ease:'none',onUpdate:paint,scrollTrigger:{trigger:el,start:'top top',end:'bottom bottom',scrub:1.4,
+      onUpdate:self=>{jolt=Math.min(1,Math.max(jolt,Math.abs(self.getVelocity())/2600));}}});
+    const settle=gsap.ticker.add(()=>{if(jolt>.005){jolt*=.9;el.style.setProperty('--jolt',jolt.toFixed(3));}});
+    paint();
+    return()=>{tween.scrollTrigger?.kill();tween.kill();gsap.ticker.remove(settle as never);};
   },[motion]);
   return <section className={'world-dive'+(motion?'':' is-static')} ref={ref} style={{'--layers':shots.length} as CSSProperties} aria-label={fr?'Travelling à travers le monde du jeu':'Tracking shot through the game world'}>
     <div className="world-dive-stage">
@@ -51,6 +58,7 @@ export default function WorldDive({motion}:{motion:boolean}){
           </a>;
         })}
       </div>
+      <div className="world-dive-fore" aria-hidden="true">{Array.from({length:16},(_,i)=><i key={i} className="world-dive-petal"/>)}</div>
       <div className="world-dive-grade" aria-hidden="true"/>
       <div className="world-dive-grain" aria-hidden="true"/>
       <div className="world-dive-bars" aria-hidden="true"/>
