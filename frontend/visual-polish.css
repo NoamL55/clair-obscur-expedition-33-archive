@@ -201,3 +201,8 @@ html body .site-header .music-toggle{width:30px;height:30px}
 .world-dive-hint{position:absolute;z-index:20;right:clamp(24px,5vw,80px);bottom:clamp(24px,5vw,80px);color:#cdbb98;font:600 12px Manrope,Arial,sans-serif;opacity:calc(1 - var(--dive))}
 .world-dive-layer{pointer-events:auto}
 .world-dive.is-static{height:auto}.world-dive.is-static .world-dive-stage{position:relative;top:0;height:auto;display:grid;gap:12px}.world-dive.is-static .world-dive-layer{position:relative;min-height:60svh;opacity:1}.world-dive.is-static .world-dive-image,.world-dive.is-static .world-dive-copy{transform:none;filter:none;opacity:1}.world-dive.is-static .world-dive-hint{display:none}
+
+.anecdote-chapter{position:relative;isolation:isolate;min-height:56svh;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(24px,5vw,70px);border-top:0;background-position:center;background-size:cover;overflow:hidden}
+.anecdote-chapter:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#07090cf0 0%,#07090c80 35%,#07090c22 70%,#07090c99 100%)}
+[data-motion=full] .anecdote-chapter{background-size:115%;transition:opacity .9s ease,transform 1.1s cubic-bezier(.16,1,.3,1),background-size 2.6s cubic-bezier(.16,1,.3,1)}
+[data-motion=full] .anecdote-chapter.is-in{background-size:104%}
