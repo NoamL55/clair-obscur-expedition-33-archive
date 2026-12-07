@@ -1,6 +1,6 @@
 import {createPortal} from 'react-dom';
-import {useEffect,useRef,useState} from 'react';
-import {Music,Music2,SkipBack,SkipForward,RotateCcw} from 'lucide-react';
+import {useEffect,useRef,useState,type CSSProperties} from 'react';
+import {Music,Music2,SkipBack,SkipForward,Play,Pause} from 'lucide-react';
 import {useI18n} from '../i18n';
 import spotifyTracks from '../spotify-tracks.json';
 import youtubeTracks from '../youtube-tracks.json';
@@ -78,8 +78,14 @@ export default function MusicPlayer(){
  return <div className="archive-music">
   {gate&&createPortal(<div className="archive-gate" role="dialog" aria-modal="true" aria-label={en?'Enter the Archive':'Entrer dans l’Archive'}><div className="archive-gate-inner"><span>{en?'CLAIR OBSCUR · EXPEDITION 33':'CLAIR OBSCUR · EXPÉDITION 33'}</span><h2>{en?'For those who come after.':'Pour ceux qui viendront après.'}</h2><button type="button" className="archive-gate-enter" onClick={()=>enter(true)} autoFocus>{en?'Enter with the music':'Entrer avec la musique'}</button><button type="button" className="archive-gate-quiet" onClick={()=>enter(false)}>{en?'Enter without sound':'Entrer sans le son'}</button></div></div>,document.body)}
   <button type="button" className={playing?'music-toggle playing':'music-toggle'} aria-label={playing?(en?'Pause music':'Mettre la musique en pause'):(en?'Play music':'Lancer la musique')} aria-pressed={playing} onClick={toggle}>{playing?<Music2 size={17}/>:<Music size={17}/>}</button>
-  <div className="music-info"><strong>{song.title}</strong><span>{clock(position)} / {clock(duration||youtubeTracks[index].seconds)}</span><small>{song.artist}</small><div className="music-controls"><button type="button" onClick={()=>select(index-1)} aria-label={en?'Previous track':'Morceau précédent'}><SkipBack size={18}/></button><button type="button" onClick={()=>{player.current?.seekTo(0,true);if(!playing)player.current?.playVideo();}} aria-label={en?'Restart track':'Recommencer le morceau'} disabled={!active}><RotateCcw size={17}/></button><button type="button" onClick={()=>select(index+1)} aria-label={en?'Next track':'Morceau suivant'}><SkipForward size={18}/></button></div>{active&&!photoVisible&&<button type="button" className="music-show-video" onClick={()=>setPhotoVisible(true)}>{en?'Show cover':'Afficher la pochette'}</button>}{failed&&<a href={`https://www.youtube.com/watch?v=${youtubeTracks[index].youtubeId}`} target="_blank" rel="noopener noreferrer">{en?'Listen on YouTube ↗':'Écouter sur YouTube ↗'}</a>}</div>
+  <div className={'music-info'+(playing?' is-playing':'')}>
+   <div className="music-head"><img className="music-cover" src="/images/spotify-clair-obscur.jpg" alt=""/><div className="music-titles"><small>{en?'Original soundtrack':'Bande originale'} · {index+1}/{youtubeTracks.length}</small><strong>{song.title}</strong><span>{song.artist}</span></div><span className="music-wave" aria-hidden="true"><i/><i/><i/><i/></span></div>
+   <input className="music-seek" type="range" min={0} max={Math.max(1,Math.round(duration||youtubeTracks[index].seconds))} step={1} value={Math.round(position)} disabled={!active} style={{'--seek':String(position/Math.max(1,duration||youtubeTracks[index].seconds))} as CSSProperties} onChange={e=>{const t=Number(e.target.value);setPosition(t);player.current?.seekTo(t,true);}} aria-label={en?'Position in track':'Position dans le morceau'}/>
+   <div className="music-times"><span>{clock(position)}</span><span>{clock(duration||youtubeTracks[index].seconds)}</span></div>
+   <div className="music-controls"><button type="button" onClick={()=>select(index-1)} aria-label={en?'Previous track':'Morceau précédent'}><SkipBack size={16}/></button><button type="button" className="music-play" onClick={toggle} aria-label={playing?(en?'Pause':'Pause'):(en?'Play':'Lecture')}>{playing?<Pause size={18}/>:<Play size={18}/>}</button><button type="button" onClick={()=>select(index+1)} aria-label={en?'Next track':'Morceau suivant'}><SkipForward size={16}/></button></div>
+   <p className="music-next">{en?'Up next':'Ensuite'} · <b>{spotifyTracks[(index+1)%spotifyTracks.length].title}</b></p>
+   {failed&&<a href={`https://www.youtube.com/watch?v=${youtubeTracks[index].youtubeId}`} target="_blank" rel="noopener noreferrer">{en?'Listen on YouTube ↗':'Écouter sur YouTube ↗'}</a>}
+  </div>
   {active&&createPortal(<div className="youtube-audio-host" ref={mount} aria-hidden="true"/>,document.body)}
-  {active&&photoVisible&&createPortal(<div className="music-cover-window"><img src="/images/spotify-clair-obscur.jpg" alt={en?'Clair Obscur playlist cover':'Pochette de la playlist Clair Obscur'}/><button type="button" className="music-close-video" onClick={()=>setPhotoVisible(false)} aria-label={en?'Hide cover, keep music playing':'Masquer la pochette et garder la musique'}>×</button></div>,document.body)}
  </div>;
 }
