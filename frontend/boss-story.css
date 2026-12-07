@@ -140,3 +140,17 @@
 .boss-journey-panel[data-fx].is-current{transform:none;filter:none;opacity:1;visibility:visible}
 
 .boss-where{margin:6px 0}.boss-where b{color:#e3c18d;font-weight:600;margin-right:6px}
+
+/* Laisser respirer les images : textes plus discrets, rangés en bas à gauche, voile plus léger. */
+.boss-journey-panel>.boss-journey-card:after,.boss-journey-panel>.boss-challenge-card:after,.boss-journey-panel>.boss-simon-card:after,.boss-journey-panel>.boss-divergent-card:after{background:linear-gradient(0deg,#06080be0 0%,#06080b66 22%,transparent 46%)}
+.boss-journey-panel .boss-journey-copy strong{font-size:clamp(44px,5.2vw,84px)}
+.boss-journey-panel>.boss-challenge-card,.boss-journey-panel>.boss-simon-card,.boss-journey-panel>.boss-divergent-card{justify-content:flex-end;padding:clamp(22px,4vw,60px)}
+.boss-journey-panel>.boss-challenge-card strong,.boss-journey-panel>.boss-divergent-card strong{font-size:clamp(40px,5vw,78px);line-height:.95}
+.boss-journey-panel>.boss-simon-card strong{font-size:clamp(70px,9vw,140px)}
+.boss-descent{justify-content:flex-end;align-items:flex-start;text-align:left;padding:clamp(22px,4vw,60px) clamp(22px,4vw,60px) 64px}
+.boss-descent:after{background:linear-gradient(0deg,#040506e6 0%,#04050666 25%,transparent 50%)}
+.boss-descent h2{font-size:clamp(40px,5vw,80px)}
+.boss-descent p{font-size:clamp(16px,1.5vw,21px)}
+.boss-descent>i{display:none}
+.anecdote-image figcaption{font-size:10px;opacity:.75}
+@media(max-width:700px){.boss-journey-panel .boss-journey-copy strong,.boss-journey-panel>.boss-challenge-card strong{font-size:clamp(36px,10vw,56px)}.boss-journey-panel>.boss-simon-card strong{font-size:clamp(60px,18vw,100px)}}

@@ -65,3 +65,5 @@
 .character-scroll-slide.is-before .character-scroll-copy>*{transform:translate3d(12%,0,0);transition:opacity .35s ease,transform .8s cubic-bezier(.65,0,.2,1)}
 @media(prefers-reduced-motion:reduce){.character-scroll-slide,.character-scroll-slide.is-before,.character-scroll-slide.is-after{transform:none;filter:none;transition:none!important}}
 [data-motion=reduced] .character-scroll-slide,[data-motion=reduced] .character-scroll-slide.is-before,[data-motion=reduced] .character-scroll-slide.is-after{transform:none;filter:none;transition:none!important}
+.character-scroll-copy h2{font-size:clamp(64px,7vw,120px)}
+.character-scroll-scene:after{background:linear-gradient(90deg,transparent 0%,transparent 50%,#090c10a8 78%,#090c10d0 100%),linear-gradient(0deg,#090c1099,transparent 24%)}
