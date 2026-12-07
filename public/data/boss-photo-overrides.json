@@ -1,11 +1,167 @@
 {
-  "simon": {"image":"/images/encounters/boss-v2-simon.webp","sourceUrl":"https://www.millenium.org/guide/424041.html","author":"Millenium"},
-  "simon-divergent": {"image":"/images/encounters/boss-v2-simon-divergent.webp","sourceUrl":"https://www.gfinityesports.com/article/how-to-one-shot-simon-the-divergent-star-in-clair-obscur-expedition-33","author":"Gfinity Esports"},
-  "duollistes": {"image":"/images/encounters/boss-v2-duollistes.webp","sourceUrl":"https://www.neoseeker.com/clair-obscur-expedition-33/Duollistes","author":"Neoseeker"},
-  "clea": {"image":"/images/encounters/boss-v2-clea.webp","sourceUrl":"https://www.neoseeker.com/clair-obscur-expedition-33/Clea","author":"Neoseeker"},
-  "serpenphare": {"image":"/images/encounters/boss-v2-serpenphare.webp","sourceUrl":"https://tech.yahoo.com/gaming/articles/clair-obscur-expedition-33s-story-110000151.html","author":"IGN via Yahoo"},
-  "sprong": {"image":"/images/encounters/boss-v2-sprong.webp","sourceUrl":"https://deltiasgaming.com/clair-obscur-expedition-33-the-continent-walkthrough/","author":"Deltia's Gaming"},
-  "renoir-final": {"image":"/images/encounters/boss-v2-renoir-final.webp","sourceUrl":"https://www.alucare.fr/en/clair-obscur-expedition-33-guide-boss/","author":"Alucare"},
-  "paintress": {"image":"/images/encounters/boss-v2-paintress.webp","sourceUrl":"https://selphie1999gaming.com/game-guides/clair-obscur-expedition-33/clair-obscur-expedition-33-how-to-beat-the-paintress-boss/","author":"Selphie1999Gaming"},
-  "dualliste": {"image":"/images/encounters/boss-v2-dualliste.webp","sourceUrl":"https://es.kotaku.com/expedicion-claro-obscur-33-dualliste-fase-2-verso-1851781672","author":"Kotaku"}
+  "simon": {
+    "image": "/images/encounters/boss-v2-simon.webp",
+    "sourceUrl": "https://www.millenium.org/guide/424041.html",
+    "author": "Millenium"
+  },
+  "simon-divergent": {
+    "image": "/images/encounters/boss-v2-simon-divergent.webp",
+    "sourceUrl": "https://www.gfinityesports.com/article/how-to-one-shot-simon-the-divergent-star-in-clair-obscur-expedition-33",
+    "author": "Gfinity Esports"
+  },
+  "duollistes": {
+    "image": "/images/encounters/boss-v2-duollistes.webp",
+    "sourceUrl": "https://www.neoseeker.com/clair-obscur-expedition-33/Duollistes",
+    "author": "Neoseeker"
+  },
+  "clea": {
+    "image": "/images/encounters/boss-v2-clea.webp",
+    "sourceUrl": "https://www.neoseeker.com/clair-obscur-expedition-33/Clea",
+    "author": "Neoseeker"
+  },
+  "serpenphare": {
+    "image": "/images/encounters/boss-v2-serpenphare.webp",
+    "sourceUrl": "https://tech.yahoo.com/gaming/articles/clair-obscur-expedition-33s-story-110000151.html",
+    "author": "IGN via Yahoo"
+  },
+  "sprong": {
+    "image": "/images/encounters/boss-v2-sprong.webp",
+    "sourceUrl": "https://deltiasgaming.com/clair-obscur-expedition-33-the-continent-walkthrough/",
+    "author": "Deltia's Gaming"
+  },
+  "renoir-final": {
+    "image": "/images/encounters/boss-v2-renoir-final.webp",
+    "sourceUrl": "https://www.alucare.fr/en/clair-obscur-expedition-33-guide-boss/",
+    "author": "Alucare"
+  },
+  "paintress": {
+    "image": "/images/encounters/boss-v2-paintress.webp",
+    "sourceUrl": "https://selphie1999gaming.com/game-guides/clair-obscur-expedition-33/clair-obscur-expedition-33-how-to-beat-the-paintress-boss/",
+    "author": "Selphie1999Gaming"
+  },
+  "dualliste": {
+    "image": "/images/encounters/boss-v2-dualliste.webp",
+    "sourceUrl": "https://es.kotaku.com/expedicion-claro-obscur-33-dualliste-fase-2-verso-1851781672",
+    "author": "Kotaku"
+  },
+  "abbest": {
+    "image": "/images/encounters/encounter-082-chromatic-abbest.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=SlZEyhlQRmz2J1khmyKc",
+    "author": "GMTreks · variante chromatique"
+  },
+  "aberration": {
+    "image": "/images/encounters/encounter-083-chromatic-aberration.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=xniqAWSM6h8wx2d3eAtq",
+    "author": "GMTreks · variante chromatique"
+  },
+  "ballet": {
+    "image": "/images/encounters/encounter-084-chromatic-ballet.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=581sA0HGxXljWHEo9cqh",
+    "author": "GMTreks · variante chromatique"
+  },
+  "benisseur": {
+    "image": "/images/encounters/encounter-038-benisseur.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=AtvvGunG2ZrQOt97JzyP",
+    "author": "GMTreks"
+  },
+  "boucheclier": {
+    "image": "/images/encounters/encounter-022-seething-boucheclier.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/visages?markerId=QGgobQ1JbNyFEEBZBEOS",
+    "author": "GMTreks"
+  },
+  "braseleur": {
+    "image": "/images/encounters/encounter-088-chromatic-braseleur.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=g2OzeD8guEMOEiVtUfH1",
+    "author": "GMTreks · variante chromatique"
+  },
+  "bruler": {
+    "image": "/images/encounters/encounter-089-chromatic-bruler.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=MG2wcgdsf1Cqcf0ET0uo",
+    "author": "GMTreks · variante chromatique"
+  },
+  "catapult-sakapatate": {
+    "image": "/images/encounters/encounter-090-chromatic-catapult-sakapatate.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=feR4kHFzEAkTA49inuM9",
+    "author": "GMTreks · variante chromatique"
+  },
+  "chalier": {
+    "image": "/images/encounters/encounter-092-chromatic-chalier.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=yAjuDsfteRb5zuM0qb9w",
+    "author": "GMTreks · variante chromatique"
+  },
+  "chapelier": {
+    "image": "/images/encounters/encounter-023-sorrowful-chapelier.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/visages?markerId=VnBGxBkmjd70ehZmgYLn",
+    "author": "GMTreks"
+  },
+  "clair": {
+    "image": "/images/encounters/encounter-050-clair-obscur.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-monolith?markerId=2RWDIbXlaqC8sZJwb03d",
+    "author": "GMTreks"
+  },
+  "contorsionniste": {
+    "image": "/images/encounters/encounter-052-contorsionniste.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/visages?markerId=XJuHe0huonwbChRYi3mE",
+    "author": "GMTreks"
+  },
+  "cruler": {
+    "image": "/images/encounters/encounter-096-chromatic-cruler.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=hvjKu2GWuZjAL3hl9HAy",
+    "author": "GMTreks · variante chromatique"
+  },
+  "demineur": {
+    "image": "/images/encounters/encounter-098-chromatic-demineur.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=zQGSZD0npaMuRfStuQbQ",
+    "author": "GMTreks · variante chromatique"
+  },
+  "echassier": {
+    "image": "/images/encounters/encounter-099-chromatic-echassier.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/lumiere?markerId=usDqmXPuz8eio31L6oZj",
+    "author": "GMTreks · variante chromatique"
+  },
+  "glaise": {
+    "image": "/images/encounters/encounter-063-glaise.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=Se3291Fl1jgNJYDf3ny8",
+    "author": "GMTreks"
+  },
+  "gold-chevaliere": {
+    "image": "/images/encounters/encounter-105-chromatic-gold-chevaliere.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=FASaKHznhfVaBLpKC0IU",
+    "author": "GMTreks · variante chromatique"
+  },
+  "greatsword-cultist": {
+    "image": "/images/encounters/encounter-106-chromatic-greatsword-cultist.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/sirene?markerId=rU9QzOmLVRrcdHXP89ZN",
+    "author": "GMTreks · variante chromatique"
+  },
+  "hexga": {
+    "image": "/images/encounters/encounter-107-chromatic-hexga.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=uQjjhGmvxCBg9jj7C7dP",
+    "author": "GMTreks · variante chromatique"
+  },
+  "lancelier": {
+    "image": "/images/encounters/encounter-109-chromatic-lancelier.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/spring-meadows?markerId=Ig8wlOijKhveiZVJPP0U",
+    "author": "GMTreks · variante chromatique"
+  },
+  "barbasucette": {
+    "image": "/images/encounters/encounter-002-chromatic-barbasucette.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts?markerId=VLdJGYXigcfAAQQIffRS",
+    "author": "GMTreks · variante chromatique"
+  },
+  "franctale": {
+    "image": "/images/encounters/encounter-003-chromatic-franctale.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts?markerId=zqw43js6fcDwr2ssvYIl",
+    "author": "GMTreks · variante chromatique"
+  },
+  "licorne": {
+    "image": "/images/encounters/encounter-004-chromatic-licorne.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/versos-drafts?markerId=8O4VHqQwtk3ubBRXVeyf",
+    "author": "GMTreks · variante chromatique"
+  },
+  "danseuse": {
+    "image": "/images/encounters/encounter-097-chromatic-danseuse.jpg",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/old-lumiere?markerId=569Vi6gJbaG6A9bzNswP",
+    "author": "GMTreks · variante chromatique"
+  }
 }
