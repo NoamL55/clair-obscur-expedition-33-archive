@@ -184,3 +184,20 @@ html body .site-header .music-toggle{width:30px;height:30px}
 .archive-gate-quiet{border:0;background:none;color:#bcae94;font-size:13px;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
 @keyframes archive-gate-in{from{opacity:0}to{opacity:1}}
 @media(prefers-reduced-motion:reduce){.archive-gate{animation:none}}
+
+/* Plongée dans l'Archive : on traverse les tableaux un par un en défilant. */
+.world-dive{--dive:0;position:relative;height:calc(var(--layers)*100svh);background:#040506}
+.world-dive-stage{position:sticky;top:var(--header-h,132px);height:calc(100svh - var(--header-h,132px));overflow:hidden;isolation:isolate}
+.world-dive-layer{--d:calc(var(--dive) - var(--i));position:absolute;inset:0;display:flex;align-items:flex-end;padding:clamp(24px,5vw,80px);color:#f5ebdb;text-decoration:none;
+  /* d < 0 : la couche attend au fond ; 0 → 1 : on la traverse. */
+  opacity:clamp(0,calc(1 - var(--d)*1.6),1);pointer-events:none}
+.world-dive-image{position:absolute;inset:0;z-index:-1;background-position:center;background-size:cover;transform:scale(calc(1 + max(var(--d),0)*1.9 + min(var(--d),0)*-.0));filter:blur(calc(max(var(--d),0)*14px)) brightness(calc(1 - max(var(--d),0)*.4));will-change:transform}
+.world-dive-image:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#040506d9 0%,#04050655 24%,transparent 48%)}
+.world-dive-copy{display:grid;gap:10px;max-width:760px;transform:translateY(calc(max(var(--d),0)*-90px));opacity:clamp(0,calc(1 - abs(var(--d))*2.2),1);text-shadow:0 4px 24px #000}
+.world-dive-copy small{color:#e3c18d;font:600 13px Manrope,Arial,sans-serif}
+.world-dive-copy strong{font:400 clamp(40px,5.4vw,88px)/.98 var(--serif);letter-spacing:-.035em}
+.world-dive-copy em{font:italic 400 clamp(17px,1.6vw,23px)/1.35 var(--serif);color:#dccfb9;max-width:46ch}
+.world-dive-layer:hover .world-dive-copy strong{color:#fff3d8}
+.world-dive-hint{position:absolute;z-index:20;right:clamp(24px,5vw,80px);bottom:clamp(24px,5vw,80px);color:#cdbb98;font:600 12px Manrope,Arial,sans-serif;opacity:calc(1 - var(--dive))}
+.world-dive-layer{pointer-events:auto}
+.world-dive.is-static{height:auto}.world-dive.is-static .world-dive-stage{position:relative;top:0;height:auto;display:grid;gap:12px}.world-dive.is-static .world-dive-layer{position:relative;min-height:60svh;opacity:1}.world-dive.is-static .world-dive-image,.world-dive.is-static .world-dive-copy{transform:none;filter:none;opacity:1}.world-dive.is-static .world-dive-hint{display:none}
