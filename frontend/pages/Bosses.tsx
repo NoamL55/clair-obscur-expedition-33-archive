@@ -2,6 +2,7 @@ import {useEffect,useRef,useState,type CSSProperties,type ReactNode} from 'react
 import EncounterImage from '../components/EncounterImage';
 import TeamPlan from '../components/TeamPlan';
 import BossIndex from '../components/BossIndex';
+import VideoLoop from '../components/VideoLoop';
 import {useStepScroll} from '../components/useStepScroll';
 import {useI18n} from '../i18n';
 import type {Boss,Catalog,Enemy} from '../types';
@@ -33,6 +34,7 @@ export default function Bosses({data,query}:{data:Catalog;query:string}){
  const [view,setView]=useState<View>('parcours');
  const [selected,setSelected]=useState<Boss|Enemy|null>(null);
  const [journeyIndex,setJourneyIndex]=useState(0);
+ const [simonOn,setSimonOn]=useState(false);
  const [towerStage,setTowerStage]=useState(1),[towerTrial,setTowerTrial]=useState(1);
  const journeyRef=useRef<HTMLDivElement>(null);
  const trials=data.towerTrials.filter(t=>matches(query,t.enemies,'palier '+t.stage));
@@ -53,7 +55,7 @@ export default function Bosses({data,query}:{data:Catalog;query:string}){
   ...extra.map((id,index)=>({fx:'slide',node:tile(id,index)})),
   {fx:'fall',node:<div className="boss-descent" style={{'--boss-image':'url("'+scenes.drafts+'")'} as CSSProperties}><span>{fr?'III · LA DESCENTE':'III · THE DESCENT'}</span><h2>{fr?'L’esquisse de Renoir':'Renoir’s Drafts'}</h2><p>{fr?'Sous la toile, il reste un brouillon. Et sous le brouillon, quelque chose attend.':'Beneath the canvas lies a draft. And beneath the draft, something waits.'}</p><i aria-hidden="true">↓</i></div>},
   {fx:'fall',node:<div className="boss-warning"><span>{fr?'LA LUMIÈRE S’ÉTEINT':'THE LIGHT FADES'}</span><h2>{fr?'Vous êtes encore là ?':'Still here?'}</h2><p>{fr?'Êtes-vous sûr de vouloir continuer ?':'Are you sure you want to continue?'}</p><i aria-hidden="true">↓</i></div>},
-  {fx:'abyss',key:'simon',node:simon&&<button type="button" className="boss-simon-card" onClick={()=>setSelected(simon)} style={bg('simon')}><span>{fr?'LE FOND DE L’ABYSSE':'THE BOTTOM OF THE ABYSS'}</span><strong>Simon</strong><em>{fr?'Voir son équipe, ses attaques et ses builds':'View his team, attacks and builds'} ↗</em></button>},
+  {fx:'abyss',key:'simon',node:simon&&<button type="button" className="boss-simon-card has-video" onClick={()=>setSelected(simon)} style={bg('simon')}><VideoLoop id="mrwi-VnM9CY" start={35} end={50} active={simonOn}/><small className="video-loop-credit">{fr?'Vidéo':'Video'} · Griyade</small><span>{fr?'LE FOND DE L’ABYSSE':'THE BOTTOM OF THE ABYSS'}</span><strong>Simon</strong><em>{fr?'Voir son équipe, ses attaques et ses builds':'View his team, attacks and builds'} ↗</em></button>},
   {fx:'iris',node:<div className="boss-descent boss-tower-intro" style={{'--boss-image':'url("'+scenes.tower+'")'} as CSSProperties}><span>{fr?'IV · POUR LES FANATIQUES DE COMBAT':'IV · FOR THOSE WHO LIVE FOR BATTLE'}</span><h2>{fr?'La Tour éternelle':'The Endless Tower'}</h2><p>{fr?'Onze paliers, trente-trois épreuves. Chaque étage aligne trois combats sans repos.':'Eleven stages, thirty-three trials. Each floor lines up three fights with no rest.'}</p><i aria-hidden="true">↓</i></div>},
   {fx:'tower',node:towerPanel()},
   {fx:'frame',node:<div className="boss-journey-intro boss-after-intro"><span>{fr?'V · LES PEINTURES':'V · THE PAINTINGS'}</span><h2>{fr?'Les tableaux ne sont pas vides.':'The paintings are not empty.'}</h2><p>{fr?'Quatre toiles ajoutées au sommet de la Tour. Les affrontements les plus exigeants du jeu.':'Four canvases added at the top of the Tower. The most demanding fights in the game.'}</p></div>},
@@ -66,6 +68,7 @@ export default function Bosses({data,query}:{data:Catalog;query:string}){
  // Simon a son thème : arriver sur lui (ou ouvrir sa fiche) lance « We Lost » dans le lecteur.
  const simonStep=steps.findIndex(step=>step.key==='simon');
  const facingSimon=(view==='parcours'&&simonStep>=0&&journeyIndex===simonStep)||selected?.id==='simon';
+ useEffect(()=>{setSimonOn(facingSimon&&!selected);},[facingSimon,selected]);
  useEffect(()=>{if(facingSimon)window.dispatchEvent(new CustomEvent('archive-music-cue',{detail:'gwAL9RG5YK8'}));},[facingSimon]);
  return <>
   <Heading index="05" title={fr?'La descente vers l’impossible.':'The descent into the impossible.'} subtitle={fr?'Des affrontements de l’histoire aux tableaux les plus cruels. Choisis un boss pour découvrir ses faiblesses et ton plan de combat.':'From the story battles to the cruelest paintings. Select a boss to see weaknesses and a battle plan.'}/>
