@@ -1,0 +1,48 @@
+{
+ "maelle": [
+  {
+   "image": "/images/builds/maelle-1.webp",
+   "shows": "Maxroll planner-style equipment screen for Maelle (level 99): weapon Medalum, Pictos Confident Fighter / Powerful Shield / Greater Rush, Luminas list, skills, attributes (Might 99, Agility 99, Defense 99) and stats.",
+   "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/endgame-burn-stacking-build-expert-and-ng",
+   "author": "tenkiei (Maxroll)"
+  }
+ ],
+ "verso": [
+  {
+   "image": "/images/builds/verso-1.webp",
+   "shows": "Maxroll equipment screen for Verso (level 99): weapon Corpeso, Pictos Cheater / Fueling Break / Combo Attack III, Luminas list, skills, attributes (Vitality 99, Might 75, Agility 99, Luck 24) and stats.",
+   "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/endgame-burn-stacking-build-expert-and-ng",
+   "author": "tenkiei (Maxroll)"
+  }
+ ],
+ "gustave": [
+  {
+   "image": "/images/builds/gustave-1.webp",
+   "shows": "Real in-game equipment screen (early game, level 9): weapon Cruleram, Pictos Dodger / Dead Energy II / Empowering Attack, Luminas, skills Lumiere Assault / Overcharge / Powerful / Recovery, attributes.",
+   "sourceUrl": "https://www.thegamer.com/clair-obscur-expedition-33-best-gustave-build/",
+   "author": "TheGamer (byline Santi L, from author image name)"
+  },
+  {
+   "image": "/images/builds/gustave-2.webp",
+   "shows": "Real in-game weapon selection screen for Gustave: weapon list (Cruleram, Lanceram, Noahram) with Cruleram stats, plus attributes panel.",
+   "sourceUrl": "https://www.thegamer.com/clair-obscur-expedition-33-best-gustave-build/",
+   "author": "TheGamer (byline Santi L, from author image name)"
+  }
+ ],
+ "sciel": [
+  {
+   "image": "/images/builds/sciel-1.webp",
+   "shows": "Maxroll equipment screen for Sciel (level 99): weapon Litheson, Pictos Energising Turn / Burn Affinity / Energy Master, Luminas list, skills, attributes (Might 99, Agility 99, Luck 99) and stats.",
+   "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/endgame-burn-stacking-build-expert-and-ng",
+   "author": "tenkiei (Maxroll)"
+  }
+ ],
+ "lune": [
+  {
+   "image": "/images/builds/lune-1.webp",
+   "shows": "Real in-game equipment screen (French UI, level 92): weapon Kralim, Pictos Au seuil de la mort / Peintre / Mort Fracturante, skills, Luminas 297/301, attributes (Vitalite 99, Agilite 99, Force 61, Chance 17) and combat stats.",
+   "sourceUrl": "https://www.millenium.org/guide/424215.html",
+   "author": "Millenium (author not identified)"
+  }
+ ]
+}
