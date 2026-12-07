@@ -23,9 +23,10 @@ const Tips=lazy(()=>import('./pages/Tips'));
 const Gestrals=lazy(()=>import('./pages/Gestrals'));
 const Socials=lazy(()=>import('./pages/Socials'));
 const Flowers=lazy(()=>import('./pages/Flowers'));
+const Anecdotes=lazy(()=>import('./pages/Anecdotes'));
 import Legal,{isLegalPage,legalPages} from './pages/Legal';
 
-const sections:[Section,string][]=[['accueil','Accueil'],['personnages','Personnages'],['builds','Builds'],['pictos','Pictos'],['atlas','Atlas'],['collections','Collections'],['chapitres','Chapitres'],['boss','Boss'],['bestiaire','Bestiaire'],['astuces','Astuces'],['gestrals','Gestrals'],['fleurs','Fleurs'],['reseaux','Réseaux']];
+const sections:[Section,string][]=[['accueil','Accueil'],['personnages','Personnages'],['builds','Builds'],['pictos','Pictos'],['atlas','Atlas'],['collections','Collections'],['chapitres','Chapitres'],['boss','Boss'],['bestiaire','Bestiaire'],['astuces','Astuces'],['anecdotes','Anecdotes'],['gestrals','Gestrals'],['fleurs','Fleurs'],['reseaux','Réseaux']];
 function route(){const [raw,params]=location.hash.slice(1).split('?');return {section:((sections.some(([s])=>s===raw)||isLegalPage(raw)||raw==='credits')?raw:'accueil') as Section,params:new URLSearchParams(params)};}
 export default function App(){const {tr,locale,setLocale}=useI18n();
   const {data:rawData,error,mode}=useCatalog();
@@ -59,7 +60,7 @@ export default function App(){const {tr,locale,setLocale}=useI18n();
       {current.section!=='personnages'&&current.section!=='accueil'&&<>
       <div className="guide-toolbar" id="guide" tabIndex={-1}><div className="guide-location"><span className="gold-text">{tr("◇")}</span> {tr(" GUIDE DE L’EXPÉDITION ")}<span className="toolbar-divider">{tr("/")}</span> <span>{tr(sectionLabel)}</span></div>{tr(current.section!=='reseaux'&&current.section!=='chapitres'&&!isLegalPage(current.section)&&<label className="search-box"><span aria-hidden="true">{tr("⌕")}</span><input type="search" maxLength={100} value={query} onChange={e=>setQuery(e.target.value)} placeholder={tr('Rechercher dans')+' '+tr(sectionLabel).toLowerCase()} aria-label={tr("Rechercher dans la rubrique")}/>{tr(query&&<button onClick={()=>setQuery('')} aria-label={tr("Effacer la recherche")}>{tr("×")}</button>)}</label>)}</div>
       <div className="content page-reveal" key={current.section+current.params.toString()+locale}><Suspense fallback={<p role="status" className="loading">{tr("Ouverture des archives…")}</p>}>
-        {tr(isLegalPage(current.section)?<Legal page={current.section}/>:current.section==='credits'?<Credits/>:current.section==='fleurs'?<Flowers query={query} motion={motion}/>:error?<div role="alert" className="empty"><h2>{tr("Les archives sont momentanément indisponibles.")}</h2><p>{tr(error)}</p><button className="primary-button" onClick={()=>location.reload()}>{tr("Réessayer")}</button></div>:!data?<p role="status" className="loading">{tr("Ouverture des archives…")}</p>:<>
+        {tr(isLegalPage(current.section)?<Legal page={current.section}/>:current.section==='credits'?<Credits/>:current.section==='fleurs'?<Flowers query={query} motion={motion}/>:current.section==='anecdotes'?<Anecdotes query={query} motion={motion}/>:error?<div role="alert" className="empty"><h2>{tr("Les archives sont momentanément indisponibles.")}</h2><p>{tr(error)}</p><button className="primary-button" onClick={()=>location.reload()}>{tr("Réessayer")}</button></div>:!data?<p role="status" className="loading">{tr("Ouverture des archives…")}</p>:<>
           {tr(current.section==='builds'&&<Playground data={data} onExplore={()=>setExplore(true)}/>)}
           {tr(current.section==='builds'&&<Characters key={current.section+current.params.toString()+locale} data={data} initial={current.params.get('perso')??''} initialStyle={current.params.get('style')??'tous'} allBuilds query={query} motion={motion} onPicto={setPicto}/>)}
           {tr(current.section==='pictos'&&<Pictos data={data} query={query} onPicto={setPicto}/>)}

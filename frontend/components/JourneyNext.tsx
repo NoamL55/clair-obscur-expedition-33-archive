@@ -13,6 +13,7 @@ const stops:Stop[]=[
   {id:'boss',fr:'Boss',en:'Bosses',teaseFr:'Chaque victoire ouvre un monde plus sombre. Simon attend au fond.',teaseEn:'Each victory opens a darker world. Simon waits at the bottom.',image:'/images/noam-scenes/simon.webp'},
   {id:'bestiaire',fr:'Bestiaire',en:'Bestiary',teaseFr:'Avant les géants, il y a tout ce qui rôde.',teaseEn:'Before the giants, there is everything that prowls.',image:'/images/noam-scenes/lampmaster.webp'},
   {id:'astuces',fr:'Astuces',en:'Tips',teaseFr:'Ce que les vétérans auraient aimé savoir plus tôt.',teaseEn:'What veterans wish they had known sooner.',image:'/images/noam-scenes/gustave-bg.webp'},
+  {id:'anecdotes',fr:'Anecdotes',en:'Anecdotes',teaseFr:'Ce que la toile ne dit pas, et que les joueurs ratent.',teaseEn:'What the canvas does not say, and players miss.',image:'/images/anecdotes/tour-eiffel-tordue.webp'},
   {id:'gestrals',fr:'Gestrals',en:'Gestrals',teaseFr:'Ils se sont perdus un peu partout. Va les chercher.',teaseEn:'They got lost all over the place. Go and find them.',image:'/images/noam-scenes/monoco-bg.webp'},
   {id:'fleurs',fr:'Fleurs',en:'Flowers',teaseFr:'Un détour par le jardin, là où le jeu rejoint le réel.',teaseEn:'A detour through the garden, where the game meets the real.',image:'/images/noam-scenes/lune-bg.webp'},
   {id:'reseaux',fr:'Réseaux',en:'Socials',teaseFr:'L’expédition continue ailleurs, avec les autres.',teaseEn:'The expedition continues elsewhere, with others.',image:'/images/noam-scenes/sciel-bg.webp'}
