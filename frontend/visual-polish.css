@@ -354,3 +354,15 @@ html body .site-header nav.guide-nav{height:calc(100svh - var(--header-h,62px));
 }
 /* La barre floutée créait un repère pour la colonne fixe et la décalait : flou retiré sur ordinateur. */
 @media(min-width:1100px){.app-shell .site-header,.app-shell header.site-header{backdrop-filter:none!important}}
+
+/* Fluidité : plus d'animations permanentes sur les grandes images (elles repeignaient l'écran à chaque image). */
+.world-dive{background:transparent}
+.world-dive-camera{animation:none!important}
+.world-dive-image{animation:none!important;translate:none}
+.world-dive-depth{filter:brightness(.8)}
+.world-dive-image{filter:contrast(1.05) saturate(.9) brightness(calc(1 - max(var(--d),0)*.4))}
+/* Pétales du Gommage : rouges, quelques blancs. */
+.world-dive-petal{width:20px;height:30px;margin:-15px 0 0 -10px;background:radial-gradient(ellipse at 30% 30%,#f3b3a8,#c23a36 55%,#6e1418);box-shadow:0 0 14px #c23a3655}
+.world-dive-petal:nth-child(3n){background:radial-gradient(ellipse at 30% 30%,#e79a8c,#a52a2a 60%,#5a1012)}
+.world-dive-petal:nth-child(4n){background:radial-gradient(ellipse at 30% 30%,#ffffff,#efe6e0 60%,#bfb2aa);box-shadow:0 0 12px #ffffff40}
+.world-dive-copy{z-index:30}
