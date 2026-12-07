@@ -28,14 +28,14 @@ export default function WorldDive({motion}:{motion:boolean}){
     gsap.registerPlugin(ScrollTrigger);
     const petals=[...el.querySelectorAll<HTMLElement>('.world-dive-petal')];
     const layers=[...el.querySelectorAll<HTMLElement>('.world-dive-layer')];
-    const seeds=petals.map((_,i)=>({z:(i*0.618)%1,x:((i*37)%100)/100-.5,y:((i*53)%100)/100-.5,r:(i*47)%360}));
+    const seeds=petals.map((_,i)=>{let x=((i*37)%100)/100-.5;const y=((i*53)%100)/100-.5;if(y>-.05&&x<.1)x=.15+Math.abs(x)*.7;return {z:(i*0.618)%1,x,y,r:(i*47)%360};});
     let jolt=0;const state={d:0};
     const paint=()=>{
       el.style.setProperty('--dive',state.d.toFixed(4));
       el.style.setProperty('--progress',(state.d/(shots.length-1)).toFixed(4));
       layers.forEach((l,i)=>{const near=i>=Math.floor(state.d)-0&&i<=Math.floor(state.d)+1;if(l.hidden===near)l.hidden=!near;});
       // Pétales du Gommage : chacun avance vers la caméra à sa propre profondeur, puis la dépasse.
-      petals.forEach((pe,i)=>{const sd=seeds[i];const t=(sd.z+state.d*.55)%1;const sc=.25+Math.pow(t,3)*9;const op=t>.86?(1-t)/.14:Math.min(1,t*3);
+      petals.forEach((pe,i)=>{const sd=seeds[i];const t=(sd.z+state.d*.55)%1;const sc=.25+Math.pow(t,3)*4.2;const op=t>.86?(1-t)/.14:Math.min(1,t*3);
         pe.style.transform='translate3d('+(sd.x*t*160)+'vw,'+(sd.y*t*120)+'vh,0) rotate('+(sd.r+state.d*90)+'deg) scale('+sc.toFixed(3)+')';
         pe.style.opacity=(op*(t>.75?.55:.9)).toFixed(3);});
     };
