@@ -67,3 +67,10 @@
 [data-motion=reduced] .character-scroll-slide,[data-motion=reduced] .character-scroll-slide.is-before,[data-motion=reduced] .character-scroll-slide.is-after{transform:none;filter:none;transition:none!important}
 .character-scroll-copy h2{font-size:clamp(64px,7vw,120px)}
 .character-scroll-scene:after{background:linear-gradient(90deg,transparent 0%,transparent 50%,#090c10a8 78%,#090c10d0 100%),linear-gradient(0deg,#090c1099,transparent 24%)}
+
+/* Enchaînement intro → rencontres sans défilement : la scène des rencontres chevauche la fin de l'intro et apparaît au moment où elle se fixe. */
+.gateway-prelude+.character-scroll-story,.gateway-prelude~.character-scroll-story{margin-top:calc(-100svh + var(--header-h,132px));z-index:3;background:transparent}
+.gateway-prelude~.character-scroll-story .character-scroll-stage{opacity:0}
+.gateway-prelude~.character-scroll-story.is-on .character-scroll-stage{opacity:1}
+.gateway-prelude~.character-scroll-story .character-scroll-slide.is-current{transition:opacity .7s ease .05s,transform 1.05s cubic-bezier(.16,1,.3,1),filter .9s ease,visibility 0s}
+.gateway-prelude~.character-scroll-story:not(.is-on) .character-scroll-slide.is-current{transform:scale(1.25);filter:blur(10px);opacity:0}
