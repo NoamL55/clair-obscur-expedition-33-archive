@@ -29,6 +29,8 @@ export default function MusicPlayer(){
   if(!active){remember(true);setActive(true);setPhotoVisible(true);return;}
   if(playing){remember(false);player.current?.pauseVideo();}else{remember(true);player.current?.playVideo();}
  };
+ const [gate,setGate]=useState(()=>{try{return sessionStorage.getItem('archive-entered')!=='1'&&localStorage.getItem('archive-music')!=='off';}catch{return false;}});
+ const enter=(withSound:boolean)=>{try{sessionStorage.setItem('archive-entered','1');}catch{/* stockage indisponible */}setGate(false);if(withSound){remember(true);setActive(true);player.current?.playVideo?.();}else{remember(false);player.current?.pauseVideo?.();}};
  // La musique est allumée par défaut (« Lumière » en premier), sauf si la personne l'a coupée lors d'une visite précédente.
  useEffect(()=>{
   let off=false;try{off=localStorage.getItem('archive-music')==='off';}catch{/* stockage indisponible */}
@@ -74,6 +76,7 @@ export default function MusicPlayer(){
   return()=>{cancelled=true;clearInterval(timer);clearInterval(poll);clearTimeout(timeout);player.current?.destroy();player.current=null;};
  },[active]);
  return <div className="archive-music">
+  {gate&&createPortal(<div className="archive-gate" role="dialog" aria-modal="true" aria-label={en?'Enter the Archive':'Entrer dans l’Archive'}><div className="archive-gate-inner"><span>{en?'CLAIR OBSCUR · EXPEDITION 33':'CLAIR OBSCUR · EXPÉDITION 33'}</span><h2>{en?'For those who come after.':'Pour ceux qui viendront après.'}</h2><button type="button" className="archive-gate-enter" onClick={()=>enter(true)} autoFocus>{en?'Enter with the music':'Entrer avec la musique'}</button><button type="button" className="archive-gate-quiet" onClick={()=>enter(false)}>{en?'Enter without sound':'Entrer sans le son'}</button></div></div>,document.body)}
   <button type="button" className={playing?'music-toggle playing':'music-toggle'} aria-label={playing?(en?'Pause music':'Mettre la musique en pause'):(en?'Play music':'Lancer la musique')} aria-pressed={playing} onClick={toggle}>{playing?<Music2 size={17}/>:<Music size={17}/>}</button>
   <div className="music-info"><strong>{song.title}</strong><span>{clock(position)} / {clock(duration||youtubeTracks[index].seconds)}</span><small>{song.artist}</small><div className="music-controls"><button type="button" onClick={()=>select(index-1)} aria-label={en?'Previous track':'Morceau précédent'}><SkipBack size={18}/></button><button type="button" onClick={()=>{player.current?.seekTo(0,true);if(!playing)player.current?.playVideo();}} aria-label={en?'Restart track':'Recommencer le morceau'} disabled={!active}><RotateCcw size={17}/></button><button type="button" onClick={()=>select(index+1)} aria-label={en?'Next track':'Morceau suivant'}><SkipForward size={18}/></button></div>{active&&!photoVisible&&<button type="button" className="music-show-video" onClick={()=>setPhotoVisible(true)}>{en?'Show cover':'Afficher la pochette'}</button>}{failed&&<a href={`https://www.youtube.com/watch?v=${youtubeTracks[index].youtubeId}`} target="_blank" rel="noopener noreferrer">{en?'Listen on YouTube ↗':'Écouter sur YouTube ↗'}</a>}</div>
   {active&&createPortal(<div className="youtube-audio-host" ref={mount} aria-hidden="true"/>,document.body)}

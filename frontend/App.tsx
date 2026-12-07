@@ -3,6 +3,7 @@ const Chapters=lazy(()=>import('./pages/Chapters'));
 const Collectibles=lazy(()=>import('./pages/Collectibles'));
 import MusicPlayer from './components/MusicPlayer';
 import JourneyNext from './components/JourneyNext';
+import WorldDive from './components/WorldDive';
 import VideoLinks from './components/VideoLinks';
 const sectionVideos:Record<string,'bosses'|'collectibles'|'atlas'|'bestiary'>={boss:'bosses',collections:'collectibles',atlas:'atlas',bestiaire:'bestiary'};
 import {useI18n,localizeCatalog} from './i18n';
@@ -57,6 +58,7 @@ export default function App(){const {tr,locale,setLocale}=useI18n();
       <nav aria-label={tr("Rubriques du guide")}>{tr(sections.map(([id,label])=><a key={id} className={current.section===id?'active':''} href={'#'+id} aria-current={current.section===id?'page':undefined}>{tr(label)}</a>))}</nav>
     </header>
     <main>{(current.section==='accueil'||current.section==='personnages')&&<CharacterGateway key={current.section} motion={motion} data={data} initial={current.params.get('perso')??''} showPrelude={current.section==='accueil'}/>}
+      {current.section==='accueil'&&<WorldDive motion={motion}/>}
       {current.section!=='personnages'&&current.section!=='accueil'&&<>
       <div className="guide-toolbar" id="guide" tabIndex={-1}><div className="guide-location"><span className="gold-text">{tr("◇")}</span> {tr(" GUIDE DE L’EXPÉDITION ")}<span className="toolbar-divider">{tr("/")}</span> <span>{tr(sectionLabel)}</span></div>{tr(current.section!=='reseaux'&&current.section!=='chapitres'&&!isLegalPage(current.section)&&<label className="search-box"><span aria-hidden="true">{tr("⌕")}</span><input type="search" maxLength={100} value={query} onChange={e=>setQuery(e.target.value)} placeholder={tr('Rechercher dans')+' '+tr(sectionLabel).toLowerCase()} aria-label={tr("Rechercher dans la rubrique")}/>{tr(query&&<button onClick={()=>setQuery('')} aria-label={tr("Effacer la recherche")}>{tr("×")}</button>)}</label>)}</div>
       <div className="content page-reveal" key={current.section+current.params.toString()+locale}><Suspense fallback={<p role="status" className="loading">{tr("Ouverture des archives…")}</p>}>

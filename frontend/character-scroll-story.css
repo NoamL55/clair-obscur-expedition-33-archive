@@ -1,5 +1,5 @@
 .character-scroll-story{--story-progress:0;position:relative;height:430svh;min-height:2600px;background:#090c10;isolation:isolate}
-.character-scroll-stage{position:sticky;top:132px;height:calc(100svh - 132px);min-height:540px;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 38% 38%,#92704534,transparent 55%),#0a0d11}
+.character-scroll-stage{position:sticky;top:var(--header-h,132px);height:calc(100svh - var(--header-h,132px));min-height:540px;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 38% 38%,#92704534,transparent 55%),#0a0d11}
 .character-scroll-ambient{display:none}
 .character-scroll-stage:after{content:'';position:absolute;z-index:1;inset:0;pointer-events:none;background:linear-gradient(0deg,#090c10b9 0%,transparent 19%,transparent 82%,#090c10a6 100%)}
 .character-scroll-topline,.character-scroll-bottom{position:absolute;z-index:6;left:clamp(28px,5vw,95px);right:clamp(28px,5vw,95px);display:flex;align-items:center;justify-content:space-between;gap:25px;color:#d9bd8f;font-size:10px;font-weight:700;letter-spacing:.24em}

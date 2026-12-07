@@ -157,3 +157,52 @@
 [data-motion=full] .anecdote.is-in .anecdote-copy>:nth-child(3){transition-delay:.65s}
 @media(max-width:800px){.anecdote,.anecdote.is-flipped{grid-template-columns:1fr;gap:20px}.anecdote.is-flipped .anecdote-image,.anecdote.is-flipped .anecdote-mark{order:0}.anecdote-mark{aspect-ratio:16/7;font-size:120px}}
 @media(prefers-reduced-motion:reduce){.anecdotes [data-reveal],.anecdote .anecdote-image,.anecdote .anecdote-image img,.anecdote .anecdote-copy>*{opacity:1!important;transform:none!important;clip-path:none!important;transition:none!important}}
+
+/* En-tête compact : une seule ligne, pour laisser l'écran aux images. */
+@media(min-width:1100px){
+:root{--header-h:62px}
+html{scroll-padding-top:80px}
+html body .site-header{height:62px;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:62px;align-items:center;column-gap:22px;padding-top:0;padding-bottom:0}
+html body .site-header .brand-cluster{grid-column:1;grid-row:1;gap:14px}
+html body .site-header .brand>span:last-child{font-size:20px}
+html body .site-header .brand small{display:none}
+html body .site-header nav{grid-column:2;grid-row:1;position:static;height:62px;margin:0;padding:0;border:0;background:none;justify-content:center;gap:0;overflow-x:auto;scrollbar-width:none}
+html body .site-header nav a{font-size:13px;padding:0 9px;height:62px;display:flex;align-items:center}
+html body .site-header .header-actions{grid-column:3;grid-row:1}
+html body .site-header .language-switch button{min-width:30px;height:26px;font-size:11px}
+html body .site-header .music-toggle{width:30px;height:30px}
+}
+
+/* Porte d'entrée : le clic qui autorise le son ouvre aussi l'expédition. */
+.archive-gate{position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 60%,#2a1f1299,#040506f2 70%),url("/images/paintress-lumiere-4k.webp") center/cover;animation:archive-gate-in 1.2s ease both}
+.archive-gate:before{content:'';position:absolute;inset:0;background:#040506b8}
+.archive-gate-inner{position:relative;display:grid;justify-items:center;gap:22px;padding:24px;text-align:center;color:#f4e9d4}
+.archive-gate-inner>span{color:#e3c18d;font-size:11px;font-weight:700;letter-spacing:.3em}
+.archive-gate-inner h2{margin:0 0 12px;font:400 clamp(44px,7vw,110px)/.95 var(--serif);letter-spacing:-.04em;text-shadow:0 6px 40px #000}
+.archive-gate-enter{padding:17px 34px;border:1px solid #e6c69199;background:#16110acc;color:#f7e4bf;font:700 12px Manrope,Arial,sans-serif;letter-spacing:.16em;cursor:pointer;transition:background .3s,transform .3s}
+.archive-gate-enter:hover,.archive-gate-enter:focus-visible{background:#a8803a66;transform:translateY(-2px)}
+.archive-gate-quiet{border:0;background:none;color:#bcae94;font-size:13px;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+@keyframes archive-gate-in{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.archive-gate{animation:none}}
+
+/* Plongée dans l'Archive : on traverse les tableaux un par un en défilant. */
+.world-dive{--dive:0;position:relative;height:calc(var(--layers)*100svh);background:#040506}
+.world-dive-stage{position:sticky;top:var(--header-h,132px);height:calc(100svh - var(--header-h,132px));overflow:hidden;isolation:isolate}
+.world-dive-layer{--d:calc(var(--dive) - var(--i));position:absolute;inset:0;display:flex;align-items:flex-end;padding:clamp(24px,5vw,80px);color:#f5ebdb;text-decoration:none;
+  /* d < 0 : la couche attend au fond ; 0 → 1 : on la traverse. */
+  opacity:clamp(0,calc(1 - var(--d)*1.6),1);pointer-events:none}
+.world-dive-image{position:absolute;inset:0;z-index:-1;background-position:center;background-size:cover;transform:scale(calc(1 + max(var(--d),0)*1.9 + min(var(--d),0)*-.0));filter:blur(calc(max(var(--d),0)*14px)) brightness(calc(1 - max(var(--d),0)*.4));will-change:transform}
+.world-dive-image:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#040506d9 0%,#04050655 24%,transparent 48%)}
+.world-dive-copy{display:grid;gap:10px;max-width:760px;transform:translateY(calc(max(var(--d),0)*-90px));opacity:clamp(0,calc(1 - abs(var(--d))*2.2),1);text-shadow:0 4px 24px #000}
+.world-dive-copy small{color:#e3c18d;font:600 13px Manrope,Arial,sans-serif}
+.world-dive-copy strong{font:400 clamp(40px,5.4vw,88px)/.98 var(--serif);letter-spacing:-.035em}
+.world-dive-copy em{font:italic 400 clamp(17px,1.6vw,23px)/1.35 var(--serif);color:#dccfb9;max-width:46ch}
+.world-dive-layer:hover .world-dive-copy strong{color:#fff3d8}
+.world-dive-hint{position:absolute;z-index:20;right:clamp(24px,5vw,80px);bottom:clamp(24px,5vw,80px);color:#cdbb98;font:600 12px Manrope,Arial,sans-serif;opacity:calc(1 - var(--dive))}
+.world-dive-layer{pointer-events:auto}
+.world-dive.is-static{height:auto}.world-dive.is-static .world-dive-stage{position:relative;top:0;height:auto;display:grid;gap:12px}.world-dive.is-static .world-dive-layer{position:relative;min-height:60svh;opacity:1}.world-dive.is-static .world-dive-image,.world-dive.is-static .world-dive-copy{transform:none;filter:none;opacity:1}.world-dive.is-static .world-dive-hint{display:none}
+
+.anecdote-chapter{position:relative;isolation:isolate;min-height:56svh;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(24px,5vw,70px);border-top:0;background-position:center;background-size:cover;overflow:hidden}
+.anecdote-chapter:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#07090cf0 0%,#07090c80 35%,#07090c22 70%,#07090c99 100%)}
+[data-motion=full] .anecdote-chapter{background-size:115%;transition:opacity .9s ease,transform 1.1s cubic-bezier(.16,1,.3,1),background-size 2.6s cubic-bezier(.16,1,.3,1)}
+[data-motion=full] .anecdote-chapter.is-in{background-size:104%}

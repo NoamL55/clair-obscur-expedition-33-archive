@@ -17,7 +17,7 @@
 .gateway-prelude-scroll{bottom:25px}
 .character-gateway-v2{position:relative;isolation:isolate;border-top:1px solid #bf985c55;box-shadow:0 -35px 75px #060706dd}
 .character-gateway-v2:before{content:'';position:absolute;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(180deg,#0b0d12e8,#0b0d12f2 63%,#0b0d12),url('/images/monolith-index-noam.webp') center 20%/cover fixed;opacity:.63}
-.archive-atmosphere{position:fixed;inset:132px 0 0;z-index:3;pointer-events:none;overflow:hidden;mask-image:linear-gradient(180deg,transparent 0%,#000 15%,#000 80%,transparent 100%)}
+.archive-atmosphere{position:fixed;inset:var(--header-h,132px) 0 0;z-index:3;pointer-events:none;overflow:hidden;mask-image:linear-gradient(180deg,transparent 0%,#000 15%,#000 80%,transparent 100%)}
 .archive-atmosphere i{position:absolute;left:var(--particle-x);top:var(--particle-y);width:11px;height:17px;border-radius:75% 4% 80% 6%;background:linear-gradient(135deg,#fff1ce,#aa7433 58%,#342418);box-shadow:0 0 13px #d5ab6088;opacity:.25;transform:translate3d(0,calc(var(--archive-scroll,0)*var(--particle-depth)*-1px),0) rotate(calc(var(--archive-scroll,0)*.35deg))}
 .archive-atmosphere i:nth-child(3n){width:23px;height:34px;border-radius:0;clip-path:polygon(25% 0,85% 13%,100% 58%,60% 100%,0 75%,8% 20%);background:linear-gradient(110deg,#090909,#7b592d 49%,#110f0b 54%,#050505);opacity:.28}
 .app-shell>main,.app-shell>footer{position:relative;z-index:2}

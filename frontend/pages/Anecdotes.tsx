@@ -6,6 +6,7 @@ import doc from '../../public/data/anecdotes.json';
 
 type Anecdote={id:string;category:string;titleFr:string;textFr:string;titleEn:string;textEn:string;sourceUrl:string;sourceName:string;image:string|null;imageSourceUrl:string|null;imageAuthor:string|null};
 const anecdotes=doc.anecdotes as Anecdote[];
+const chapterImage:Record<string,string>={histoire:'/images/paintress-lumiere-4k.webp',personnages:'/images/hero-official.webp',monde:'/images/anecdotes/gare-musee-orsay.webp',musique:'/images/anecdotes/nos-vies-en-lumiere.webp',coulisses:'/images/renoir-drafts.webp'};
 const chapters:Record<string,[string,string,string,string]>={
   histoire:['Ce que l’histoire cache','What the story hides','Les indices étaient là dès le prologue.','The clues were there from the prologue.'],
   personnages:['Ceux qui peuplent la toile','Those who people the canvas','Derrière chaque visage, un modèle.','Behind every face, a model.'],
@@ -32,9 +33,9 @@ export default function Anecdotes({query,motion}:{query:string;motion:boolean}){
     {list.map((a,i)=>{
       const chapter=a.category!==last?chapters[a.category]:null;last=a.category;
       return <div key={a.id}>
-        {chapter&&<header className="anecdote-chapter" data-reveal><h2>{fr?chapter[0]:chapter[1]}</h2><p>{fr?chapter[2]:chapter[3]}</p></header>}
+        {chapter&&<header className="anecdote-chapter" data-reveal style={{backgroundImage:`url("${chapterImage[a.category]}")`}}><h2>{fr?chapter[0]:chapter[1]}</h2><p>{fr?chapter[2]:chapter[3]}</p></header>}
         <article className={'anecdote'+(a.image?' has-image':' no-image')+(i%2?' is-flipped':'')} data-reveal>
-          {a.image?<figure className="anecdote-image"><img src={a.image} alt="" loading="lazy" decoding="async"/>{a.imageSourceUrl&&<figcaption><a href={a.imageSourceUrl} target="_blank" rel="noopener noreferrer">{fr?'Image':'Image'} · {a.imageAuthor}</a></figcaption>}</figure>:<div className="anecdote-mark" aria-hidden="true">{(fr?a.titleFr:a.titleEn).replace(/^[«"“\s]+/,'').charAt(0)}</div>}
+          {a.image?<figure className="anecdote-image"><img src={a.image} alt="" loading="lazy" decoding="async"/><figcaption>{a.imageSourceUrl?<a href={a.imageSourceUrl} target="_blank" rel="noopener noreferrer">Image · {a.imageAuthor}</a>:<span>Image · {a.imageAuthor}</span>}</figcaption></figure>:<div className="anecdote-mark" aria-hidden="true">{(fr?a.titleFr:a.titleEn).replace(/^[«"“\s]+/,'').charAt(0)}</div>}
           <div className="anecdote-copy">
             <h3>{fr?a.titleFr:a.titleEn}</h3>
             <p>{fr?a.textFr:a.textEn}</p>
