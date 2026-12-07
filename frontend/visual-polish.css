@@ -366,3 +366,9 @@ html body .site-header nav.guide-nav{height:calc(100svh - var(--header-h,62px));
 .world-dive-petal:nth-child(3n){background:radial-gradient(ellipse at 30% 30%,#e79a8c,#a52a2a 60%,#5a1012)}
 .world-dive-petal:nth-child(4n){background:radial-gradient(ellipse at 30% 30%,#ffffff,#efe6e0 60%,#bfb2aa);box-shadow:0 0 12px #ffffff40}
 .world-dive-copy{z-index:30}
+
+/* Plan du Monolithe : la vidéo du prologue remplace la photo une fois chargée. */
+.world-dive-layer .video-loop{z-index:0}
+.world-dive-layer .video-loop.is-playing~.world-dive-copy{z-index:30}
+.world-dive-layer .video-loop-credit{position:absolute;right:16px;bottom:calc(4.5% + 30px);z-index:31;font:500 11px Manrope,Arial,sans-serif;color:#cdbb98}
+.world-dive-layer .video-loop iframe{transform:translate(-50%,-50%) scale(1.32)}
