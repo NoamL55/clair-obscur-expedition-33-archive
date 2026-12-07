@@ -157,3 +157,30 @@
 [data-motion=full] .anecdote.is-in .anecdote-copy>:nth-child(3){transition-delay:.65s}
 @media(max-width:800px){.anecdote,.anecdote.is-flipped{grid-template-columns:1fr;gap:20px}.anecdote.is-flipped .anecdote-image,.anecdote.is-flipped .anecdote-mark{order:0}.anecdote-mark{aspect-ratio:16/7;font-size:120px}}
 @media(prefers-reduced-motion:reduce){.anecdotes [data-reveal],.anecdote .anecdote-image,.anecdote .anecdote-image img,.anecdote .anecdote-copy>*{opacity:1!important;transform:none!important;clip-path:none!important;transition:none!important}}
+
+/* En-tête compact : une seule ligne, pour laisser l'écran aux images. */
+@media(min-width:1100px){
+:root{--header-h:62px}
+html{scroll-padding-top:80px}
+html body .site-header{height:62px;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:62px;align-items:center;column-gap:22px;padding-top:0;padding-bottom:0}
+html body .site-header .brand-cluster{grid-column:1;grid-row:1;gap:14px}
+html body .site-header .brand>span:last-child{font-size:20px}
+html body .site-header .brand small{display:none}
+html body .site-header nav{grid-column:2;grid-row:1;position:static;height:62px;margin:0;padding:0;border:0;background:none;justify-content:center;gap:0;overflow-x:auto;scrollbar-width:none}
+html body .site-header nav a{font-size:13px;padding:0 9px;height:62px;display:flex;align-items:center}
+html body .site-header .header-actions{grid-column:3;grid-row:1}
+html body .site-header .language-switch button{min-width:30px;height:26px;font-size:11px}
+html body .site-header .music-toggle{width:30px;height:30px}
+}
+
+/* Porte d'entrée : le clic qui autorise le son ouvre aussi l'expédition. */
+.archive-gate{position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 60%,#2a1f1299,#040506f2 70%),url("/images/paintress-lumiere-4k.webp") center/cover;animation:archive-gate-in 1.2s ease both}
+.archive-gate:before{content:'';position:absolute;inset:0;background:#040506b8}
+.archive-gate-inner{position:relative;display:grid;justify-items:center;gap:22px;padding:24px;text-align:center;color:#f4e9d4}
+.archive-gate-inner>span{color:#e3c18d;font-size:11px;font-weight:700;letter-spacing:.3em}
+.archive-gate-inner h2{margin:0 0 12px;font:400 clamp(44px,7vw,110px)/.95 var(--serif);letter-spacing:-.04em;text-shadow:0 6px 40px #000}
+.archive-gate-enter{padding:17px 34px;border:1px solid #e6c69199;background:#16110acc;color:#f7e4bf;font:700 12px Manrope,Arial,sans-serif;letter-spacing:.16em;cursor:pointer;transition:background .3s,transform .3s}
+.archive-gate-enter:hover,.archive-gate-enter:focus-visible{background:#a8803a66;transform:translateY(-2px)}
+.archive-gate-quiet{border:0;background:none;color:#bcae94;font-size:13px;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+@keyframes archive-gate-in{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.archive-gate{animation:none}}
