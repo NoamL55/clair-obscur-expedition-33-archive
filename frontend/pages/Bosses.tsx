@@ -21,7 +21,7 @@ const story=[
  ['paintress','ACTE II · LE MONOLITHE','ACT II · THE MONOLITH'],
  ['renoir-final','ACTE III · LUMIÈRE','ACT III · LUMIÈRE']
 ] as const;
-const supplied:Record<string,string>={simon:'/images/noam-scenes/simon.webp',dualliste:'/images/noam-scenes/dualliste.webp','chromatic-lampmaster':'/images/noam-scenes/lampmaster.webp','clea-unleashed':'/images/noam-scenes/clea-unleashed.webp','simon-divergent':'/images/noam-scenes/simon-divergent.webp'};
+const supplied:Record<string,string>={'encounter-037-alicia':'/images/noam-scenes/alicia.webp',simon:'/images/noam-scenes/simon.webp',dualliste:'/images/noam-scenes/dualliste.webp','chromatic-lampmaster':'/images/noam-scenes/lampmaster.webp','clea-unleashed':'/images/noam-scenes/clea-unleashed.webp','simon-divergent':'/images/noam-scenes/simon-divergent.webp'};
 const photoIndex={...photos,...overrides} as Record<string,{image:string;sourceUrl:string;author:string}>;
 const extra=['encounter-037-alicia','clea','serpenphare','sprong'];
 const challenge=['chromatic-lampmaster','duollistes','clea-unleashed'];
