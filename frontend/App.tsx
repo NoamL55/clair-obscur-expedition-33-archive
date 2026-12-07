@@ -2,6 +2,9 @@ const Credits=lazy(()=>import('./pages/Credits'));
 const Chapters=lazy(()=>import('./pages/Chapters'));
 const Collectibles=lazy(()=>import('./pages/Collectibles'));
 import MusicPlayer from './components/MusicPlayer';
+import JourneyNext from './components/JourneyNext';
+import VideoLinks from './components/VideoLinks';
+const sectionVideos:Record<string,'bosses'|'collectibles'|'atlas'|'bestiary'>={boss:'bosses',collections:'collectibles',atlas:'atlas',bestiaire:'bestiary'};
 import {useI18n,localizeCatalog} from './i18n';
 import {lazy,Suspense,useEffect,useState,useMemo,type CSSProperties} from 'react';
 import {useCatalog} from './useCatalog';
@@ -72,6 +75,8 @@ export default function App(){const {tr,locale,setLocale}=useI18n();
           <div className="archive-note"><span className="archive-symbol">{tr("33")}</span><div><strong>{tr("Un carnet à consulter. Un monde à explorer.")}</strong><p>{tr(data.meta.coverage)} {tr(" Les builds sont des propositions éditoriales. Cette édition contient des spoilers de fin de jeu.")}</p><small>{tr("Recherche du ")}{tr(new Date(data.meta.researchedAt+'T12:00:00').toLocaleDateString(locale==='fr'?'fr-FR':'en-GB'))} {tr(" · ")}{tr(mode)}</small></div><a href="/data/catalog.json" download="expedition33-catalogue.json" className="source-link">{tr("Données & sources ↗")}</a></div>
         </>)}
       </Suspense></div></>}
+      {sectionVideos[current.section]&&<div className="content"><VideoLinks topic={sectionVideos[current.section]}/></div>}
+      <JourneyNext section={current.section} motion={motion}/>
     </main>
     <footer><div>{tr("POUR CEUX QUI VIENDRONT APRÈS.")}<small>Noam · {tr("Guide non officiel, sans affiliation à Sandfall Interactive.")}</small></div><a className="footer-community" href="#reseaux">{tr("Retrouvons-nous au camp ↗")}</a><div>{tr("Clair Obscur: Expedition 33 © Sandfall Interactive / Kepler Interactive.")}<br/><a href="#credits">{tr("Crédits des images et de la carte ↗")}</a></div><nav className="footer-legal" aria-label={tr("Confidentialité et informations légales")}>{tr(legalPages.map(([id,label])=><a key={id} href={'#'+id}>{tr(label)}</a>))}</nav></footer>
     {tr(selected&&<Suspense fallback={null}><PictoModal picto={selected} onClose={()=>setPicto(null)}/></Suspense>)}

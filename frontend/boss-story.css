@@ -88,3 +88,10 @@
 .boss-region>summary small{font:12px Manrope,Arial,sans-serif;color:#a7ae96;letter-spacing:0}
 .boss-region>summary:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
 .boss-region .table-wrap{border:0;border-top:1px solid var(--line)}
+
+/* Plongée : le panneau quitté grossit et se dissout, le suivant arrive du fond. */
+.boss-journey-panel{clip-path:none;transform:scale(.74);filter:blur(7px);transition:opacity .7s ease,transform 1.05s cubic-bezier(.65,0,.2,1),filter .9s ease,visibility 0s linear 1.05s;will-change:transform,opacity}
+.boss-journey-panel.is-before{transform:scale(1.8);filter:blur(12px);transition:opacity .55s ease,transform 1.05s cubic-bezier(.65,0,.2,1),filter .7s ease,visibility 0s linear 1.05s}
+.boss-journey-panel.is-current{clip-path:none;transform:none;filter:none;transition:opacity .7s ease .12s,transform 1.05s cubic-bezier(.65,0,.2,1),filter .9s ease,visibility 0s}
+@media(prefers-reduced-motion:reduce){.boss-journey-panel,.boss-journey-panel.is-before{transform:none;filter:none;transition:none}}
+[data-motion=reduced] .boss-journey-panel,[data-motion=reduced] .boss-journey-panel.is-before{transform:none;filter:none;transition:none}

@@ -58,7 +58,7 @@ export default function CharacterGateway({motion,data,initial='',showPrelude=fal
    <div className="character-scroll-ambient" aria-hidden="true"/>
    <div className="character-scroll-topline"><span>CLAIR OBSCUR · EXPEDITION 33</span><span>{fr?'LES VISAGES DE L’EXPÉDITION':'FACES OF THE EXPEDITION'}</span></div>
    {storyPeople.map(([id,name],index)=>{const active=storyIndex===index,lore=characterLore[id],role=data?.characters.find(person=>person.id===id)?.role;return <article key={id} className={'character-scroll-slide'+(active?' is-current':index<storyIndex?' is-before':' is-after')} aria-hidden={!active}>
-    <div className="character-scroll-scene" style={{backgroundImage:`url('/images/noam-scenes/${storyBackground[id]}.png')`}} aria-hidden="true"/>
+    <div className="character-scroll-scene" style={{backgroundImage:`url('/images/noam-scenes/${storyBackground[id]}.webp')`}} aria-hidden="true"/>
     <div className="character-scroll-art"><img src={'/images/portraits/'+id+'-hd.webp'} alt=""/></div>
     <div className="character-scroll-copy"><span className="character-scroll-count">{fr?'RENCONTRE':'ENCOUNTER'} {String(index+1).padStart(2,'0')} <i/> 06</span><span className="character-scroll-motif">{fr?lore.motif:englishMotif[id]}</span><h2>{name}</h2><p>{role?tr(role):fr?lore.motif:englishMotif[id]}</p><a href={'#personnages?perso='+id} tabIndex={active?0:-1}>{fr?'Ouvrir son dossier':'Open their dossier'} <span aria-hidden="true">↗</span></a></div>
    </article>;})}

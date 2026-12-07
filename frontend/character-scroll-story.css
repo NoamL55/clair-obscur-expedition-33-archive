@@ -54,3 +54,14 @@
 @media(prefers-reduced-motion:reduce){.character-scroll-scene,.character-scroll-art img,.character-scroll-copy>*{transition:none!important;opacity:1;transform:none;filter:none}.character-scroll-slide.is-before,.character-scroll-slide.is-after{transform:none}}
 [data-motion=reduced] .character-scroll-scene,[data-motion=reduced] .character-scroll-art img,[data-motion=reduced] .character-scroll-copy>*{transition:none!important;opacity:1;transform:none;filter:none}
 [data-motion=reduced] .character-scroll-slide.is-before,[data-motion=reduced] .character-scroll-slide.is-after{transform:none}
+
+/* Plongée : on traverse la scène quittée (elle grossit et se floute) et la suivante arrive du fond. */
+.character-scroll-slide{transform-origin:32% 56%;transform:scale(.7);filter:blur(6px);transition:opacity .7s ease,transform 1.05s cubic-bezier(.65,0,.2,1),filter .9s ease,visibility 0s linear 1.05s;will-change:transform,opacity}
+.character-scroll-slide.is-current{transform:none;filter:none;transition:opacity .7s ease .12s,transform 1.05s cubic-bezier(.65,0,.2,1),filter .9s ease,visibility 0s}
+.character-scroll-slide.is-before{transform:scale(1.9);filter:blur(12px);transition:opacity .55s ease,transform 1.05s cubic-bezier(.65,0,.2,1),filter .7s ease,visibility 0s linear 1.05s}
+.character-scroll-slide.is-after{transform:scale(.7);filter:blur(6px)}
+.character-scroll-slide.is-before .character-scroll-art img{opacity:0;transform:translate3d(-9%,6%,0) scale(1.5);transition:opacity .5s ease,transform 1.05s cubic-bezier(.65,0,.2,1)}
+.character-scroll-slide.is-after .character-scroll-art img{transform:translate3d(5%,3%,0) scale(.82)}
+.character-scroll-slide.is-before .character-scroll-copy>*{transform:translate3d(12%,0,0);transition:opacity .35s ease,transform .8s cubic-bezier(.65,0,.2,1)}
+@media(prefers-reduced-motion:reduce){.character-scroll-slide,.character-scroll-slide.is-before,.character-scroll-slide.is-after{transform:none;filter:none;transition:none!important}}
+[data-motion=reduced] .character-scroll-slide,[data-motion=reduced] .character-scroll-slide.is-before,[data-motion=reduced] .character-scroll-slide.is-after{transform:none;filter:none;transition:none!important}

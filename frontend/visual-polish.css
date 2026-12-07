@@ -103,3 +103,25 @@
 .video-channel b{font-weight:600;font-size:10px;padding:2px 6px;border:1px solid #b29b6355;color:#d5c28f}
 .video-title{grid-column:1;font-size:14px;line-height:1.45;color:#dfe2d4}
 .video-open{grid-column:2;grid-row:1/3;align-self:center;color:var(--gold);font-size:18px}
+
+/* Fin de rubrique : la suite de la traversée (on continue de défiler pour entrer). */
+.journey-next{--journey-charge:0;position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:82svh;margin-top:90px;padding:clamp(28px,6vw,96px);overflow:hidden;isolation:isolate;color:#f5ebdb;text-decoration:none;background:#07090c;border-top:1px solid #d5b58240}
+.journey-next-image{position:absolute;z-index:-2;inset:0;background-position:center;background-size:cover;filter:saturate(.85);transform:scale(calc(1.06 + var(--journey-charge)*.22));transition:transform .5s cubic-bezier(.16,1,.3,1),opacity .6s ease,filter .6s ease;opacity:calc(.5 + var(--journey-charge)*.5)}
+.journey-next:after{content:'';position:absolute;z-index:-1;inset:0;background:linear-gradient(0deg,#07090cf5 0%,#07090c99 38%,#07090c33 70%,#07090ccc 100%)}
+.journey-next-copy{display:grid;gap:14px;max-width:900px;text-shadow:0 4px 24px #000;transform:translateY(calc(var(--journey-charge)*-18px));transition:transform .5s cubic-bezier(.16,1,.3,1),opacity .4s ease}
+.journey-next-copy small{font:600 13px Manrope,Arial,sans-serif;color:#e3c18d;letter-spacing:.04em}
+.journey-next-copy strong{font:400 clamp(76px,13vw,210px)/.8 var(--serif);letter-spacing:-.06em}
+.journey-next-copy em{font:italic 400 clamp(21px,2.3vw,32px)/1.2 var(--serif);color:#dccfb9;max-width:30ch}
+.journey-next-charge{display:grid;gap:10px;margin-top:38px;max-width:420px}
+.journey-next-charge i{display:block;height:2px;background:#e6c69140;overflow:hidden;position:relative}
+.journey-next-charge i:after{content:'';position:absolute;inset:0;background:#f0cf8f;transform:scaleX(var(--journey-charge));transform-origin:left;transition:transform .18s linear}
+.journey-next-charge b{font:600 12px Manrope,Arial,sans-serif;color:#cdbb98;letter-spacing:.03em}
+.journey-next:hover .journey-next-image,.journey-next:focus-visible .journey-next-image{opacity:.8}
+.journey-next:focus-visible{outline:2px solid var(--gold);outline-offset:-4px}
+.journey-next.is-leaving .journey-next-image{transform:scale(2.3);opacity:0;filter:blur(10px) saturate(1);transition:transform .65s cubic-bezier(.65,0,.35,1),opacity .6s ease .05s,filter .6s ease}
+.journey-next.is-leaving .journey-next-copy,.journey-next.is-leaving .journey-next-charge{opacity:0;transform:scale(1.25);transition:opacity .35s ease,transform .6s cubic-bezier(.65,0,.35,1)}
+@media(max-width:700px){.journey-next{min-height:74svh;margin-top:60px}.journey-next-copy strong{font-size:clamp(60px,19vw,110px)}}
+@media(prefers-reduced-motion:reduce){.journey-next-image,.journey-next-copy,.journey-next-charge,.journey-next-charge i:after{transition:none!important;transform:none!important}}
+[data-motion=reduced] .journey-next-image,[data-motion=reduced] .journey-next-copy,[data-motion=reduced] .journey-next-charge{transition:none!important;transform:none!important}
+
+.video-channel i{font-style:normal;color:#e9dcc0}.video-channel i:before{content:'· ';color:#b29b63}
