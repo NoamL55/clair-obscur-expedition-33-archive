@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-04",
-  "note": "Titres et chaînes confirmés via YouTube oEmbed le 2026-12-04. Le contenu des vidéos n’a pas été audité ; les guides peuvent précéder les derniers correctifs.",
+  "checkedAt": "2026-12-07",
+  "note": "Titres et chaînes confirmés via YouTube oEmbed (dernier contrôle le 2026-12-07). Les rubriques sont attribuées d’après les titres ; le contenu des vidéos n’a pas été audité et peut précéder les derniers correctifs.",
   "videos": [
     {
       "id": "NMCvZ_bGR5g",
@@ -340,6 +340,782 @@
       "topic": "outfits",
       "language": "en",
       "characterId": "all"
+    },
+    {
+      "id": "SUqJffVtx9E",
+      "title": "Les 9 GESTRALS PERDUS et les récompenses ! Clair Obscur Expedition 33",
+      "channel": "Shinra Setora",
+      "url": "https://www.youtube.com/watch?v=SUqJffVtx9E",
+      "topic": "gestrals",
+      "language": "fr"
+    },
+    {
+      "id": "Ot4gr1Dq3rE",
+      "title": "Tous les EMPLACEMENTS des TENUES et COIFFURES de LUNE  ! Clair Obscur Expedition 33",
+      "channel": "Shinra Setora",
+      "url": "https://www.youtube.com/watch?v=Ot4gr1Dq3rE",
+      "topic": "outfits",
+      "language": "fr",
+      "characterId": "lune"
+    },
+    {
+      "id": "fiZZelChW9E",
+      "title": "Emplacement pictos du DLC ! CLAIR OBSCUR EXPEDITION 33",
+      "channel": "Shinra Setora",
+      "url": "https://www.youtube.com/watch?v=fiZZelChW9E",
+      "topic": "pictos",
+      "language": "fr",
+      "subject": "DLC"
+    },
+    {
+      "id": "LZ54-vGxUvc",
+      "title": "À la recherche des NOUVEAUX PICTOS ! Patch 1.5.0 - CLAIR OBSCUR EXPEDITION 33",
+      "channel": "Shinra Setora",
+      "url": "https://www.youtube.com/watch?v=LZ54-vGxUvc",
+      "topic": "pictos",
+      "language": "fr",
+      "subject": "Patch 1.5.0"
+    },
+    {
+      "id": "H3QbTk9qscw",
+      "title": "Nouveau Contenu DISPONIBLE 1.5.0 ! Infos et comment y accéder - Clair Obscur Expedition 33",
+      "channel": "Shinra Setora",
+      "url": "https://www.youtube.com/watch?v=H3QbTk9qscw",
+      "topic": "atlas",
+      "language": "fr",
+      "subject": "Contenu 1.5.0"
+    },
+    {
+      "id": "njdqnNLU0a0",
+      "title": "SIMON devient FACILE avec ce GUIDE ! BUILD/TUTO Clair Obscur Expedition 33",
+      "channel": "Shinra Setora",
+      "url": "https://www.youtube.com/watch?v=njdqnNLU0a0",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "Simon"
+    },
+    {
+      "id": "srFRnjD8eCI",
+      "title": "SIMON L'ÉTOILE DIVERGENTE ! BUILD/TUTO Clair Obscur Expedition 33",
+      "channel": "Shinra Setora",
+      "url": "https://www.youtube.com/watch?v=srFRnjD8eCI",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "Simon"
+    },
+    {
+      "id": "_yiooh2uPZM",
+      "title": "Le MEILLEUR build SOLO contre SIMON après la 1.5.0 ! BUILD/TUTO Clair Obscur Expedition 33",
+      "channel": "Shinra Setora",
+      "url": "https://www.youtube.com/watch?v=_yiooh2uPZM",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "Simon"
+    },
+    {
+      "id": "ashngrMS9SI",
+      "title": "SIMON ÉTOURDI à l'infini après la 1.5.5.0 ! BUILD/TUTO Clair Obscur Expedition 33",
+      "channel": "Shinra Setora",
+      "url": "https://www.youtube.com/watch?v=ashngrMS9SI",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "Simon"
+    },
+    {
+      "id": "V-Vet3SJ-0o",
+      "title": "MAÎTRE DES LAMPES CHROMATIQUE sans dégâts et arme de Monoco ! BUILD/TUTO Clair Obscur Expedition 33",
+      "channel": "Shinra Setora",
+      "url": "https://www.youtube.com/watch?v=V-Vet3SJ-0o",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "Maître des Lampes Chromatique"
+    },
+    {
+      "id": "wxF1WuTSDS0",
+      "title": "Farm de LUMICOLORS sur DUOLLISTES ! BUILD/TUTO Clair Obscur Expedition 33",
+      "channel": "Shinra Setora",
+      "url": "https://www.youtube.com/watch?v=wxF1WuTSDS0",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "Duollistes"
+    },
+    {
+      "id": "lBjk1wdKOe4",
+      "title": "Farm de LUMICOLORS sur Cléa Déchaînée ! BUILD/TUTO Clair Obscur Expedition 33",
+      "channel": "Shinra Setora",
+      "url": "https://www.youtube.com/watch?v=lBjk1wdKOe4",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "Cléa Déchaînée"
+    },
+    {
+      "id": "ALYbBRML_8U",
+      "title": "OSQUIO farm de Lumicolors et CHROMA FACILE ! BUILD/TUTO Clair Obscur Expedition 33",
+      "channel": "Shinra Setora",
+      "url": "https://www.youtube.com/watch?v=ALYbBRML_8U",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "Osquio"
+    },
+    {
+      "id": "dV-lYWDahyo",
+      "title": "Expedition ENDGAME Après la Fin ! (Bourgeon/Dualliste/Blanche) CLAIR OBSCUR EXPEDITION 33",
+      "channel": "Shinra Setora",
+      "url": "https://www.youtube.com/watch?v=dV-lYWDahyo",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "Endgame"
+    },
+    {
+      "id": "7f247e7RhVg",
+      "title": "Clair Obscur Expedition 33 : Tous les GESTRALS PERDUS (Guide 100%) Emplacements",
+      "channel": "SNIR",
+      "url": "https://www.youtube.com/watch?v=7f247e7RhVg",
+      "topic": "gestrals",
+      "language": "fr"
+    },
+    {
+      "id": "BW9E3RXM7M0",
+      "title": "Clair Obscur : Expédition 33 - Emplacement des 9 Gestrals perdus",
+      "channel": "Haltaé",
+      "url": "https://www.youtube.com/watch?v=BW9E3RXM7M0",
+      "topic": "gestrals",
+      "language": "fr"
+    },
+    {
+      "id": "C3CvoU4tiaw",
+      "title": "Emplacements des Gestrals Perdus (Quête de Sastro) - Clair Obscur: Expedition 33",
+      "channel": "GameSolce",
+      "url": "https://www.youtube.com/watch?v=C3CvoU4tiaw",
+      "topic": "gestrals",
+      "language": "fr"
+    },
+    {
+      "id": "HMkg62MN8nQ",
+      "title": "CLAIR OBSCUR: EXPÉDITION 33 - GUIDE : TROUVER TOUT LES GESTRALS PERDUS",
+      "channel": "DagaM",
+      "url": "https://www.youtube.com/watch?v=HMkg62MN8nQ",
+      "topic": "gestrals",
+      "language": "fr"
+    },
+    {
+      "id": "VyghuC_XOmI",
+      "title": "EMPLACEMENTS des Gestrals Perdus 9/9 - CLAIR OBSCUR EXPEDITION 33 Trophée",
+      "channel": "TheGamerAmine",
+      "url": "https://www.youtube.com/watch?v=VyghuC_XOmI",
+      "topic": "gestrals",
+      "language": "fr"
+    },
+    {
+      "id": "Xc6a-oGPvGs",
+      "title": "LES 9 GESTRALS PERDUS 🏆 | Clair Obscur : Expedition 33",
+      "channel": "BORAMY",
+      "url": "https://www.youtube.com/watch?v=Xc6a-oGPvGs",
+      "topic": "gestrals",
+      "language": "fr"
+    },
+    {
+      "id": "NBnZVBqmcZ4",
+      "title": "CLAIR OBSCUR: EXPÉDITION 33 - GUIDE : AVOIR \"TRICHEUR\" LE MEILLEUR PICTO DU JEU",
+      "channel": "DagaM",
+      "url": "https://www.youtube.com/watch?v=NBnZVBqmcZ4",
+      "topic": "pictos",
+      "language": "fr",
+      "subject": "Tricheur"
+    },
+    {
+      "id": "ynmu_QurOd4",
+      "title": "CLAIR OBSCUR: EXPÉDITION 33 - GUIDE : LES 8 PICTOS SECRETS DE BRISE PEINTURE",
+      "channel": "DagaM",
+      "url": "https://www.youtube.com/watch?v=ynmu_QurOd4",
+      "topic": "pictos",
+      "language": "fr",
+      "subject": "Brise Peinture"
+    },
+    {
+      "id": "pYvW0RTKrWM",
+      "title": "[Clair Obscur Expedition 33] All 210 Pictos Locations (Including DLC) | 1.5.2 | 2026 #expedition33",
+      "channel": "Zaptipz",
+      "url": "https://www.youtube.com/watch?v=pYvW0RTKrWM",
+      "topic": "pictos",
+      "language": "en",
+      "subject": "All 210"
+    },
+    {
+      "id": "sAAymoRVhqg",
+      "title": "Expedition 33 All Pictos Locations",
+      "channel": "100% Guides",
+      "url": "https://www.youtube.com/watch?v=sAAymoRVhqg",
+      "topic": "pictos",
+      "language": "en",
+      "subject": "All"
+    },
+    {
+      "id": "bRIxOZQC1T4",
+      "title": "Clair Obscur Expedition 33 : Tous les JOURNAUX (Guide 100% 🏆 Suivre la Piste) Emplacement",
+      "channel": "SNIR",
+      "url": "https://www.youtube.com/watch?v=bRIxOZQC1T4",
+      "topic": "collectibles",
+      "language": "fr",
+      "subject": "Journaux"
+    },
+    {
+      "id": "OqZDqYgDX3A",
+      "title": "Clair Obscur Expedition 33 : Tous les ENREGISTREMENTS MUSICAUX (Disques) Guide 100% 🏆 Connaisseur",
+      "channel": "SNIR",
+      "url": "https://www.youtube.com/watch?v=OqZDqYgDX3A",
+      "topic": "collectibles",
+      "language": "fr",
+      "subject": "Disques"
+    },
+    {
+      "id": "fvuo0l0vMds",
+      "title": "TOUS LES JOURNAUX D’EXPÉDITION – TROPHÉE : Suivre la piste 🏆 | Clair Obscur : Expedition 33",
+      "channel": "BORAMY",
+      "url": "https://www.youtube.com/watch?v=fvuo0l0vMds",
+      "topic": "collectibles",
+      "language": "fr",
+      "subject": "Journaux"
+    },
+    {
+      "id": "ufJEOz0q1PQ",
+      "title": "EMPLACEMENT DES MUSIQUES & DISQUES MUSICAUX 💿 - TROPHÉE : Connaisseur 🏆 | Clair Obscur Expédition 33",
+      "channel": "BORAMY",
+      "url": "https://www.youtube.com/watch?v=ufJEOz0q1PQ",
+      "topic": "collectibles",
+      "language": "fr",
+      "subject": "Disques"
+    },
+    {
+      "id": "rh9YZ423Vqw",
+      "title": "EMPLACEMENTS des 33 Enregistrements  Musicaux (Disques) - Clair Obscur Expedition 33 (Connaisseur)",
+      "channel": "TheGamerAmine",
+      "url": "https://www.youtube.com/watch?v=rh9YZ423Vqw",
+      "topic": "collectibles",
+      "language": "fr",
+      "subject": "Disques"
+    },
+    {
+      "id": "SB5cDtzKjFU",
+      "title": "LES MEILLEURES ARMES DU JEU ! Guide complet - Clair Obscur: Expedition 33",
+      "channel": "ArshesL",
+      "url": "https://www.youtube.com/watch?v=SB5cDtzKjFU",
+      "topic": "collectibles",
+      "language": "fr",
+      "subject": "Armes"
+    },
+    {
+      "id": "CkTj_SMvty8",
+      "title": "All Paint Cages - Location and Solution | Clair Obscur: Expedition 33",
+      "channel": "Gamerpillar",
+      "url": "https://www.youtube.com/watch?v=CkTj_SMvty8",
+      "topic": "collectibles",
+      "language": "en",
+      "subject": "Paint Cages"
+    },
+    {
+      "id": "t4lTMdGDa3k",
+      "title": "Expedition 33 All Weapon Locations",
+      "channel": "100% Guides",
+      "url": "https://www.youtube.com/watch?v=t4lTMdGDa3k",
+      "topic": "collectibles",
+      "language": "en",
+      "subject": "Weapons"
+    },
+    {
+      "id": "_FSOOw2rXBg",
+      "title": "All Monoco's Weapons Location Full Guide – Clair Obscur: Expedition 33",
+      "channel": "Platinum Zone",
+      "url": "https://www.youtube.com/watch?v=_FSOOw2rXBg",
+      "topic": "collectibles",
+      "language": "en",
+      "subject": "Monoco weapons"
+    },
+    {
+      "id": "ZyWAX2ysGkw",
+      "title": "TOUTES LES PORTES DU MANOIR ! Guide complet - Clair Obscur: Expedition 33",
+      "channel": "ArshesL",
+      "url": "https://www.youtube.com/watch?v=ZyWAX2ysGkw",
+      "topic": "atlas",
+      "language": "fr",
+      "subject": "Manoir"
+    },
+    {
+      "id": "J6MIalXb73w",
+      "title": "Emplacement des 12 portes du manoir + secret -  Clair Obscur : Expédition 33",
+      "channel": "Haltaé",
+      "url": "https://www.youtube.com/watch?v=J6MIalXb73w",
+      "topic": "atlas",
+      "language": "fr",
+      "subject": "Manoir"
+    },
+    {
+      "id": "IW4o44wnDjM",
+      "title": "Trouver TOUTES LES PORTES du MANOIR 🚪 CLAIR OBSCUR: EXPEDITION 33 (MANOIR 100%)",
+      "channel": "Vykker",
+      "url": "https://www.youtube.com/watch?v=IW4o44wnDjM",
+      "topic": "atlas",
+      "language": "fr",
+      "subject": "Manoir"
+    },
+    {
+      "id": "fDRxLiogeQw",
+      "title": "Clair Obscur: Expedition 33 Manoir Suspendu Guide des Collectibles - Guide 100%",
+      "channel": "SkryuxFR",
+      "url": "https://www.youtube.com/watch?v=fDRxLiogeQw",
+      "topic": "atlas",
+      "language": "fr",
+      "subject": "Manoir Suspendu"
+    },
+    {
+      "id": "MStTignEVfg",
+      "title": "Clair Obscur: Expedition 33 Océan Suspendu Guide des Collectibles - Guide 100%",
+      "channel": "SkryuxFR",
+      "url": "https://www.youtube.com/watch?v=MStTignEVfg",
+      "topic": "atlas",
+      "language": "fr",
+      "subject": "Océan Suspendu"
+    },
+    {
+      "id": "l563PH_HFFY",
+      "title": "Clair Obscur: Expedition 33 Terres Oubliées Guide des Collectibles - Guide 100%",
+      "channel": "SkryuxFR",
+      "url": "https://www.youtube.com/watch?v=l563PH_HFFY",
+      "topic": "atlas",
+      "language": "fr",
+      "subject": "Terres Oubliées"
+    },
+    {
+      "id": "mlSA53VXd8Y",
+      "title": "Clair Obscur: Expedition 33 Esquisses de Verso Guide des Collectibles - Guide 100%",
+      "channel": "SkryuxFR",
+      "url": "https://www.youtube.com/watch?v=mlSA53VXd8Y",
+      "topic": "atlas",
+      "language": "fr",
+      "subject": "Esquisses de Verso"
+    },
+    {
+      "id": "jdw0uMDkIow",
+      "title": "07. Clair Obscur : Expedition 33 : Sanctuaire Ancien : 100% Soluce pas à pas",
+      "channel": "Top Soluce",
+      "url": "https://www.youtube.com/watch?v=jdw0uMDkIow",
+      "topic": "atlas",
+      "language": "fr",
+      "subject": "Sanctuaire Ancien"
+    },
+    {
+      "id": "2hsykuh60FQ",
+      "title": "34. Clair Obscur : Expedition 33 : Lumière corrompue : 100% Soluce pas à pas",
+      "channel": "Top Soluce",
+      "url": "https://www.youtube.com/watch?v=2hsykuh60FQ",
+      "topic": "atlas",
+      "language": "fr",
+      "subject": "Lumière corrompue"
+    },
+    {
+      "id": "AiDF1xmKu-0",
+      "title": "11. Clair Obscur : Expedition 33 : La ferme : 100% Soluce pas à pas",
+      "channel": "Top Soluce",
+      "url": "https://www.youtube.com/watch?v=AiDF1xmKu-0",
+      "topic": "atlas",
+      "language": "fr",
+      "subject": "La ferme"
+    },
+    {
+      "id": "E-qSRaUWIbo",
+      "title": "10. Clair Obscur : Expedition 33 : Falaise de Rochevague (Partie 1) : 100% Soluce pas à pas",
+      "channel": "Top Soluce",
+      "url": "https://www.youtube.com/watch?v=E-qSRaUWIbo",
+      "topic": "atlas",
+      "language": "fr",
+      "subject": "Falaise de Rochevague"
+    },
+    {
+      "id": "fTXouG6mWlE",
+      "title": "27. Clair Obscur : Expedition 33 : Visages (Partie 1) : 100% Soluce pas à pas",
+      "channel": "Top Soluce",
+      "url": "https://www.youtube.com/watch?v=fTXouG6mWlE",
+      "topic": "atlas",
+      "language": "fr",
+      "subject": "Visages"
+    },
+    {
+      "id": "6Rjvonqervc",
+      "title": "Clair Obscur Expédition 33 : Le Guide Complet : Ordre des Zones (Tuto Clair Obscur FR 2026)",
+      "channel": "LiGhT",
+      "url": "https://www.youtube.com/watch?v=6Rjvonqervc",
+      "topic": "atlas",
+      "language": "fr",
+      "subject": "Ordre des zones"
+    },
+    {
+      "id": "UUzBoP6_Tfw",
+      "title": "TRAVERSER LE LABYRINTHE DES RUINES ÉSOTÉRIQUES  | Clair Obscur : Expedition 33",
+      "channel": "BORAMY",
+      "url": "https://www.youtube.com/watch?v=UUzBoP6_Tfw",
+      "topic": "atlas",
+      "language": "fr",
+      "subject": "Ruines Ésotériques"
+    },
+    {
+      "id": "KxzpWwt8Ato",
+      "title": "Clair Obscur: Expedition 33 - Flying Manor All Collectibles Guide (Optional Area)",
+      "channel": "Gamer Guru",
+      "url": "https://www.youtube.com/watch?v=KxzpWwt8Ato",
+      "topic": "atlas",
+      "language": "en",
+      "subject": "Flying Manor"
+    },
+    {
+      "id": "NGhLAkydvvw",
+      "title": "Clair Obscur: Expedition 33 - Verso's Drafts 100% All Collectibles (Weapons, Pictos, Outfits, etc..)",
+      "channel": "Gamer Guru",
+      "url": "https://www.youtube.com/watch?v=NGhLAkydvvw",
+      "topic": "atlas",
+      "language": "en",
+      "subject": "Verso's Drafts"
+    },
+    {
+      "id": "i5o8muMSSZs",
+      "title": "Clair Obscur: Expedition 33 - Renoir's Drafts All Collectibles Guide (Optional Area)",
+      "channel": "Gamer Guru",
+      "url": "https://www.youtube.com/watch?v=i5o8muMSSZs",
+      "topic": "atlas",
+      "language": "en",
+      "subject": "Renoir's Drafts"
+    },
+    {
+      "id": "lUg9GYpSnkw",
+      "title": "Clair Obscur: Expedition 33 - The Continet All Collectibles Guide (Open World)",
+      "channel": "Gamer Guru",
+      "url": "https://www.youtube.com/watch?v=lUg9GYpSnkw",
+      "topic": "atlas",
+      "language": "en",
+      "subject": "The Continent"
+    },
+    {
+      "id": "jI2C5ppo6hE",
+      "title": "Flying Manor Full Guide – Clair Obscur: Expedition 33",
+      "channel": "Platinum Zone",
+      "url": "https://www.youtube.com/watch?v=jI2C5ppo6hE",
+      "topic": "atlas",
+      "language": "en",
+      "subject": "Flying Manor"
+    },
+    {
+      "id": "firWYWB2B9o",
+      "title": "Clair Obscur Expedition 33 : Comment Débloquer et Battre SIMON (Boss) Enfin la Paix 🏆",
+      "channel": "SNIR 2",
+      "url": "https://www.youtube.com/watch?v=firWYWB2B9o",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "Simon"
+    },
+    {
+      "id": "LIjv88VrT4c",
+      "title": "Clair Obscur Expedition 33 : Comment Débloquer et Battre CLÉA (Boss Secret) 🏆",
+      "channel": "SNIR 2",
+      "url": "https://www.youtube.com/watch?v=LIjv88VrT4c",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "Cléa"
+    },
+    {
+      "id": "80Xvpks_fnc",
+      "title": "How to get to SIMON Boss Location (The Abyss) | Clair Obscur: Expedition 33",
+      "channel": "SpookyFairy",
+      "url": "https://www.youtube.com/watch?v=80Xvpks_fnc",
+      "topic": "bosses",
+      "language": "en",
+      "subject": "Simon"
+    },
+    {
+      "id": "K6pD9a--X8U",
+      "title": "Clair Obscur : Expedition 33 : Comment battre Cléa – Boss secret",
+      "channel": "Aria Gaming FR",
+      "url": "https://www.youtube.com/watch?v=K6pD9a--X8U",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "Cléa"
+    },
+    {
+      "id": "sulScNGCoko",
+      "title": "Clair Obscur Expedition 33 : Comment vaincre le Serpenphare ? (Guide Boss FR)",
+      "channel": "Aria Gaming FR",
+      "url": "https://www.youtube.com/watch?v=sulScNGCoko",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "Serpenphare"
+    },
+    {
+      "id": "_hsajT9NYKc",
+      "title": "CLAIR OBSCUR EXPEDITION 33 - TROUVER ET BATTRE LE SERPENPHARE SUR LE CONTINENT (SERPENT DRAGON)",
+      "channel": "UNIBACK",
+      "url": "https://www.youtube.com/watch?v=_hsajT9NYKc",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "Serpenphare"
+    },
+    {
+      "id": "ppoKlSDEqk8",
+      "title": "CLAIR OBSCUR EXPEDITION 33 - BATTRE LE SPRONG FACILEMENT   SOLUCE (OBTENIR PICTO TRICHEUR -JOUER X2)",
+      "channel": "UNIBACK",
+      "url": "https://www.youtube.com/watch?v=ppoKlSDEqk8",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "Sprong"
+    },
+    {
+      "id": "5Dhz_t10lZc",
+      "title": "Trouver et vaincre le Veilleur Chromatique - Clair Obscur Expedition 33",
+      "channel": "Kavenos",
+      "url": "https://www.youtube.com/watch?v=5Dhz_t10lZc",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "Veilleur Chromatique"
+    },
+    {
+      "id": "L9QOQih7u40",
+      "title": "Trouver et vaincre la Danseuse Chromatique - Clair Obscur Expedition 33",
+      "channel": "Kavenos",
+      "url": "https://www.youtube.com/watch?v=L9QOQih7u40",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "Danseuse Chromatique"
+    },
+    {
+      "id": "PelLOwB_XU4",
+      "title": "Trouver et vaincre le Troubadour Chromatique - Clair Obscur Expedition 33",
+      "channel": "Kavenos",
+      "url": "https://www.youtube.com/watch?v=PelLOwB_XU4",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "Troubadour Chromatique"
+    },
+    {
+      "id": "SMm71A2E9FU",
+      "title": "Trouver et vaincre la Hexga Chromatique - Clair Obscur Expedition 33",
+      "channel": "Kavenos",
+      "url": "https://www.youtube.com/watch?v=SMm71A2E9FU",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "Hexga Chromatique"
+    },
+    {
+      "id": "UTtgGGe7e0s",
+      "title": "Trouver et vaincre le Lustrion Chromatique - Clair Obscur Expedition 33",
+      "channel": "Kavenos",
+      "url": "https://www.youtube.com/watch?v=UTtgGGe7e0s",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "Lustrion Chromatique"
+    },
+    {
+      "id": "gzWLs_D_w9s",
+      "title": "Trouver et vaincre le Ramasseur Chromatique - Clair Obscur Expedition 33",
+      "channel": "Kavenos",
+      "url": "https://www.youtube.com/watch?v=gzWLs_D_w9s",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "Ramasseur Chromatique"
+    },
+    {
+      "id": "KfwbioH1qdo",
+      "title": "CLAIR OBSCUR: EXPÉDITION 33 - GUIDE : TROUVER LE BOSS SECRET \"CHAPELIER CHROMATIQUE\"",
+      "channel": "DagaM",
+      "url": "https://www.youtube.com/watch?v=KfwbioH1qdo",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "Chapelier Chromatique"
+    },
+    {
+      "id": "HGFb9pOr3d0",
+      "title": "EXPEDITION 33 - VAINCRE SIMON ÉTOILE DIVERGENTE FACILEMENT | GUIDE STRATÉGIQUE",
+      "channel": "Planète Tripy",
+      "url": "https://www.youtube.com/watch?v=HGFb9pOr3d0",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "Simon"
+    },
+    {
+      "id": "5sqqJnbZqmw",
+      "title": "EXPEDITION 33 - VAINCRE CLÉA DÉCHAÎNÉE FACILEMENT | GUIDE STRATÉGIQUE",
+      "channel": "Planète Tripy",
+      "url": "https://www.youtube.com/watch?v=5sqqJnbZqmw",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "Cléa Déchaînée"
+    },
+    {
+      "id": "GkUPUrPu_XU",
+      "title": "EXPEDITION 33 - VAINCRE le MAÎTRE des LAMPES CHORMATIQUE  FACILEMENT | GUIDE STRATÉGIQUE",
+      "channel": "Planète Tripy",
+      "url": "https://www.youtube.com/watch?v=GkUPUrPu_XU",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "Maître des Lampes Chromatique"
+    },
+    {
+      "id": "fslV7ihWc_c",
+      "title": "EXPEDITION 33 - VAINCRE DUOLLISTE FACILEMENT | GUIDE STRATÉGIQUE",
+      "channel": "Planète Tripy",
+      "url": "https://www.youtube.com/watch?v=fslV7ihWc_c",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "Duollistes"
+    },
+    {
+      "id": "9XoSVL6mvxI",
+      "title": "EXPEDITION 33 - GUIDE 100% FIN - DLC - Les 4 NOUVEAUX BOSS",
+      "channel": "Planète Tripy",
+      "url": "https://www.youtube.com/watch?v=9XoSVL6mvxI",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "DLC 4 boss"
+    },
+    {
+      "id": "tC0CVjRr_0A",
+      "title": "Clair Obscur Expedition 33 : 9 Boss IMPORTANTS à faire LVL 99+ avant la NG+ (Secrets, Trophées, ...)",
+      "channel": "SNIR",
+      "url": "https://www.youtube.com/watch?v=tC0CVjRr_0A",
+      "topic": "bosses",
+      "language": "fr",
+      "subject": "9 boss"
+    },
+    {
+      "id": "EDphhbula_A",
+      "title": "Clair Obscur: Expedition 33 – Endless Tower Guide (+ Commentary)",
+      "channel": "Trophy Guides",
+      "url": "https://www.youtube.com/watch?v=EDphhbula_A",
+      "topic": "bosses",
+      "language": "en",
+      "subject": "Endless Tower"
+    },
+    {
+      "id": "yfjsNcGIxdA",
+      "title": "Clair Obscur: Expedition 33 - How to Find and Defeat the Painted Love",
+      "channel": "TheGamer",
+      "url": "https://www.youtube.com/watch?v=yfjsNcGIxdA",
+      "topic": "bosses",
+      "language": "en",
+      "subject": "Painted Love"
+    },
+    {
+      "id": "HLD5p31bY4M",
+      "title": "Clair Obscur: Expedition 33 - How to Find and Defeat Simon",
+      "channel": "TheGamer",
+      "url": "https://www.youtube.com/watch?v=HLD5p31bY4M",
+      "topic": "bosses",
+      "language": "en",
+      "subject": "Simon"
+    },
+    {
+      "id": "4Bk3rCA3foo",
+      "title": "Clair Obscur: Expedition 33 - Serpenphare Boss Guide | How to Beat the Flying Serpent",
+      "channel": "IGN",
+      "url": "https://www.youtube.com/watch?v=4Bk3rCA3foo",
+      "topic": "bosses",
+      "language": "en",
+      "subject": "Serpenphare"
+    },
+    {
+      "id": "82iiUB2HN-c",
+      "title": "All Chromatic Nevrons Location Full Guide – Clair Obscur: Expedition 33",
+      "channel": "Platinum Zone",
+      "url": "https://www.youtube.com/watch?v=82iiUB2HN-c",
+      "topic": "bosses",
+      "language": "en",
+      "subject": "Chromatic Nevrons"
+    },
+    {
+      "id": "XScALrjZBCk",
+      "title": "Clair Obscur Expedition 33 - Clea Boss Battle Location and Strategy Guide",
+      "channel": "Maka91Productions",
+      "url": "https://www.youtube.com/watch?v=XScALrjZBCk",
+      "topic": "bosses",
+      "language": "en",
+      "subject": "Clea"
+    },
+    {
+      "id": "-oSx1EVn82k",
+      "title": "EMPLACEMENT DE TOUS LES MIMES | Clair Obscur : Expedition 33",
+      "channel": "BORAMY",
+      "url": "https://www.youtube.com/watch?v=-oSx1EVn82k",
+      "topic": "bestiary",
+      "language": "fr",
+      "subject": "Mimes"
+    },
+    {
+      "id": "EVwLUfOSNRk",
+      "title": "CLAIR OBSCUR EXPEDITION 33 - TOUS LES MIMES (LOCALISATION)",
+      "channel": "UNIBACK",
+      "url": "https://www.youtube.com/watch?v=EVwLUfOSNRk",
+      "topic": "bestiary",
+      "language": "fr",
+      "subject": "Mimes"
+    },
+    {
+      "id": "bEwy9dYXGz0",
+      "title": "CLAIR OBSCUR EXPEDITION 33 - TOUS LES PÉTANKS (LOCALISATION ET TECHNIQUE POUR LES BATTRE)",
+      "channel": "UNIBACK",
+      "url": "https://www.youtube.com/watch?v=bEwy9dYXGz0",
+      "topic": "bestiary",
+      "language": "fr",
+      "subject": "Pétanks"
+    },
+    {
+      "id": "Cfmsps-YLO4",
+      "title": "Attraper les Pétank facilement - Clair Obscur Expedition 33",
+      "channel": "Kavenos",
+      "url": "https://www.youtube.com/watch?v=Cfmsps-YLO4",
+      "topic": "bestiary",
+      "language": "fr",
+      "subject": "Pétanks"
+    },
+    {
+      "id": "NwNSpWuwO74",
+      "title": "Clair Obscur Expedition 33 : Vaincre la Petank Chromatique (Carreau parfait 🏆) Emplacement",
+      "channel": "SNIR 2",
+      "url": "https://www.youtube.com/watch?v=NwNSpWuwO74",
+      "topic": "bestiary",
+      "language": "fr",
+      "subject": "Petank Chromatique"
+    },
+    {
+      "id": "pMRXfYRnU6U",
+      "title": "Clair Obscur Expedition 33 : Tous les NEVRONS BLANCS et Solution des Quête (Aider l'ennemi)",
+      "channel": "SNIR",
+      "url": "https://www.youtube.com/watch?v=pMRXfYRnU6U",
+      "topic": "bestiary",
+      "language": "fr",
+      "subject": "Nevrons blancs"
+    },
+    {
+      "id": "L_aM6b2fKy4",
+      "title": "Expedition 33 Tuto FR : les Pétanks (sans Spoil de Perso / Histoire)",
+      "channel": "Morrigh4n",
+      "url": "https://www.youtube.com/watch?v=L_aM6b2fKy4",
+      "topic": "bestiary",
+      "language": "fr",
+      "subject": "Pétanks"
+    },
+    {
+      "id": "bdjKzS2ZaOY",
+      "title": "All Mimes Location Full Guide – Clair Obscur: Expedition 33",
+      "channel": "Platinum Zone",
+      "url": "https://www.youtube.com/watch?v=bdjKzS2ZaOY",
+      "topic": "bestiary",
+      "language": "en",
+      "subject": "Mimes"
+    },
+    {
+      "id": "AVTQOZDCtgk",
+      "title": "All Petanks Location Full Guide – Clair Obscur: Expedition 33",
+      "channel": "Platinum Zone",
+      "url": "https://www.youtube.com/watch?v=AVTQOZDCtgk",
+      "topic": "bestiary",
+      "language": "en",
+      "subject": "Petanks"
     }
   ]
 }
