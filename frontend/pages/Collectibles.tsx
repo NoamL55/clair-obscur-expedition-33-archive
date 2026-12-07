@@ -1,4 +1,5 @@
 import {useState} from 'react';
+import VideoMoment from '../components/VideoMoment';
 import {useI18n} from '../i18n';
 import {Heading,Empty} from '../components/Shared';
 import {fuzzyMatches} from '../types';
@@ -21,6 +22,6 @@ export default function Collectibles({query,initial,initialCharacter=''}:{query:
  <figure><a href={selected.sourceUrl} target="_blank" rel="noreferrer"><div className="map-canvas" style={{aspectRatio:map.width+'/'+map.height}}><img loading="lazy" decoding="async" src={map.image} alt={tr(map.name)}/><span className="map-pin selected" style={{left:selected.x+'%',top:selected.y+'%'}}>⌖</span></div></a><figcaption>{tr(map.name)} · {selected.precision==='region'?label('Repère de région','Region marker'):label('Repère dans la zone','Area marker')}</figcaption></figure>
  <figure>{selected.image?<a href={selected.image} target="_blank" rel="noreferrer"><img loading="lazy" decoding="async" className="archive-shot cinema-image" src={selected.image} alt={label('Capture sur place','Location screenshot')}/></a>:<p>{label('Capture à documenter','Screenshot pending')}</p>}<figcaption>{label('Capture de repérage','Location reference')} · GMTreks</figcaption></figure>
  </div><a className="source-link" href={selected.sourceUrl} target="_blank" rel="noreferrer">GMTreks ↗</a>
- {selected.videos.map(v=><p key={v.url}><a className="outline-button" href={v.url} target="_blank" rel="noreferrer">▶ {label('Parcours','Walkthrough')} {timestamp(v.seconds)} · {v.author}</a></p>)}
+ <VideoMoment kind="items" id={selected.id}/>{selected.videos.map(v=><p key={v.url}><a className="outline-button" href={v.url} target="_blank" rel="noreferrer">▶ {label('Parcours','Walkthrough')} {timestamp(v.seconds)} · {v.author}</a></p>)}
  </article>:<Empty/>}</>;
 }
