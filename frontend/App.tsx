@@ -4,6 +4,7 @@ const Collectibles=lazy(()=>import('./pages/Collectibles'));
 import MusicPlayer from './components/MusicPlayer';
 import JourneyNext from './components/JourneyNext';
 import WorldDive from './components/WorldDive';
+import SceneBand from './components/SceneBand';
 import VideoLinks from './components/VideoLinks';
 const sectionVideos:Record<string,'bosses'|'collectibles'|'atlas'|'bestiary'>={boss:'bosses',collections:'collectibles',atlas:'atlas',bestiaire:'bestiary'};
 import {useI18n,localizeCatalog} from './i18n';
@@ -79,7 +80,8 @@ export default function App(){const {tr,locale,setLocale}=useI18n();
         </>)}
       </Suspense></div></>}
       {sectionVideos[current.section]&&<div className="content"><VideoLinks topic={sectionVideos[current.section]}/></div>}
-      <JourneyNext section={current.section} motion={motion}/>
+      <SceneBand section={current.section} motion={motion}/>
+    <JourneyNext section={current.section} motion={motion}/>
     </main>
     <footer><div>{tr("POUR CEUX QUI VIENDRONT APRÈS.")}<small>Noam · {tr("Guide non officiel, sans affiliation à Sandfall Interactive.")}</small></div><a className="footer-community" href="#reseaux">{tr("Retrouvons-nous au camp ↗")}</a><div>{tr("Clair Obscur: Expedition 33 © Sandfall Interactive / Kepler Interactive.")}<br/><a href="#credits">{tr("Crédits des images et de la carte ↗")}</a></div><nav className="footer-legal" aria-label={tr("Confidentialité et informations légales")}>{tr(legalPages.map(([id,label])=><a key={id} href={'#'+id}>{tr(label)}</a>))}</nav></footer>
     {tr(selected&&<Suspense fallback={null}><PictoModal picto={selected} onClose={()=>setPicto(null)}/></Suspense>)}

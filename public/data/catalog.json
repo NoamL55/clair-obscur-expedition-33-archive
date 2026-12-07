@@ -5180,10 +5180,14 @@
       "id": "encounter-005-chromatic-machinapieds",
       "name": "Chromatic Machinapieds",
       "region": "Esquisses de Verso",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Terre"
+      ],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "immunities": [],
+      "affinitySourceUrl": "https://www.gfinityesports.com/article/how-to-beat-chromatic-machinepieds-in-clair-obscur-expedition-33"
     },
     {
       "id": "encounter-006-licornapieds",
@@ -5497,10 +5501,13 @@
       "id": "encounter-032-creation",
       "name": "Creation",
       "region": "Lumiere",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [],
+      "resistances": [
+        "Lumière"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "affinitySourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide"
     },
     {
       "id": "encounter-033-renoir",
@@ -5515,28 +5522,37 @@
       "id": "encounter-034-renoir-2",
       "name": "Renoir",
       "region": "Ancienne Lumière",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "immunities": [],
+      "absorbs": [],
+      "affinitySourceUrl": "https://www.gamepressure.com/clair-obscur-expedition-33/renoir-first-fight/z011932"
     },
     {
       "id": "encounter-035-renoir-3",
       "name": "Renoir",
       "region": "Le Monolithe",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "immunities": [],
+      "absorbs": [],
+      "affinitySourceUrl": "https://www.gamepressure.com/clair-obscur-expedition-33/renoir-second-fight/zb11988"
     },
     {
       "id": "encounter-036-renoir-4",
       "name": "Renoir",
       "region": "ACT III Lumiere",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "immunities": [],
+      "absorbs": [],
+      "affinitySourceUrl": "https://www.gamepressure.com/clair-obscur-expedition-33/final-boss/z61199b"
     },
     {
       "id": "encounter-037-alicia",
@@ -5868,19 +5884,33 @@
       "id": "encounter-065-grosse-tete-boss",
       "name": "Grosse Tete (Boss)",
       "region": "Le Continent",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Glace",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Feu",
+        "Lumière"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "affinitySourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide"
     },
     {
       "id": "encounter-066-grosse-tete-flying-manor",
       "name": "Grosse Tete (Flying Manor)",
       "region": "Manoir suspendu",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Glace",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Feu",
+        "Lumière"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "affinitySourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide"
     },
     {
       "id": "encounter-067-grown-bourgeon",
@@ -5922,19 +5952,25 @@
       "id": "encounter-070-lampmaster-painting-workshop",
       "name": "Lampmaster (Painting Workshop)",
       "region": "Painting Workshop",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [],
+      "resistances": [
+        "Lumière"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "affinitySourceUrl": "https://www.gamepressure.com/clair-obscur-expedition-33/lampmaster/ze118ca"
     },
     {
       "id": "encounter-071-lampmaster-flying-manor",
       "name": "Lampmaster (Flying Manor)",
       "region": "Manoir suspendu",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [],
+      "resistances": [
+        "Lumière"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "affinitySourceUrl": "https://www.gamepressure.com/clair-obscur-expedition-33/lampmaster/ze118ca"
     },
     {
       "id": "encounter-072-matthieu-the-colossus",
@@ -5949,10 +5985,15 @@
       "id": "encounter-073-rocher-boss",
       "name": "Rocher (Boss)",
       "region": "Falaises de Rochevague",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [
+        "Glace"
+      ],
+      "resistances": [
+        "Feu"
+      ],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "affinitySourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide"
     },
     {
       "id": "encounter-074-scavenger",
@@ -6696,109 +6737,121 @@
       "id": "encounter-137-patank-1",
       "name": "PÃ©tank 1",
       "region": "Sanctuaire ancien",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "affinitySourceUrl": "https://www.gamepressure.com/clair-obscur-expedition-33/how-to-beat-petank/z0118b4"
     },
     {
       "id": "encounter-138-patank-2",
       "name": "PÃ©tank 2",
       "region": "Falaises de Rochevague",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "affinitySourceUrl": "https://www.gamepressure.com/clair-obscur-expedition-33/how-to-beat-petank/z0118b4"
     },
     {
       "id": "encounter-139-patank-3",
       "name": "PÃ©tank 3",
       "region": "Champ de bataille oublié",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "affinitySourceUrl": "https://www.gamepressure.com/clair-obscur-expedition-33/how-to-beat-petank/z0118b4"
     },
     {
       "id": "encounter-140-patank-4",
       "name": "PÃ©tank 4",
       "region": "Cœurs gelés",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "affinitySourceUrl": "https://www.gamepressure.com/clair-obscur-expedition-33/how-to-beat-petank/z0118b4"
     },
     {
       "id": "encounter-141-patank-5",
       "name": "PÃ©tank 5",
       "region": "Sirene 1",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "affinitySourceUrl": "https://www.gamepressure.com/clair-obscur-expedition-33/how-to-beat-petank/z0118b4"
     },
     {
       "id": "encounter-142-patank-6",
       "name": "PÃ©tank 6",
       "region": "Sirene 2",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "affinitySourceUrl": "https://www.gamepressure.com/clair-obscur-expedition-33/how-to-beat-petank/z0118b4"
     },
     {
       "id": "encounter-143-patank-7",
       "name": "PÃ©tank 7",
       "region": "Le Monolithe",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "affinitySourceUrl": "https://www.gamepressure.com/clair-obscur-expedition-33/how-to-beat-petank/z0118b4"
     },
     {
       "id": "encounter-144-patank-8",
       "name": "PÃ©tank 8",
       "region": "Isle of the Eyes",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "affinitySourceUrl": "https://www.gamepressure.com/clair-obscur-expedition-33/how-to-beat-petank/z0118b4"
     },
     {
       "id": "encounter-145-patank-9",
       "name": "PÃ©tank 9",
       "region": "Sanctuaire de la nuit éternelle",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "affinitySourceUrl": "https://www.gamepressure.com/clair-obscur-expedition-33/how-to-beat-petank/z0118b4"
     },
     {
       "id": "encounter-146-patank-10",
       "name": "PÃ©tank 10",
       "region": "Manoir suspendu",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "affinitySourceUrl": "https://www.gamepressure.com/clair-obscur-expedition-33/how-to-beat-petank/z0118b4"
     },
     {
       "id": "encounter-147-patank-11",
       "name": "PÃ©tank 11",
       "region": "Nid d’Esquie",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "affinitySourceUrl": "https://www.gamepressure.com/clair-obscur-expedition-33/how-to-beat-petank/z0118b4"
     },
     {
       "id": "encounter-148-patank-12",
       "name": "PÃ©tank 12",
       "region": "L’Aspirante",
-      "weaknesses": null,
-      "resistances": null,
+      "weaknesses": [],
+      "resistances": [],
       "sourceUrl": "https://game-checklists.com/expedition33/all-bosses.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "affinitySourceUrl": "https://www.gamepressure.com/clair-obscur-expedition-33/how-to-beat-petank/z0118b4"
     },
     {
       "id": "encounter-149-clea-unleashed",

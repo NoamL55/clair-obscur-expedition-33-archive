@@ -1,34 +1,68 @@
 import {useEffect,useRef,type CSSProperties} from 'react';
 import {useI18n} from '../i18n';
+import gsap from 'gsap';
+import {ScrollTrigger} from 'gsap/ScrollTrigger';
 
-type Layer={href:string;image:string;kickerFr:string;kickerEn:string;fr:string;en:string;factFr:string;factEn:string};
-/** Chaque couche est un tableau : en défilant, on plonge à travers lui jusqu'au suivant. */
-const layers:Layer[]=[
-  {href:'#chapitres',image:'/images/paintress-lumiere-4k.webp',kickerFr:'Chapitres',kickerEn:'Chapters',fr:'Chaque année, elle peint un nombre.',en:'Each year, she paints a number.',factFr:'Le Monolithe affiche 33 : tous ceux qui ont cet âge disparaissent au Gommage.',factEn:'The Monolith shows 33: everyone that age vanishes in the Gommage.'},
-  {href:'#anecdotes',image:'/images/anecdotes/tour-eiffel-tordue.webp',kickerFr:'Anecdotes',kickerEn:'Anecdotes',fr:'Une tour Eiffel tordue a tout décidé.',en:'A twisted Eiffel Tower decided everything.',factFr:'L’équipe imaginait un monde victorien, avant que ce croquis n’impose la Belle Époque.',factEn:'The team pictured a Victorian world until this sketch imposed the Belle Époque.'},
-  {href:'#atlas',image:'/images/endless-tower-map.webp',kickerFr:'Atlas',kickerEn:'Atlas',fr:'Le Continent ne se traverse pas à l’aveugle.',en:'Do not cross the Continent blind.',factFr:'Régions, secrets et chemins, avec les vidéos des créateurs qui les ont explorés.',factEn:'Regions, secrets and routes, with videos from the creators who explored them.'},
-  {href:'#boss',image:'/images/renoir-drafts.webp',kickerFr:'Boss',kickerEn:'Bosses',fr:'Sous la toile, il reste un brouillon.',en:'Beneath the canvas lies a draft.',factFr:'Et au fond de l’esquisse de Renoir, Simon attend ceux qui sont allés trop loin.',factEn:'And at the bottom of Renoir’s Drafts, Simon waits for those who went too far.'},
-  {href:'#boss',image:'/images/noam-scenes/simon.webp',kickerFr:'Le fond de l’abysse',kickerEn:'The bottom of the abyss',fr:'Simon.',en:'Simon.',factFr:'Le combat le plus redouté du jeu. Son équipe, ses attaques et ses builds sont dans sa fiche.',factEn:'The most feared fight in the game. His team, attacks and builds are in his dossier.'}
+/** Un plan du film : image (ou carton noir), point vers lequel avance la caméra, et texte court. */
+type Shot={href?:string;image?:string;focus?:string;portal?:boolean;kickerFr?:string;kickerEn?:string;fr:string;en:string;factFr?:string;factEn?:string};
+const shots:Shot[]=[
+  {href:'#chapitres',image:'/images/lumiere-shore.webp',focus:'62% 40%',kickerFr:'Lumière',kickerEn:'Lumière',fr:'Une ville qui compte ses années.',en:'A city counting its years.',factFr:'Ses quais, son Arc de Triomphe brisé, sa tour Eiffel tordue.',factEn:'Its docks, its broken Arc de Triomphe, its twisted Eiffel Tower.'},
+  {href:'#chapitres',image:'/images/lumiere-festival.webp',focus:'50% 45%',kickerFr:'Le Gommage',kickerEn:'The Gommage',fr:'Ce soir, on fête ceux qui partent.',en:'Tonight, we celebrate those who leave.',factFr:'Des pétales, des adieux, et une foule qui sait déjà.',factEn:'Petals, farewells, and a crowd that already knows.'},
+  {fr:'Chaque année, elle peint un nombre.',en:'Every year, she paints a number.'},
+  {href:'#chapitres',image:'/images/monolith-index-noam.webp',focus:'55% 72%',portal:true,kickerFr:'Le Monolithe',kickerEn:'The Monolith',fr:'33.',en:'33.',factFr:'Tous ceux qui ont cet âge disparaissent. L’Expédition 33 part la tuer.',factEn:'Everyone that age vanishes. Expedition 33 sets out to kill her.'},
+  {href:'#personnages',image:'/images/continent-party.webp',focus:'58% 42%',kickerFr:'Personnages',kickerEn:'Characters',fr:'Ils ont traversé la mer.',en:'They crossed the sea.',factFr:'Gustave, Maëlle, Lune, Sciel, Verso, Monoco : leurs dossiers, tenues et builds.',factEn:'Gustave, Maelle, Lune, Sciel, Verso, Monoco: dossiers, outfits and builds.'},
+  {href:'#atlas',image:'/images/flying-waters.webp',focus:'50% 40%',kickerFr:'Atlas',kickerEn:'Atlas',fr:'Le Continent ne ressemble à rien de connu.',en:'The Continent is like nothing known.',factFr:'Eaux volantes, prairies, falaises : chaque région, ses secrets et ses chemins en vidéo.',factEn:'Flying Waters, meadows, cliffs: every region, its secrets and routes on video.'},
+  {href:'#pictos',image:'/images/surreal-cathedral.webp',focus:'50% 52%',kickerFr:'Pictos',kickerEn:'Pictos',fr:'210 Pictos sur la route.',en:'210 Pictos along the way.',factFr:'Chacun avec sa vidéo, calée à la minute où on le trouve.',factEn:'Each with its video, set to the minute it is found.'},
+  {fr:'Plus loin, la toile se déchire.',en:'Further on, the canvas tears.'},
+  {href:'#boss',image:'/images/renoir-drafts.webp',focus:'50% 45%',portal:true,kickerFr:'Boss',kickerEn:'Bosses',fr:'L’esquisse de Renoir.',en:'Renoir’s Drafts.',factFr:'Des combats de l’histoire jusqu’aux peintures les plus cruelles.',factEn:'From the story battles to the cruellest paintings.'},
+  {href:'#boss',image:'/images/noam-scenes/simon.webp',focus:'50% 50%',kickerFr:'Le fond de l’abysse',kickerEn:'The bottom of the abyss',fr:'Simon.',en:'Simon.',factFr:'Le combat le plus redouté du jeu.',factEn:'The most feared fight in the game.'}
 ];
 
+/** Travelling : la caméra s'enfonce dans chaque plan (le bord avance plus vite que le centre), avec tremblé, grain et cartons. */
 export default function WorldDive({motion}:{motion:boolean}){
   const {locale}=useI18n(),fr=locale==='fr';
   const ref=useRef<HTMLElement>(null);
   useEffect(()=>{
     const el=ref.current;if(!el)return;
     if(!motion){el.style.setProperty('--dive','0');return;}
-    let frame=0;
-    const update=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>{const r=el.getBoundingClientRect();const total=Math.max(1,r.height-window.innerHeight);const p=Math.min(1,Math.max(0,-r.top/total));el.style.setProperty('--dive',(p*(layers.length-1)).toFixed(4));});};
-    update();window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);
-    return()=>{cancelAnimationFrame(frame);window.removeEventListener('scroll',update);window.removeEventListener('resize',update);};
+    gsap.registerPlugin(ScrollTrigger);
+    const petals=[...el.querySelectorAll<HTMLElement>('.world-dive-petal')];
+    const seeds=petals.map((_,i)=>({z:(i*0.618)%1,x:((i*37)%100)/100-.5,y:((i*53)%100)/100-.5,r:(i*47)%360}));
+    let jolt=0;const state={d:0};
+    const paint=()=>{
+      el.style.setProperty('--dive',state.d.toFixed(4));
+      el.style.setProperty('--progress',(state.d/(shots.length-1)).toFixed(4));
+      // Pétales du Gommage : chacun avance vers la caméra à sa propre profondeur, puis la dépasse.
+      petals.forEach((pe,i)=>{const sd=seeds[i];const t=(sd.z+state.d*.55)%1;const sc=.25+Math.pow(t,3)*9;const op=t>.86?(1-t)/.14:Math.min(1,t*3);
+        pe.style.transform='translate3d('+(sd.x*t*160)+'vw,'+(sd.y*t*120)+'vh,0) rotate('+(sd.r+state.d*90)+'deg) scale('+sc.toFixed(3)+')';
+        pe.style.opacity=(op*.9).toFixed(3);pe.style.filter='blur('+(t>.7?(t-.7)*30:0).toFixed(1)+'px)';});
+    };
+    // scrub : la caméra rattrape le défilement avec un temps de retard, comme un vrai travelling.
+    const tween=gsap.to(state,{d:shots.length-1,ease:'none',onUpdate:paint,scrollTrigger:{trigger:el,start:'top top',end:'bottom bottom',scrub:1.4,
+      onUpdate:self=>{jolt=Math.min(1,Math.max(jolt,Math.abs(self.getVelocity())/2600));}}});
+    const settle=gsap.ticker.add(()=>{if(jolt>.005){jolt*=.9;el.style.setProperty('--jolt',jolt.toFixed(3));}});
+    paint();
+    return()=>{tween.scrollTrigger?.kill();tween.kill();gsap.ticker.remove(settle as never);};
   },[motion]);
-  return <section className={'world-dive'+(motion?'':' is-static')} ref={ref} style={{'--layers':layers.length} as CSSProperties} aria-label={fr?'Plongée dans l’Archive':'Dive into the Archive'}>
+  return <section className={'world-dive'+(motion?'':' is-static')} ref={ref} style={{'--layers':shots.length} as CSSProperties} aria-label={fr?'Travelling à travers le monde du jeu':'Tracking shot through the game world'}>
     <div className="world-dive-stage">
-      {layers.map((l,i)=><a key={i} className="world-dive-layer" href={l.href} style={{'--i':i,zIndex:layers.length-i} as CSSProperties}>
-        <span className="world-dive-image" style={{backgroundImage:`url("${l.image}")`}} aria-hidden="true"/>
-        <span className="world-dive-copy"><small>{fr?l.kickerFr:l.kickerEn}</small><strong>{fr?l.fr:l.en}</strong><em>{fr?l.factFr:l.factEn}</em></span>
-      </a>)}
-      <div className="world-dive-hint" aria-hidden="true">{fr?'Continue de défiler pour plonger':'Keep scrolling to dive'}</div>
+      <div className="world-dive-camera">
+        {shots.map((s,i)=>{
+          const copy=<span className="world-dive-copy">{(s.kickerFr||s.kickerEn)&&<small>{fr?s.kickerFr:s.kickerEn}</small>}<strong>{fr?s.fr:s.en}</strong>{(s.factFr||s.factEn)&&<em>{fr?s.factFr:s.factEn}</em>}</span>;
+          const style={'--i':i,zIndex:shots.length-i} as CSSProperties;
+          if(!s.image)return <div key={i} className="world-dive-layer is-card" style={style} aria-hidden="true">{copy}</div>;
+          return <a key={i} className={'world-dive-layer'+(s.portal?' is-portal':'')} href={s.href} style={style}>
+            <span className="world-dive-image" style={{backgroundImage:`url("${s.image}")`,transformOrigin:s.focus} as CSSProperties} aria-hidden="true"/>
+            <span className="world-dive-depth" style={{backgroundImage:`url("${s.image}")`,transformOrigin:s.focus} as CSSProperties} aria-hidden="true"/>
+            {copy}
+          </a>;
+        })}
+      </div>
+      <div className="world-dive-fore" aria-hidden="true">{Array.from({length:16},(_,i)=><i key={i} className="world-dive-petal"/>)}</div>
+      <div className="world-dive-grade" aria-hidden="true"/>
+      <div className="world-dive-grain" aria-hidden="true"/>
+      <div className="world-dive-bars" aria-hidden="true"/>
+      <div className="world-dive-progress" aria-hidden="true"><i/></div>
     </div>
   </section>;
 }
