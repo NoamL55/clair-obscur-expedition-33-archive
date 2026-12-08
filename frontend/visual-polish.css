@@ -444,3 +444,13 @@ html body .app-shell .site-header nav.guide-nav .guide-nav-list a:hover{color:#f
 .global-search-results .is-empty{padding:9px 10px;color:#8f8676}
 .header-actions{display:flex;align-items:center}
 @media(max-width:700px){.global-search input{width:130px}}
+/* Simon, Étoile divergente : un ciel d'étoiles qui scintillent autour de lui. */
+.divergent-stars{position:absolute!important;inset:0;z-index:1!important;pointer-events:none;text-shadow:none!important}
+.divergent-stars b{position:absolute;left:var(--sx);top:var(--sy);width:var(--ss);height:var(--ss);border-radius:50%;background:#fff;box-shadow:0 0 6px 1px #cfe6ff,0 0 14px 3px #8fb8ff66;opacity:0;animation:divergent-twinkle var(--sd) ease-in-out var(--sw) infinite}
+.divergent-stars b:nth-child(5n){width:calc(var(--ss) + 2px);height:calc(var(--ss) + 2px);box-shadow:0 0 8px 2px #fff,0 0 22px 6px #a9c9ff55}
+.divergent-stars b:nth-child(7n)::before,.divergent-stars b:nth-child(7n)::after{content:'';position:absolute;left:50%;top:50%;width:18px;height:1px;background:linear-gradient(90deg,transparent,#fff,transparent);transform:translate(-50%,-50%)}
+.divergent-stars b:nth-child(7n)::after{transform:translate(-50%,-50%) rotate(90deg)}
+@keyframes divergent-twinkle{0%,100%{opacity:0;transform:scale(.4)}45%{opacity:1;transform:scale(1)}60%{opacity:.75;transform:scale(.85)}}
+[data-motion=reduced] .divergent-stars b{animation:none;opacity:.7}
+/* Boss : les panneaux à contenu (Tour, intros, avertissement) commencent sous l'en-tête flottant ; les cartes plein écran restent bord à bord. */
+html[data-view=immersive] .boss-journey-panel[data-fx=tower],html[data-view=immersive] .boss-journey-panel[data-fx=iris]{padding-top:var(--chrome-h,62px)}
