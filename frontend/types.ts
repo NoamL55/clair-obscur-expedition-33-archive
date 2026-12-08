@@ -7,7 +7,7 @@ export interface Boss extends Enemy {category:string;strategy:string[];team:stri
 export interface Trial extends Source{id:string;stage:number;trial:number;enemies:string[]}
 export interface Tip extends Source{id:string;title:string;category:string;steps:string[];versionNote?:string}
 export interface Catalog{meta:{researchedAt:string;coverage:string;notes:string[]};characters:Character[];builds:Build[];pictos:Picto[];bosses:Boss[];enemies:Enemy[];towerTrials:Trial[];tips:Tip[];bossIndex?:Enemy[]}
-export type Section='accueil'|'personnages'|'builds'|'pictos'|'atlas'|'collections'|'chapitres'|'boss'|'bestiaire'|'astuces'|'anecdotes'|'gestrals'|'fleurs'|'reseaux'|'confidentialite'|'cookies'|'droits-rgpd'|'mentions-legales'|'credits';
+export type Section='accueil'|'personnages'|'builds'|'pictos'|'atlas'|'collections'|'chapitres'|'boss'|'bestiaire'|'astuces'|'anecdotes'|'gestrals'|'fleurs'|'reseaux'|'confidentialite'|'cookies'|'droits-rgpd'|'mentions-legales'|'credits'|'merci';
 export const normalize=(value:string)=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 export const matches=(q:string,...values:unknown[])=>normalize(values.filter(Boolean).join(' ')).includes(normalize(q.trim()));
 export function fuzzyMatches(q:string,...values:unknown[]){
