@@ -21,6 +21,32 @@ const chapters:Chapter[]=[
     {image:'/images/sandfall/ventes-8m.webp',credit:'Visuel officiel · Sandfall Interactive / Kepler Interactive, via Gematsu',titleFr:'Des millions d’expéditionnaires',titleEn:'Millions of expeditioners',fr:'Un million de ventes en trois jours, 3,3 millions en 33 jours, plus de 5 millions en octobre 2025, puis 8 millions en avril 2026. Et plus de 333 millions d’écoutes de la bande originale.',en:'One million sales in three days, 3.3 million in 33 days, over 5 million by October 2025, then 8 million in April 2026. And over 333 million soundtrack streams.',source:'https://www.gematsu.com/2026/04/clair-obscur-expedition-33-sales-top-eight-million',sourceName:'Gematsu'}
   ]}
 ];
+const GDC='Official GDC, CC BY 4.0',SCH='Mickaël Schauli, CC BY-SA 4.0',BER='Angela Bermúdez, CC BY-SA 4.0';
+type Portrait={image:string;credit:string;name:string;roleFr:string;roleEn:string;fr:string;en:string;source:string;sourceName:string};
+/** Les quatre visages du jeu : les deux fondateurs, le compositeur et la chanteuse. */
+const portraits:Portrait[]=[
+  {image:'/images/sandfall/equipe/01.webp',credit:BER,name:'Guillaume Broche',roleFr:'Cofondateur, directeur du jeu',roleEn:'Co-founder, game director',fr:'Il commence le projet seul, le soir, pendant qu’il travaille encore chez Ubisoft. Fan de Final Fantasy et de Persona, il veut un tour par tour où l’on esquive et pare en temps réel. Il a aussi écrit une partie de l’histoire.',en:'He started the project alone, in the evenings, while still at Ubisoft. A fan of Final Fantasy and Persona, he wanted turn-based combat where you dodge and parry in real time. He also wrote part of the story.',source:'https://www.3djuegos.com/juegos/clair-obscur-expedition-33/noticias/clair-obscur-expedition-33-existe-porque-su-director-estaba-aburrido-ubisoft-queria-hacer-algo-nuevo',sourceName:'3DJuegos'},
+  {image:'/images/sandfall/equipe/13.webp',credit:GDC,name:'Tom Guillermin',roleFr:'Cofondateur, programmeur principal',roleEn:'Co-founder, lead programmer',fr:'Ancien d’Ubisoft lui aussi, il a mené le développement technique avec seulement quatre programmeurs. Il l’a raconté à la GDC 2026 dans une conférence au titre parlant : livrer un jeu de cette ampleur avec quatre développeurs.',en:'Also from Ubisoft, he led the technical work with only four programmers, and told the story at GDC 2026 in a talk about shipping a game this big with four programmers.',source:'https://commons.wikimedia.org/wiki/File:Jase_Lindgren_and_Tom_Guillermin,_GDC_2026_04.jpg',sourceName:'GDC 2026'},
+  {image:'/images/sandfall/equipe/04.webp',credit:SCH,name:'Lorien Testard',roleFr:'Compositeur',roleEn:'Composer',fr:'Guitariste autodidacte, sans formation d’orchestre, il publiait ses morceaux sur SoundCloud quand Broche l’a contacté. Sa bande originale de plus de 150 titres a dépassé les 333 millions d’écoutes et part en tournée mondiale.',en:'A self-taught guitarist with no orchestral training, he was posting tracks on SoundCloud when Broche reached out. His 150-plus-track score passed 333 million streams and is touring the world.',source:'https://www.pcgamer.com/games/rpg/hes-very-good-at-finding-really-cool-people-clair-obscur-expedition-33s-director-found-its-composer-on-soundcloud-and-lead-writer-on-reddit',sourceName:'PC Gamer'},
+  {image:'/images/sandfall/equipe/03.webp',credit:SCH,name:'Alice Duport-Percier',roleFr:'Chanteuse',roleEn:'Singer',fr:'Sa voix porte « Lumière », « Alicia » et la plupart des grands thèmes du jeu. Sur scène, elle chante aux côtés de Lorien Testard, du ZEVENT aux Game Awards.',en:'Her voice carries “Lumière”, “Alicia” and most of the game’s main themes. On stage she sings beside Lorien Testard, from ZEVENT to The Game Awards.',source:'https://commons.wikimedia.org/wiki/File:Alice_Duport-Percier_lors_du_concert_du_ZEVENT_2025.jpg',sourceName:'Wikimedia Commons'}
+];
+type Photo={image:string;credit:string;fr:string;en:string;tall?:boolean};
+/** Album de l'équipe, chaque photo avec sa légende et son crédit. */
+const album:Photo[]=[
+  {image:'/images/sandfall/equipe/05.webp',credit:GDC,fr:'Toute l’équipe sur scène avec le prix du jeu de l’année, aux GDC Awards 2026.',en:'The whole team on stage with Game of the Year, GDC Awards 2026.'},
+  {image:'/images/sandfall/equipe/06.webp',credit:GDC,fr:'Même soirée, autre angle : Jennifer Svedberg-Yen, Florian Torres, Tristan Fleury et les autres.',en:'Same night, another angle: Jennifer Svedberg-Yen, Florian Torres, Tristan Fleury and the rest.'},
+  {image:'/images/sandfall/equipe/01.webp',credit:BER,tall:true,fr:'Guillaume Broche (à droite) et le compositeur Austin Wintory, à Los Angeles après les Game Awards 2025.',en:'Guillaume Broche (right) and composer Austin Wintory, in Los Angeles after The Game Awards 2025.'},
+  {image:'/images/sandfall/equipe/02.webp',credit:'Austin Wintory & Angela Bermúdez, CC BY-SA 4.0',tall:true,fr:'Nicholas Maxson-Francombe, Angela Bermúdez et Guillaume Broche, la même nuit.',en:'Nicholas Maxson-Francombe, Angela Bermúdez and Guillaume Broche, the same night.'},
+  {image:'/images/sandfall/equipe/07.webp',credit:GDC,fr:'Raphaël Joffres, Maxance Playez et Olivier Penchenier, prix du meilleur son.',en:'Raphaël Joffres, Maxance Playez and Olivier Penchenier, Best Audio.'},
+  {image:'/images/sandfall/equipe/08.webp',credit:GDC,fr:'Le trio du son, trophée en main.',en:'The audio trio, trophy in hand.'},
+  {image:'/images/sandfall/equipe/09.webp',credit:GDC,tall:true,fr:'Mathieu Costat et Alan Reynaud, prix de la meilleure direction artistique.',en:'Mathieu Costat and Alan Reynaud, Best Visual Art.'},
+  {image:'/images/sandfall/equipe/10.webp',credit:GDC,fr:'Les deux artistes derrière Lumière et le Continent.',en:'The two artists behind Lumière and the Continent.'},
+  {image:'/images/sandfall/equipe/11.webp',credit:GDC,fr:'Alan Reynaud et Tom Guillermin, prix du meilleur premier jeu.',en:'Alan Reynaud and Tom Guillermin, Best Debut.'},
+  {image:'/images/sandfall/equipe/12.webp',credit:GDC,fr:'Un premier jeu, et déjà le plus récompensé de l’année.',en:'A first game, and already the year’s most awarded.'},
+  {image:'/images/sandfall/equipe/13.webp',credit:GDC,fr:'Tom Guillermin raconte la montée en puissance du projet, en direct à la GDC 2026.',en:'Tom Guillermin on scaling up the project, live at GDC 2026.'},
+  {image:'/images/sandfall/equipe/04.webp',credit:SCH,tall:true,fr:'Lorien Testard en concert au ZEVENT 2025.',en:'Lorien Testard live at ZEVENT 2025.'},
+  {image:'/images/sandfall/equipe/03.webp',credit:SCH,tall:true,fr:'Alice Duport-Percier en concert au ZEVENT 2025.',en:'Alice Duport-Percier live at ZEVENT 2025.'}
+];
 type Concert={date:string;city:string;venue:string;source:string;planned?:boolean};
 const concerts:Concert[]=[
   {date:'2025-10-28',city:'Paris',venue:'Salle Pleyel',source:'https://www.parisgamesweek.com/news/clair-obscur-in-concert'},
@@ -57,6 +83,20 @@ export default function Thanks({motion}:{motion:boolean}){
         <div className="anecdote-copy"><h3>{fr?b.titleFr:b.titleEn}</h3><p>{fr?b.fr:b.en}</p><a className="anecdote-source" href={b.source} target="_blank" rel="noopener noreferrer">Source · {b.sourceName} ↗</a></div>
       </article>)}
     </div>)}
+    <header className="anecdote-chapter" data-reveal style={{backgroundImage:'url("/images/sandfall/equipe/05.webp")'}}><h2>{fr?'Les visages du jeu':'The faces behind the game'}</h2><p>{fr?'Les deux fondateurs, le compositeur et la voix.':'The two founders, the composer and the voice.'}</p></header>
+    <div className="thanks-portraits">
+      {portraits.map(p=><article key={p.name} className="thanks-portrait" data-reveal>
+        <figure><img src={p.image} alt={p.name} loading="lazy" decoding="async"/><figcaption>Photo · {p.credit}</figcaption></figure>
+        <div><small>{fr?p.roleFr:p.roleEn}</small><h3>{p.name}</h3><p>{fr?p.fr:p.en}</p><a className="anecdote-source" href={p.source} target="_blank" rel="noopener noreferrer">Source · {p.sourceName} ↗</a></div>
+      </article>)}
+    </div>
+    <header className="anecdote-chapter" data-reveal style={{backgroundImage:'url("/images/sandfall/equipe/06.webp")'}}><h2>{fr?'L’album de l’équipe':'The team album'}</h2><p>{fr?'Des Game Awards aux GDC Awards.':'From The Game Awards to the GDC Awards.'}</p></header>
+    <div className="thanks-album">
+      {album.map(a=><figure key={a.image} className={a.tall?'is-tall':''} data-reveal>
+        <img src={a.image} alt={fr?a.fr:a.en} loading="lazy" decoding="async"/>
+        <figcaption><span>{fr?a.fr:a.en}</span><small>Photo · {a.credit} (Wikimedia Commons)</small></figcaption>
+      </figure>)}
+    </div>
     <header className="anecdote-chapter" data-reveal style={{backgroundImage:'url("/images/sandfall/concert.webp")'}}><h2>{fr?'A Painted Symphony':'A Painted Symphony'}</h2><p>{fr?'Lorien Testard, Alice Duport-Percier et le Curieux Orchestra, en concert.':'Lorien Testard, Alice Duport-Percier and the Curieux Orchestra, live.'}</p></header>
     <ol className="thanks-concerts" data-reveal>
       {concerts.map(c=><li key={c.date+c.venue} className={c.planned?'is-planned':''}>

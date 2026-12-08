@@ -405,7 +405,7 @@ html body .app-shell.nav-closed .site-header nav.guide-nav{transform:translateX(
 @media(max-width:1099px){.app-shell.nav-open>main,.app-shell.nav-open>footer{margin-left:0!important}.archive-menu{left:auto;right:4%!important}}
 @media(min-width:1100px){.app-shell.nav-open>main,.app-shell.nav-open>footer{margin-left:220px}}
 /* L'en-tête flottant des vues immersives ne recouvre plus le haut de la page. */
-html[data-view=immersive] .app-shell>main{padding-top:var(--chrome-h,62px)}
+/* (pas de décalage : les scènes passent sous l’en-tête flottant) */
 /* Simon : la vidéo couvre toute la carte, en fondu, une fois qu'on a défilé depuis la photo. */
 .boss-simon-card>.scroll-video{position:absolute!important;inset:0;z-index:0;animation:simon-film-in 1.2s ease both}
 @keyframes simon-film-in{from{opacity:0}to{opacity:1}}
@@ -454,3 +454,28 @@ html body .app-shell .site-header nav.guide-nav .guide-nav-list a:hover{color:#f
 [data-motion=reduced] .divergent-stars b{animation:none;opacity:.7}
 /* Boss : les panneaux à contenu (Tour, intros, avertissement) commencent sous l'en-tête flottant ; les cartes plein écran restent bord à bord. */
 html[data-view=immersive] .boss-journey-panel[data-fx=tower],html[data-view=immersive] .boss-journey-panel[data-fx=iris]{padding-top:var(--chrome-h,62px)}
+/* Recherche générale : champ fin, loupe dorée, soulignement or. */
+.global-search .global-search-icon{position:absolute;left:10px;top:50%;width:18px;height:18px;transform:translateY(-50%);pointer-events:none;filter:drop-shadow(0 0 4px #d8b87266)}
+.global-search input{height:38px;padding:0 14px 0 36px;border:0;border-bottom:1px solid #d8b87266;border-radius:0;background:linear-gradient(90deg,#0a0d10b3,#0a0d1033);color:#f1e6d0;font:500 13px Manrope,Arial,sans-serif;letter-spacing:.02em;transition:border-color .25s,box-shadow .25s,background .25s}
+.global-search input::placeholder{color:#cdbb98a6;font-style:italic}
+.global-search input:hover{border-bottom-color:#d8b872}
+.global-search input:focus{border-bottom-color:#f6dfa8;background:#0a0d10e6;box-shadow:0 8px 18px -10px #d8b87288}
+.global-search input::-webkit-search-cancel-button{filter:sepia(1) saturate(3) hue-rotate(5deg)}
+html[data-section=personnages] .app-shell>main{padding-top:var(--chrome-h,62px)}
+/* Merci : portraits des fondateurs et des musiciens, puis album légendé de l'équipe. */
+.thanks-portraits{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:28px;max-width:1180px;margin:40px auto 64px;padding:0 20px}
+.thanks-portrait{display:grid;grid-template-columns:minmax(0,190px) 1fr;gap:22px;align-items:start;padding:20px;background:rgba(14,12,10,.72);border-top:2px solid #b8943f}
+.thanks-portrait figure{margin:0}
+.thanks-portrait img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 25%;display:block;filter:sepia(.15) contrast(1.05)}
+.thanks-portrait figcaption{font-size:.68rem;opacity:.6;margin-top:6px}
+.thanks-portrait small{color:#d8b872;font-style:italic;letter-spacing:.02em}
+.thanks-portrait h3{font-size:1.6rem;margin:4px 0 10px}
+.thanks-portrait p{line-height:1.6;margin:0 0 12px}
+.thanks-album{columns:3 300px;column-gap:16px;max-width:1240px;margin:40px auto 64px;padding:0 20px}
+.thanks-album figure{break-inside:avoid;margin:0 0 16px;background:rgba(14,12,10,.72)}
+.thanks-album img{width:100%;display:block}
+.thanks-album figcaption{padding:10px 12px 12px;display:grid;gap:4px}
+.thanks-album figcaption span{line-height:1.45}
+.thanks-album figcaption small{font-size:.68rem;opacity:.6}
+@media (max-width:560px){.thanks-portrait{grid-template-columns:1fr}.thanks-portrait img{aspect-ratio:4/3}}
+.thanks-portrait:first-child img{object-position:80% 25%}
