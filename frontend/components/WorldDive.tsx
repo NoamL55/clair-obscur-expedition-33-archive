@@ -7,10 +7,8 @@ import {ScrollTrigger} from 'gsap/ScrollTrigger';
 /** Un plan du film : image (ou carton noir), point vers lequel avance la caméra, et texte court. */
 type Shot={video?:{id:string;start:number;end:number;credit:string};href?:string;image?:string;focus?:string;portal?:boolean;kickerFr?:string;kickerEn?:string;fr:string;en:string;factFr?:string;factEn?:string};
 const shots:Shot[]=[
-  {href:'#chapitres',image:'/images/lumiere-shore.webp',focus:'62% 40%',kickerFr:'Lumière',kickerEn:'Lumière',fr:'Une ville qui compte ses années.',en:'A city counting its years.',factFr:'Ses quais, son Arc de Triomphe brisé, sa tour Eiffel tordue.',factEn:'Its docks, its broken Arc de Triomphe, its twisted Eiffel Tower.'},
-  {href:'#chapitres',image:'/images/lumiere-festival.webp',focus:'50% 45%',kickerFr:'Le Gommage',kickerEn:'The Gommage',fr:'Ce soir, on fête ceux qui partent.',en:'Tonight, we celebrate those who leave.',factFr:'Des pétales, des adieux, et une foule qui sait déjà.',factEn:'Petals, farewells, and a crowd that already knows.'},
-  {fr:'Chaque année, elle peint un nombre.',en:'Every year, she paints a number.'},
-  {video:{id:'OOrqIw6J1us',start:123,end:146,credit:'LaytatoClips'},href:'#chapitres',image:'/images/monolith-index-noam.webp',focus:'55% 72%',portal:true,kickerFr:'Le Monolithe',kickerEn:'The Monolith',fr:'33.',en:'33.',factFr:'Tous ceux qui ont cet âge disparaissent. L’Expédition 33 part la tuer.',factEn:'Everyone that age vanishes. Expedition 33 sets out to kill her.'},
+  {video:{id:'OOrqIw6J1us',start:123,end:146,credit:'LaytatoClips'},href:'#chapitres',image:'/images/monolith-index-noam.webp',focus:'55% 72%',portal:true,kickerFr:'Le Monolithe',kickerEn:'The Monolith',fr:'Chaque année, elle peint un nombre.',en:'Every year, she paints a number.',factFr:'Défile : la Peintresse efface 34 et peint 33. Tous ceux qui ont cet âge disparaissent.',factEn:'Scroll: the Paintress erases 34 and paints 33. Everyone that age vanishes.'},
+  {href:'#chapitres',image:'/images/lumiere-festival.webp',focus:'50% 45%',kickerFr:'Le Gommage',kickerEn:'The Gommage',fr:'Ce soir, on fête ceux qui partent.',en:'Tonight, we celebrate those who leave.',factFr:'Des pétales, des adieux, et une Expédition 33 qui part la tuer.',factEn:'Petals, farewells, and an Expedition 33 setting out to kill her.'},
   {href:'#personnages',image:'/images/continent-party.webp',focus:'58% 42%',kickerFr:'Personnages',kickerEn:'Characters',fr:'Ils ont traversé la mer.',en:'They crossed the sea.',factFr:'Gustave, Maëlle, Lune, Sciel, Verso, Monoco : leurs dossiers, tenues et builds.',factEn:'Gustave, Maelle, Lune, Sciel, Verso, Monoco: dossiers, outfits and builds.'},
   {href:'#atlas',image:'/images/flying-waters.webp',focus:'50% 40%',kickerFr:'Atlas',kickerEn:'Atlas',fr:'Le Continent ne ressemble à rien de connu.',en:'The Continent is like nothing known.',factFr:'Eaux volantes, prairies, falaises : chaque région, ses secrets et ses chemins en vidéo.',factEn:'Flying Waters, meadows, cliffs: every region, its secrets and routes on video.'},
   {href:'#pictos',image:'/images/surreal-cathedral.webp',focus:'50% 52%',kickerFr:'Pictos',kickerEn:'Pictos',fr:'210 Pictos sur la route.',en:'210 Pictos along the way.',factFr:'Chacun avec sa vidéo, calée à la minute où on le trouve.',factEn:'Each with its video, set to the minute it is found.'},
@@ -26,6 +24,9 @@ export default function WorldDive({motion}:{motion:boolean}){
   const diveAt=()=>parseFloat(ref.current?.style.getPropertyValue('--dive')||'0');
   const [near,setNear]=useState(-1);
   useEffect(()=>{const t=window.setInterval(()=>setNear(Math.round(diveAt())),300);return()=>clearInterval(t);},[]);
+  // La vidéo du premier plan avance tant qu'on défile, puis se fige sur l'image.
+  const [scrolling,setScrolling]=useState(false);
+  useEffect(()=>{let t=0;const on=()=>{setScrolling(true);clearTimeout(t);t=window.setTimeout(()=>setScrolling(false),260);};window.addEventListener('scroll',on,{passive:true});window.addEventListener('wheel',on,{passive:true});window.addEventListener('touchmove',on,{passive:true});return()=>{clearTimeout(t);window.removeEventListener('scroll',on);window.removeEventListener('wheel',on);window.removeEventListener('touchmove',on);};},[]);
   useEffect(()=>{
     const el=ref.current;if(!el)return;
     if(!motion){el.style.setProperty('--dive','0');return;}
@@ -64,7 +65,7 @@ export default function WorldDive({motion}:{motion:boolean}){
           return <a key={i} className={'world-dive-layer'+(s.portal?' is-portal':'')} href={s.href} style={style}>
             <span className="world-dive-image" style={{backgroundImage:`url("${s.image}")`,transformOrigin:s.focus} as CSSProperties} aria-hidden="true"/>
             <span className="world-dive-depth" style={{backgroundImage:`url("${s.image}")`,transformOrigin:s.focus} as CSSProperties} aria-hidden="true"/>
-            {s.video&&motion&&<><VideoLoop id={s.video.id} start={s.video.start} end={s.video.end} active={Math.abs(near-i)<=1} once rate={1.5}/><small className="video-loop-credit">{fr?'Vidéo':'Video'} · {s.video.credit}</small></>}
+            {s.video&&motion&&<><VideoLoop id={s.video.id} start={s.video.start} end={s.video.end} active={Math.abs(near-i)<=1} once rate={1.5} scrubbing={i===0?scrolling:undefined}/><small className="video-loop-credit">{fr?'Vidéo':'Video'} · {s.video.credit}</small></>}
             {copy}
           </a>;
         })}
