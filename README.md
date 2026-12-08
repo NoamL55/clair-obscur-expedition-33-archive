@@ -57,7 +57,7 @@ npm ci
 npm run dev
 ```
 
-Ouvrir <http://127.0.0.1:5173>.
+Vite affiche l’adresse du serveur de développement dans le terminal. Le site en ligne : <https://clair-obscur-expedition-33-archive.vercel.app>.
 
 | Commande | Rôle |
 | --- | --- |

@@ -4,14 +4,14 @@ const GLIDE_MS=820;
 let glideFrame=0;
 
 /** Défilement animé à durée fixe (courbe douce), identique sur tous les navigateurs. */
-export function glideTo(top:number,animate=true){
+export function glideTo(top:number,animate=true,ms=GLIDE_MS){
   cancelAnimationFrame(glideFrame);
   const from=window.scrollY,delta=top-from;
   if(!animate||Math.abs(delta)<2){window.scrollTo({top,behavior:'instant'});return;}
   const start=performance.now();
   const ease=(t:number)=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
   const tick=(now:number)=>{
-    const t=Math.min(1,(now-start)/GLIDE_MS);
+    const t=Math.min(1,(now-start)/ms);
     window.scrollTo({top:from+delta*ease(t),behavior:'instant'});
     if(t<1)glideFrame=requestAnimationFrame(tick);
   };
@@ -27,17 +27,22 @@ export function glideTo(top:number,animate=true){
  */
 export function useStepScroll(ref:RefObject<HTMLElement|null>,count:number,index:number,enabled:boolean,motion:boolean,topOffset=150){
   const current=useRef(index);current.current=index;
-  const goTo=useCallback((i:number)=>{
+  const goTo=useCallback((i:number,ms=GLIDE_MS)=>{
     const scene=ref.current;if(!scene)return;
     const distance=Math.max(1,scene.offsetHeight-window.innerHeight);
-    glideTo(scene.getBoundingClientRect().top+window.scrollY+distance*(i+.1)/count,motion);
+    glideTo(scene.getBoundingClientRect().top+window.scrollY+distance*(i+.1)/count,motion,ms);
   },[ref,count,motion]);
   useEffect(()=>{
     const scene=ref.current;if(!scene||!enabled||count<2)return;
     let lockUntil=0,touchY=0,lastWheel=0,consumed=false,lastDelta=0;
-    const pinned=()=>{const r=scene.getBoundingClientRect();const header=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--header-h'))||Math.min(topOffset,132);return r.top<=header+1&&r.bottom>=window.innerHeight-2;};
+    const pinned=()=>{const r=scene.getBoundingClientRect();const raw=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--header-h')),header=Number.isNaN(raw)?Math.min(topOffset,132):raw;return r.top<=header+1&&r.bottom>=window.innerHeight-2;};
     const inRange=(dir:number)=>{const target=current.current+dir;return !!dir&&target>=0&&target<count;};
-    const step=(dir:number)=>{if(!inRange(dir))return false;if(performance.now()<lockUntil)return true;lockUntil=performance.now()+(motion?GLIDE_MS+120:200);goTo(current.current+dir);return true;};
+    // Rythme dynamique : plus les gestes s'enchaînent vite, plus le passage est court (820 → 560 → 420 → 340 ms).
+    let lastStep=0,streak=0;
+    const step=(dir:number)=>{if(!inRange(dir))return false;const now=performance.now();if(now<lockUntil)return true;
+      streak=now-lastStep<1400?Math.min(streak+1,3):0;lastStep=now;
+      const ms=[GLIDE_MS,560,420,340][streak];
+      lockUntil=now+(motion?ms*.72:200);goTo(current.current+dir,ms);return true;};
     const wheel=(e:WheelEvent)=>{
       if(e.ctrlKey)return;
       const now=performance.now(),size=Math.abs(e.deltaY);
