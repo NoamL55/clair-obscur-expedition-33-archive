@@ -36,11 +36,13 @@ export default function App(){const {tr,locale,setLocale}=useI18n();
   const data=useMemo(()=>rawData?localizeCatalog(rawData,locale):null,[rawData,locale]);
   const [current,setCurrent]=useState(route),[query,setQuery]=useState(''),[picto,setPicto]=useState<string|null>(null);
   const [motion,setMotion]=useState(()=>!matchMedia('(prefers-reduced-motion: reduce)').matches);
-  const immersive=(section:string)=>['accueil','personnages','boss','anecdotes','merci'].includes(section);
-  const [navOpen,setNavOpen]=useState(()=>!immersive(route().section));
-  useEffect(()=>{setNavOpen(!immersive(current.section));},[current.section]);
+  const immersive=(section:string)=>['accueil','personnages','boss'].includes(section);
+  const wide=()=>matchMedia('(min-width:1100px)').matches;
+  const [navOpen,setNavOpen]=useState(()=>wide()&&!immersive(route().section));
+  useEffect(()=>{setNavOpen(wide()&&!immersive(current.section));},[current.section]);
+  useEffect(()=>{const h=document.querySelector<HTMLElement>('.site-header');if(!h)return;const set=()=>document.documentElement.style.setProperty('--chrome-h',h.offsetHeight+'px');set();const ro=new ResizeObserver(set);ro.observe(h);return()=>ro.disconnect();},[]);
   // Vues immersives : l'en-tête flotte, transparent, au-dessus de l'image, sans coupure.
-  useEffect(()=>{document.documentElement.dataset.view=['accueil','personnages','boss'].includes(current.section)?'immersive':'page';},[current.section]);
+  useEffect(()=>{document.documentElement.dataset.view=immersive(current.section)?'immersive':'page';},[current.section]);
   const [explore,setExplore]=useState(false),[moon,setMoon]=useState(false),[zoom,setZoom]=useState(35),[burst,setBurst]=useState(0),[menuOpen,setMenuOpen]=useState(false);
   useEffect(()=>{
     const listener=()=>{const next=route();setCurrent(next);setQuery('');setPicto(null);setExplore(false);setMenuOpen(false);requestAnimationFrame(()=>next.section==='personnages'||next.section==='accueil'?window.scrollTo({top:0,behavior:'instant'}):document.querySelector('#guide')?.scrollIntoView({behavior:'instant'}));};
@@ -60,9 +62,9 @@ export default function App(){const {tr,locale,setLocale}=useI18n();
     <header className="site-header">
       <span className="header-edition">{tr("LE CARNET DES")}<br/><strong>{tr("EXPÉDITIONNAIRES")}</strong></span>
       <div className="brand-cluster"><a className="brand" href="#accueil" aria-label={locale==='fr'?'L’Archive — Accueil':'The Archive — Home'}><span>{tr("L’ARCHIVE")}<small>{tr("CLAIR OBSCUR · EXPEDITION 33")}</small></span></a><div className="brand-utilities"><div className="language-switch" role="group" aria-label={locale==='fr'?'Langue du site':'Website language'}>{(['fr','en'] as const).map(lang=><button key={lang} lang={lang} aria-pressed={locale===lang} onClick={()=>setLocale(lang)}>{lang.toUpperCase()}</button>)}</div><MusicPlayer/></div></div>
-      <div className="header-actions"><button type="button" className="nav-toggle" aria-expanded={navOpen} aria-controls="guide-nav" onClick={()=>setNavOpen(v=>!v)}>{navOpen?(locale==='fr'?'Fermer les rubriques':'Close sections'):(locale==='fr'?'Rubriques':'Sections')}</button><button className="archive-menu-toggle" type="button" aria-expanded={menuOpen} aria-controls="archive-menu" aria-label={locale==='fr'?'Ouvrir les réglages et informations':'Open settings and information'} onClick={()=>setMenuOpen(value=>!value)}><span/><span/><span/></button></div>
+      <div className="header-actions"><button className="archive-menu-toggle" type="button" aria-expanded={navOpen} aria-controls="guide-nav" aria-label={navOpen?(locale==='fr'?'Fermer les rubriques':'Close sections'):(locale==='fr'?'Ouvrir les rubriques':'Open sections')} onClick={()=>{setNavOpen(v=>!v);setMenuOpen(false);}}><span/><span/><span/></button></div>
       <div id="archive-menu" className={'archive-menu'+(menuOpen?' is-open':'')} aria-hidden={!menuOpen}><div className="archive-menu-heading"><span>{locale==='fr'?'RÉGLAGES DE L’ARCHIVE':'ARCHIVE SETTINGS'}</span><button type="button" onClick={()=>setMenuOpen(false)} aria-label={locale==='fr'?'Fermer le menu':'Close menu'}>×</button></div><button type="button" onClick={()=>setMotion(value=>!value)} aria-pressed={motion}>{locale==='fr'?'Immersion animée':'Animated immersion'} <b>{motion?'ON':'OFF'}</b></button><button type="button" onClick={()=>setMoon(value=>!value)} aria-pressed={moon}>{locale==='fr'?'Lumière lunaire':'Moonlight'} <b>{moon?'ON':'OFF'}</b></button><button type="button" onClick={()=>{setExplore(true);setMenuOpen(false);}}>{locale==='fr'?'Ouvrir la Toile':'Open the Canvas'} <b>↗</b></button><div className="archive-menu-links"><a href="#credits">{locale==='fr'?'Crédits':'Credits'}</a>{legalPages.map(([id,label])=><a key={id} href={'#'+id}>{tr(label)}</a>)}</div></div>
-      <nav id="guide-nav" className="guide-nav" aria-label={tr("Rubriques du guide")}>{tr(sections.map(([id,label])=><a key={id} className={current.section===id?'active':''} href={'#'+id} aria-current={current.section===id?'page':undefined}>{tr(label)}</a>))}</nav>
+      <nav id="guide-nav" className="guide-nav" aria-label={tr("Rubriques du guide")}>{tr(sections.map(([id,label])=><a key={id} className={current.section===id?'active':''} href={'#'+id} aria-current={current.section===id?'page':undefined} onClick={()=>{if(!wide())setNavOpen(false);}}>{tr(label)}</a>))}<button type="button" className="guide-nav-settings" aria-expanded={menuOpen} aria-controls="archive-menu" onClick={()=>setMenuOpen(v=>!v)}>{locale==='fr'?'Réglages et informations':'Settings and information'}</button></nav>
     </header>
     <main>{(current.section==='accueil'||current.section==='personnages')&&<CharacterGateway key={current.section} motion={motion} data={data} initial={current.params.get('perso')??''} showPrelude={current.section==='accueil'}/>}
       {current.section==='accueil'&&<WorldDive motion={motion}/>}
