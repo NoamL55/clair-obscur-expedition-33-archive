@@ -45,7 +45,7 @@ export default function WorldDive({motion}:{motion:boolean}){
         pe.style.opacity=(op*(t>.75?.55:.9)).toFixed(3);});
     };
     // scrub : la caméra rattrape le défilement avec un temps de retard, comme un vrai travelling.
-    const head=()=>parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--header-h'))||62;
+    const head=()=>{const h=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--header-h'));return Number.isNaN(h)?62:h;};
     const tween=gsap.timeline({onUpdate:paint,scrollTrigger:{trigger:el,start:()=>'top '+head()+'px',end:'bottom bottom',scrub:1.4,
       onUpdate:self=>{jolt=Math.min(1,Math.max(jolt,Math.abs(self.getVelocity())/2600));}}}).to(state,{v:1,ease:'none',duration:FILM}).to(state,{d:shots.length-1,ease:'none',duration:shots.length-1});
     const settle=gsap.ticker.add(()=>{if(jolt>.005){jolt*=.9;el.style.setProperty('--jolt',jolt.toFixed(3));}});

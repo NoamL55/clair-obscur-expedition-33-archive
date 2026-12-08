@@ -39,6 +39,8 @@ export default function App(){const {tr,locale,setLocale}=useI18n();
   const immersive=(section:string)=>['accueil','personnages','boss','anecdotes','merci'].includes(section);
   const [navOpen,setNavOpen]=useState(()=>!immersive(route().section));
   useEffect(()=>{setNavOpen(!immersive(current.section));},[current.section]);
+  // Vues immersives : l'en-tête flotte, transparent, au-dessus de l'image, sans coupure.
+  useEffect(()=>{document.documentElement.dataset.view=['accueil','personnages','boss'].includes(current.section)?'immersive':'page';},[current.section]);
   const [explore,setExplore]=useState(false),[moon,setMoon]=useState(false),[zoom,setZoom]=useState(35),[burst,setBurst]=useState(0),[menuOpen,setMenuOpen]=useState(false);
   useEffect(()=>{
     const listener=()=>{const next=route();setCurrent(next);setQuery('');setPicto(null);setExplore(false);setMenuOpen(false);requestAnimationFrame(()=>next.section==='personnages'||next.section==='accueil'?window.scrollTo({top:0,behavior:'instant'}):document.querySelector('#guide')?.scrollIntoView({behavior:'instant'}));};

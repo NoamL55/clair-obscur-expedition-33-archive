@@ -35,7 +35,7 @@ export function useStepScroll(ref:RefObject<HTMLElement|null>,count:number,index
   useEffect(()=>{
     const scene=ref.current;if(!scene||!enabled||count<2)return;
     let lockUntil=0,touchY=0,lastWheel=0,consumed=false,lastDelta=0;
-    const pinned=()=>{const r=scene.getBoundingClientRect();const header=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--header-h'))||Math.min(topOffset,132);return r.top<=header+1&&r.bottom>=window.innerHeight-2;};
+    const pinned=()=>{const r=scene.getBoundingClientRect();const raw=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--header-h')),header=Number.isNaN(raw)?Math.min(topOffset,132):raw;return r.top<=header+1&&r.bottom>=window.innerHeight-2;};
     const inRange=(dir:number)=>{const target=current.current+dir;return !!dir&&target>=0&&target<count;};
     const step=(dir:number)=>{if(!inRange(dir))return false;if(performance.now()<lockUntil)return true;lockUntil=performance.now()+(motion?GLIDE_MS+120:200);goTo(current.current+dir);return true;};
     const wheel=(e:WheelEvent)=>{
