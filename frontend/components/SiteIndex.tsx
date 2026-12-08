@@ -1,0 +1,64 @@
+import {useMemo,useState} from 'react';
+import type {Catalog} from '../types';
+import anecdotesDoc from '../../public/data/anecdotes.json';
+
+const norm=(v:string)=>v.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+/** Tous les mots de la recherche doivent apparaître dans le libellé (sans accents ni majuscules). */
+const hit=(q:string,label:string)=>{const l=norm(label);return norm(q).split(/\s+/).filter(Boolean).every(w=>l.includes(w));};
+export type IndexItem={label:string;href:string;section:string};
+
+/** Tous les éléments qu'on peut ouvrir directement, rangés par rubrique. */
+export function buildIndex(data:Catalog|null,fr:boolean):Record<string,IndexItem[]>{
+  const out:Record<string,IndexItem[]>={};
+  const add=(section:string,label:string,href:string)=>{(out[section]??=[]).push({label,href,section});};
+  if(data){
+    data.characters.forEach(c=>add('personnages',c.name,'#personnages?perso='+c.id));
+    data.builds.forEach(b=>add('builds',b.name+' · '+(data.characters.find(c=>c.id===b.characterId)?.name??''),'#builds?perso='+b.characterId));
+    data.pictos.forEach(p=>add('pictos',fr?p.name:p.nameEn||p.name,'#pictos?picto='+p.id));
+    data.bosses.forEach(b=>add('boss',fr?b.name:b.nameEn||b.name,'#boss?boss='+b.id));
+    data.enemies.forEach(e=>add('bestiaire',fr?e.name:e.nameEn||e.name,'#bestiaire?q='+encodeURIComponent(fr?e.name:e.nameEn||e.name)));
+    data.tips.forEach(t=>add('astuces',t.title,'#astuces?q='+encodeURIComponent(t.title)));
+  }
+  (anecdotesDoc.anecdotes as {id:string;titleFr:string;titleEn:string}[]).forEach(a=>add('anecdotes',fr?a.titleFr:a.titleEn,'#anecdotes?q='+encodeURIComponent(fr?a.titleFr:a.titleEn)));
+  return out;
+}
+
+/**
+ * Rubriques du panneau : chacune peut se dérouler (flèche) pour montrer ses éléments,
+ * avec sa propre barre de recherche. Survolée, la rubrique s'illumine d'or.
+ */
+export function SectionNav({sections,current,index,fr,tr,onPick}:{sections:[string,string][];current:string;index:Record<string,IndexItem[]>;fr:boolean;tr:(s:string)=>string;onPick:()=>void}){
+  const [open,setOpen]=useState<string|null>(null);
+  const [search,setSearch]=useState<Record<string,string>>({});
+  return <>{sections.map(([id,label])=>{
+    const items=index[id]??[];const expanded=open===id;const q=search[id]??'';
+    const shown=expanded?items.filter(it=>hit(q,it.label)):[];
+    return <div key={id} className={'guide-nav-group'+(current===id?' is-current':'')+(expanded?' is-open':'')}>
+      <div className="guide-nav-row">
+        <a className={current===id?'active':''} href={'#'+id} aria-current={current===id?'page':undefined} onClick={onPick}>{tr(label)}</a>
+        {items.length>0&&<button type="button" className="guide-nav-arrow" aria-expanded={expanded} aria-label={(expanded?(fr?'Replier ':'Collapse '):(fr?'Dérouler ':'Expand '))+tr(label)} onClick={()=>setOpen(expanded?null:id)}><span aria-hidden="true">›</span></button>}
+      </div>
+      {expanded&&<div className="guide-nav-list">
+        <input type="search" value={q} onChange={e=>setSearch(s=>({...s,[id]:e.target.value}))} placeholder={(fr?'Chercher dans ':'Search in ')+tr(label).toLowerCase()} aria-label={(fr?'Chercher dans ':'Search in ')+tr(label)} autoFocus/>
+        <ul>{shown.slice(0,80).map(it=><li key={it.href+it.label}><a href={it.href} onClick={onPick}>{it.label}</a></li>)}
+          {!shown.length&&<li className="is-empty">{fr?'Aucun résultat':'No results'}</li>}</ul>
+        <small>{shown.length} / {items.length}</small>
+      </div>}
+    </div>;
+  })}</>;
+}
+
+/** Recherche générale, dans tout le site, depuis l'en-tête. */
+export function GlobalSearch({index,labels,fr}:{index:Record<string,IndexItem[]>;labels:Record<string,string>;fr:boolean}){
+  const [q,setQ]=useState(''),[focus,setFocus]=useState(false);
+  const all=useMemo(()=>Object.values(index).flat(),[index]);
+  const hits=q.trim().length<2?[]:all.filter(it=>hit(q,it.label)).slice(0,12);
+  const pick=()=>{setQ('');setFocus(false);};
+  return <div className={'global-search'+(focus&&hits.length?' has-results':'')} role="search">
+    <input type="search" value={q} onChange={e=>setQ(e.target.value)} onFocus={()=>setFocus(true)} onBlur={()=>window.setTimeout(()=>setFocus(false),180)} onKeyDown={e=>{if(e.key==='Enter'&&hits[0]){location.hash=hits[0].href.slice(1);pick();}if(e.key==='Escape')pick();}} placeholder={fr?'Chercher dans tout le site':'Search the whole site'} aria-label={fr?'Chercher dans tout le site':'Search the whole site'}/>
+    {focus&&q.trim().length>=2&&<ul className="global-search-results">
+      {hits.map(it=><li key={it.href+it.label}><a href={it.href} onMouseDown={e=>e.preventDefault()} onClick={pick}><span>{it.label}</span><small>{labels[it.section]??it.section}</small></a></li>)}
+      {!hits.length&&<li className="is-empty">{fr?'Aucun résultat':'No results'}</li>}
+    </ul>}
+  </div>;
+}

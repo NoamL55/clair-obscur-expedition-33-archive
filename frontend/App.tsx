@@ -8,6 +8,7 @@ import SceneBand from './components/SceneBand';
 import VideoLinks from './components/VideoLinks';
 const sectionVideos:Record<string,'bosses'|'collectibles'|'atlas'|'bestiary'>={boss:'bosses',collections:'collectibles',atlas:'atlas',bestiaire:'bestiary'};
 import {useI18n,localizeCatalog} from './i18n';
+import {buildIndex,SectionNav,GlobalSearch} from './components/SiteIndex';
 import {lazy,Suspense,useEffect,useState,useMemo,type CSSProperties} from 'react';
 import {useCatalog} from './useCatalog';
 import type {Section} from './types';
@@ -34,7 +35,8 @@ function route(){const [raw,params]=location.hash.slice(1).split('?');return {se
 export default function App(){const {tr,locale,setLocale}=useI18n();
   const {data:rawData,error,mode}=useCatalog();
   const data=useMemo(()=>rawData?localizeCatalog(rawData,locale):null,[rawData,locale]);
-  const [current,setCurrent]=useState(route),[query,setQuery]=useState(''),[picto,setPicto]=useState<string|null>(null);
+  const siteIndex=useMemo(()=>buildIndex(data,locale==='fr'),[data,locale]);
+  const [current,setCurrent]=useState(route),[query,setQuery]=useState(()=>route().params.get('q')??''),[picto,setPicto]=useState<string|null>(()=>route().section==='pictos'?route().params.get('picto'):null);
   const [motion,setMotion]=useState(()=>!matchMedia('(prefers-reduced-motion: reduce)').matches);
   const immersive=(section:string)=>['accueil','personnages','boss'].includes(section);
   const wide=()=>matchMedia('(min-width:1100px)').matches;
@@ -45,7 +47,7 @@ export default function App(){const {tr,locale,setLocale}=useI18n();
   useEffect(()=>{document.documentElement.dataset.view=immersive(current.section)?'immersive':'page';},[current.section]);
   const [explore,setExplore]=useState(false),[moon,setMoon]=useState(false),[zoom,setZoom]=useState(35),[burst,setBurst]=useState(0),[menuOpen,setMenuOpen]=useState(false);
   useEffect(()=>{
-    const listener=()=>{const next=route();setCurrent(next);setQuery('');setPicto(null);setExplore(false);setMenuOpen(false);requestAnimationFrame(()=>next.section==='personnages'||next.section==='accueil'?window.scrollTo({top:0,behavior:'instant'}):document.querySelector('#guide')?.scrollIntoView({behavior:'instant'}));};
+    const listener=()=>{const next=route();setCurrent(next);setQuery(next.params.get('q')??'');setPicto(next.section==='pictos'?next.params.get('picto'):null);setExplore(false);setMenuOpen(false);requestAnimationFrame(()=>next.section==='personnages'||next.section==='accueil'?window.scrollTo({top:0,behavior:'instant'}):document.querySelector('#guide')?.scrollIntoView({behavior:'instant'}));};
     window.addEventListener('hashchange',listener);
     const media=matchMedia('(prefers-reduced-motion: reduce)');const reduce=()=>{if(media.matches)setMotion(false);};media.addEventListener('change',reduce);
     return()=>{window.removeEventListener('hashchange',listener);media.removeEventListener('change',reduce);};
@@ -62,9 +64,9 @@ export default function App(){const {tr,locale,setLocale}=useI18n();
     <header className="site-header">
       <span className="header-edition">{tr("LE CARNET DES")}<br/><strong>{tr("EXPÉDITIONNAIRES")}</strong></span>
       <div className="brand-cluster"><a className="brand" href="#accueil" aria-label={locale==='fr'?'L’Archive — Accueil':'The Archive — Home'}><span>{tr("L’ARCHIVE")}<small>{tr("CLAIR OBSCUR · EXPEDITION 33")}</small></span></a><div className="brand-utilities"><div className="language-switch" role="group" aria-label={locale==='fr'?'Langue du site':'Website language'}>{(['fr','en'] as const).map(lang=><button key={lang} lang={lang} aria-pressed={locale===lang} onClick={()=>setLocale(lang)}>{lang.toUpperCase()}</button>)}</div><MusicPlayer/></div></div>
-      <div className="header-actions"><button className="archive-menu-toggle" type="button" aria-expanded={navOpen} aria-controls="guide-nav" aria-label={navOpen?(locale==='fr'?'Fermer les rubriques':'Close sections'):(locale==='fr'?'Ouvrir les rubriques':'Open sections')} onClick={()=>{setNavOpen(v=>!v);setMenuOpen(false);}}><span/><span/><span/></button></div>
+      <div className="header-actions"><GlobalSearch index={siteIndex} labels={Object.fromEntries(sections.map(([id,l])=>[id,tr(l)]))} fr={locale==='fr'}/><button className="archive-menu-toggle" type="button" aria-expanded={navOpen} aria-controls="guide-nav" aria-label={navOpen?(locale==='fr'?'Fermer les rubriques':'Close sections'):(locale==='fr'?'Ouvrir les rubriques':'Open sections')} onClick={()=>{setNavOpen(v=>!v);setMenuOpen(false);}}><span/><span/><span/></button></div>
       <div id="archive-menu" className={'archive-menu'+(menuOpen?' is-open':'')} aria-hidden={!menuOpen}><div className="archive-menu-heading"><span>{locale==='fr'?'RÉGLAGES DE L’ARCHIVE':'ARCHIVE SETTINGS'}</span><button type="button" onClick={()=>setMenuOpen(false)} aria-label={locale==='fr'?'Fermer le menu':'Close menu'}>×</button></div><button type="button" onClick={()=>setMotion(value=>!value)} aria-pressed={motion}>{locale==='fr'?'Immersion animée':'Animated immersion'} <b>{motion?'ON':'OFF'}</b></button><button type="button" onClick={()=>setMoon(value=>!value)} aria-pressed={moon}>{locale==='fr'?'Lumière lunaire':'Moonlight'} <b>{moon?'ON':'OFF'}</b></button><button type="button" onClick={()=>{setExplore(true);setMenuOpen(false);}}>{locale==='fr'?'Ouvrir la Toile':'Open the Canvas'} <b>↗</b></button><div className="archive-menu-links"><a href="#credits">{locale==='fr'?'Crédits':'Credits'}</a>{legalPages.map(([id,label])=><a key={id} href={'#'+id}>{tr(label)}</a>)}</div></div>
-      <nav id="guide-nav" className="guide-nav" aria-label={tr("Rubriques du guide")}>{tr(sections.map(([id,label])=><a key={id} className={current.section===id?'active':''} href={'#'+id} aria-current={current.section===id?'page':undefined} onClick={()=>{if(!wide())setNavOpen(false);}}>{tr(label)}</a>))}<button type="button" className="guide-nav-settings" aria-expanded={menuOpen} aria-controls="archive-menu" onClick={()=>setMenuOpen(v=>!v)}>{locale==='fr'?'Réglages et informations':'Settings and information'}</button></nav>
+      <nav id="guide-nav" className="guide-nav" aria-label={tr("Rubriques du guide")}><SectionNav sections={sections} current={current.section} index={siteIndex} fr={locale==='fr'} tr={tr} onPick={()=>{if(!wide())setNavOpen(false);}}/><button type="button" className="guide-nav-settings" aria-expanded={menuOpen} aria-controls="archive-menu" onClick={()=>setMenuOpen(v=>!v)}>{locale==='fr'?'Réglages et informations':'Settings and information'}</button></nav>
     </header>
     <main>{(current.section==='accueil'||current.section==='personnages')&&<CharacterGateway key={current.section} motion={motion} data={data} initial={current.params.get('perso')??''} showPrelude={current.section==='accueil'}/>}
       {current.section==='accueil'&&<WorldDive motion={motion}/>}
@@ -78,7 +80,7 @@ export default function App(){const {tr,locale,setLocale}=useI18n();
           {tr(current.section==='atlas'&&<Atlas data={data} query={query} initial={current.params.get('region')??''} initialMap={current.params.get('map')??undefined} initialPicto={current.params.get('picto')??undefined} onPicto={setPicto}/>)}
           {current.section==='chapitres'&&<Chapters/>}
           {current.section==='collections'&&<Collectibles query={query} initial={current.params.get('objet')??''} initialCharacter={current.params.get('perso')??''}/>}
-          {tr(current.section==='boss'&&<Bosses data={data} query={query}/>)}
+          {tr(current.section==='boss'&&<Bosses key={current.params.get('boss')??''} data={data} query={query} initial={current.params.get('boss')??''}/>)}
           {tr(current.section==='bestiaire'&&<Bestiary data={data} query={query}/>)}
           {tr(current.section==='astuces'&&<Tips data={data} query={query}/>)}
           {current.section==='gestrals'&&<Gestrals query={query}/>}
