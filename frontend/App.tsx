@@ -44,7 +44,7 @@ export default function App(){const {tr,locale,setLocale}=useI18n();
   useEffect(()=>{setNavOpen(wide()&&!immersive(current.section));},[current.section]);
   useEffect(()=>{const h=document.querySelector<HTMLElement>('.site-header');if(!h)return;const set=()=>document.documentElement.style.setProperty('--chrome-h',h.offsetHeight+'px');set();const ro=new ResizeObserver(set);ro.observe(h);return()=>ro.disconnect();},[]);
   // Vues immersives : l'en-tête flotte, transparent, au-dessus de l'image, sans coupure.
-  useEffect(()=>{document.documentElement.dataset.view=immersive(current.section)?'immersive':'page';},[current.section]);
+  useEffect(()=>{document.documentElement.dataset.view=immersive(current.section)?'immersive':'page';document.documentElement.dataset.section=current.section;},[current.section]);
   const [explore,setExplore]=useState(false),[moon,setMoon]=useState(false),[zoom,setZoom]=useState(35),[burst,setBurst]=useState(0),[menuOpen,setMenuOpen]=useState(false);
   useEffect(()=>{
     const listener=()=>{const next=route();setCurrent(next);setQuery(next.params.get('q')??'');setPicto(next.section==='pictos'?next.params.get('picto'):null);setExplore(false);setMenuOpen(false);requestAnimationFrame(()=>next.section==='personnages'||next.section==='accueil'?window.scrollTo({top:0,behavior:'instant'}):document.querySelector('#guide')?.scrollIntoView({behavior:'instant'}));};
