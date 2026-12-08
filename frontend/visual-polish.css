@@ -462,3 +462,20 @@ html[data-view=immersive] .boss-journey-panel[data-fx=tower],html[data-view=imme
 .global-search input:focus{border-bottom-color:#f6dfa8;background:#0a0d10e6;box-shadow:0 8px 18px -10px #d8b87288}
 .global-search input::-webkit-search-cancel-button{filter:sepia(1) saturate(3) hue-rotate(5deg)}
 html[data-section=personnages] .app-shell>main{padding-top:var(--chrome-h,62px)}
+/* Merci : portraits des fondateurs et des musiciens, puis album légendé de l'équipe. */
+.thanks-portraits{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:28px;max-width:1180px;margin:40px auto 64px;padding:0 20px}
+.thanks-portrait{display:grid;grid-template-columns:minmax(0,190px) 1fr;gap:22px;align-items:start;padding:20px;background:rgba(14,12,10,.72);border-top:2px solid #b8943f}
+.thanks-portrait figure{margin:0}
+.thanks-portrait img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 25%;display:block;filter:sepia(.15) contrast(1.05)}
+.thanks-portrait figcaption{font-size:.68rem;opacity:.6;margin-top:6px}
+.thanks-portrait small{color:#d8b872;font-style:italic;letter-spacing:.02em}
+.thanks-portrait h3{font-size:1.6rem;margin:4px 0 10px}
+.thanks-portrait p{line-height:1.6;margin:0 0 12px}
+.thanks-album{columns:3 300px;column-gap:16px;max-width:1240px;margin:40px auto 64px;padding:0 20px}
+.thanks-album figure{break-inside:avoid;margin:0 0 16px;background:rgba(14,12,10,.72)}
+.thanks-album img{width:100%;display:block}
+.thanks-album figcaption{padding:10px 12px 12px;display:grid;gap:4px}
+.thanks-album figcaption span{line-height:1.45}
+.thanks-album figcaption small{font-size:.68rem;opacity:.6}
+@media (max-width:560px){.thanks-portrait{grid-template-columns:1fr}.thanks-portrait img{aspect-ratio:4/3}}
+.thanks-portrait:first-child img{object-position:80% 25%}
