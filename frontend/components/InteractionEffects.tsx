@@ -28,9 +28,9 @@ export default function InteractionEffects({motion}:{motion:boolean}) {
       }
     };
     // « Gommage » : à chaque changement de rubrique, quelques pétales dorés s'envolent puis disparaissent.
-    let lastSection=location.hash.split('?')[0];
+    let lastSection=location.pathname;
     const gommage=()=>{
-      const section=location.hash.split('?')[0];if(section===lastSection)return;lastSection=section;
+      const section=location.pathname;if(section===lastSection)return;lastSection=section;
       for(let i=0;i<22;i++){
         const petal=document.createElement('i');petal.className='gommage-petal';petal.setAttribute('aria-hidden','true');
         petal.style.left=(5+Math.random()*90)+'vw';petal.style.top=(55+Math.random()*40)+'vh';document.body.appendChild(petal);
@@ -40,8 +40,8 @@ export default function InteractionEffects({motion}:{motion:boolean}) {
       }
     };
     document.addEventListener('pointermove',move,{passive:true});document.addEventListener('click',click);
-    window.addEventListener('hashchange',gommage);
-    return()=>{reset();document.removeEventListener('pointermove',move);document.removeEventListener('click',click);window.removeEventListener('hashchange',gommage);document.querySelectorAll('.gommage-petal').forEach(e=>e.remove());document.querySelectorAll('.paint-spark').forEach(e=>e.remove());};
+    const later=()=>requestAnimationFrame(gommage);window.addEventListener('hashchange',later);window.addEventListener('popstate',later);
+    return()=>{reset();document.removeEventListener('pointermove',move);document.removeEventListener('click',click);window.removeEventListener('hashchange',later);window.removeEventListener('popstate',later);document.querySelectorAll('.gommage-petal').forEach(e=>e.remove());document.querySelectorAll('.paint-spark').forEach(e=>e.remove());};
   },[motion]);
   return null;
 }

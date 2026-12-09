@@ -31,7 +31,7 @@ const scenes={drafts:'/images/renoir-drafts.webp',tower:'/images/endless-tower-m
 export default function Bosses({data,query,initial=''}:{data:Catalog;query:string;initial?:string}){
  const {tr,locale}=useI18n(),fr=locale==='fr';
  const [view,setView]=useState<View>('parcours');
- const [selected,setSelected]=useState<Boss|Enemy|null>(()=>initial?data.bosses.find(b=>b.id===initial)??null:null);
+ const [selected,setSelected]=useState<Boss|Enemy|null>(()=>initial?data.bosses.find(b=>b.id===initial)??(data.bossIndex?.find(b=>b.id===initial) as Boss|undefined)??null:null);
  const [journeyIndex,setJourneyIndex]=useState(0);
  const [simonOn,setSimonOn]=useState(false);
  const [towerStage,setTowerStage]=useState(1),[towerTrial,setTowerTrial]=useState(1);

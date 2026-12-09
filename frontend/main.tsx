@@ -18,5 +18,5 @@ import './character-scroll-story.css';
 import './boss-story.css';
 import './gestral-guide.css';
 // Le mode de vue (immersif ou page) est posé avant le premier affichage : posé après, il faisait remonter tout le contenu.
-{const section=location.hash.slice(1).split('?')[0]||'accueil';const root=document.documentElement;root.dataset.section=section;root.dataset.view=['accueil','personnages','boss'].includes(section)?'immersive':'page';}
+{const section=location.hash.slice(1).split('?')[0]||location.pathname.slice(1).split('/')[0]||'accueil';const root=document.documentElement;root.dataset.section=section;root.dataset.view=['accueil','personnages','boss'].includes(section)?'immersive':'page';}
 createRoot(document.getElementById('root')!).render(<React.StrictMode><LanguageProvider><App /></LanguageProvider></React.StrictMode>);
