@@ -643,8 +643,8 @@
     },
     {
       "id": "glass-canon",
-      "name": "Glass Canon",
-      "nameEn": "Glass Canon",
+      "name": "Glass Cannon",
+      "nameEn": "Glass Cannon",
       "category": "Offensif",
       "cost": 10,
       "effect": "+25 % de dégâts infligés et subis.",
@@ -3922,9 +3922,9 @@
       "immunities": [],
       "absorbs": [],
       "weakpoint": null,
-      "region": null,
+      "region": "Prairies printanières",
       "attacks": null,
-      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/513915",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
       "confidence": "high"
     },
     {
@@ -3940,7 +3940,7 @@
       "weakpoint": null,
       "region": null,
       "attacks": null,
-      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/513915",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
       "confidence": "high"
     },
     {
@@ -3960,7 +3960,7 @@
       "weakpoint": null,
       "region": null,
       "attacks": null,
-      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/513915",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
       "confidence": "high"
     },
     {
@@ -3980,7 +3980,7 @@
       "weakpoint": null,
       "region": null,
       "attacks": null,
-      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/513915",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
       "confidence": "high"
     },
     {
@@ -3999,7 +3999,23 @@
       "weakpoint": null,
       "region": null,
       "attacks": null,
-      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/513915",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "bourgeon",
+      "name": "Bourgeon",
+      "nameEn": "Bourgeon",
+      "weaknesses": [
+        "Foudre"
+      ],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
       "confidence": "high"
     },
     {
@@ -4017,7 +4033,7 @@
       "weakpoint": null,
       "region": null,
       "attacks": null,
-      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/513915",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
       "confidence": "high"
     },
     {
@@ -4033,7 +4049,7 @@
       "weakpoint": null,
       "region": null,
       "attacks": null,
-      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/513915",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
       "confidence": "high"
     },
     {
@@ -4043,13 +4059,15 @@
       "weaknesses": [
         "Feu"
       ],
-      "resistances": [],
+      "resistances": [
+        "Foudre"
+      ],
       "immunities": [],
       "absorbs": [],
       "weakpoint": null,
       "region": null,
       "attacks": null,
-      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/513915",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
       "confidence": "high"
     },
     {
@@ -4070,7 +4088,7 @@
       "weakpoint": null,
       "region": null,
       "attacks": null,
-      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/513915",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
       "confidence": "high"
     },
     {
@@ -4086,9 +4104,9 @@
       "immunities": [],
       "absorbs": [],
       "weakpoint": null,
-      "region": null,
+      "region": "Champ de bataille oublié",
       "attacks": null,
-      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/513915",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
       "confidence": "high"
     },
     {
@@ -4107,7 +4125,7 @@
       "weakpoint": null,
       "region": null,
       "attacks": null,
-      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/513915",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
       "confidence": "high"
     },
     {
@@ -4127,7 +4145,829 @@
       "weakpoint": null,
       "region": null,
       "attacks": null,
-      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/513915",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-abbest",
+      "name": "Chromatic Abbest",
+      "nameEn": "Chromatic Abbest",
+      "weaknesses": [
+        "Lumière",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Physique"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-aberration",
+      "name": "Chromatic Aberration",
+      "nameEn": "Chromatic Aberration",
+      "weaknesses": [],
+      "resistances": [
+        "Ténèbres"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-ballet",
+      "name": "Chromatic Ballet",
+      "nameEn": "Chromatic Ballet",
+      "weaknesses": [
+        "Glace",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Terre",
+        "Lumière"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-benisseur",
+      "name": "Chromatic Bénisseur",
+      "nameEn": "Chromatic Bénisseur",
+      "weaknesses": [
+        "Glace",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Terre",
+        "Lumière"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-boucheclier",
+      "name": "Chromatic Boucheclier",
+      "nameEn": "Chromatic Boucheclier",
+      "weaknesses": [
+        "Feu",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Glace"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-bourgeon",
+      "name": "Chromatic Bourgeon",
+      "nameEn": "Chromatic Bourgeon",
+      "weaknesses": [],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "medium"
+    },
+    {
+      "id": "chromatic-braseleur",
+      "name": "Chromatic Braseleur",
+      "nameEn": "Chromatic Braseleur",
+      "weaknesses": [
+        "Glace"
+      ],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [
+        "Feu"
+      ],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-bruler",
+      "name": "Chromatic Bruler",
+      "nameEn": "Chromatic Bruler",
+      "weaknesses": [
+        "Feu",
+        "Glace",
+        "Terre",
+        "Foudre",
+        "Lumière",
+        "Ténèbres"
+      ],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-catapult-sakapatate",
+      "name": "Chromatic Catapult Sakapatate",
+      "nameEn": "Chromatic Catapult Sakapatate",
+      "weaknesses": [
+        "Feu"
+      ],
+      "resistances": [
+        "Foudre"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-ceramic-chevaliere",
+      "name": "Chromatic Ceramic Chevalière",
+      "nameEn": "Chromatic Ceramic Chevalière",
+      "weaknesses": [
+        "Feu",
+        "Glace",
+        "Foudre",
+        "Terre",
+        "Ténèbres",
+        "Lumière"
+      ],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-chalier",
+      "name": "Chromatic Chalier",
+      "nameEn": "Chromatic Chalier",
+      "weaknesses": [
+        "Lumière"
+      ],
+      "resistances": [
+        "Ténèbres"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-chapelier",
+      "name": "Chromatic Chapelier",
+      "nameEn": "Chromatic Chapelier",
+      "weaknesses": [],
+      "resistances": [],
+      "immunities": [
+        "Ténèbres",
+        "Lumière"
+      ],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-cruler",
+      "name": "Chromatic Cruler",
+      "nameEn": "Chromatic Cruler",
+      "weaknesses": [
+        "Foudre"
+      ],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-danseuse",
+      "name": "Chromatic Danseuse",
+      "nameEn": "Chromatic Danseuse",
+      "weaknesses": [
+        "Glace"
+      ],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [
+        "Feu"
+      ],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-demineur",
+      "name": "Chromatic Démineur",
+      "nameEn": "Chromatic Démineur",
+      "weaknesses": [
+        "Glace"
+      ],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [
+        "Feu"
+      ],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-dualliste",
+      "name": "Chromatic Dualliste",
+      "nameEn": "Chromatic Dualliste",
+      "weaknesses": [
+        "Lumière"
+      ],
+      "resistances": [
+        "Feu",
+        "Ténèbres"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-echassier",
+      "name": "Chromatic Échassier",
+      "nameEn": "Chromatic Échassier",
+      "weaknesses": [
+        "Feu"
+      ],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-eveque",
+      "name": "Chromatic Évêque",
+      "nameEn": "Chromatic Évêque",
+      "weaknesses": [
+        "Glace"
+      ],
+      "resistances": [
+        "Physique",
+        "Feu",
+        "Foudre",
+        "Ténèbres",
+        "Lumière"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-gargant",
+      "name": "Chromatic Gargant",
+      "nameEn": "Chromatic Gargant",
+      "weaknesses": [
+        "Feu"
+      ],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [
+        "Glace"
+      ],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-gault",
+      "name": "Chromatic Gault",
+      "nameEn": "Chromatic Gault",
+      "weaknesses": [
+        "Feu"
+      ],
+      "resistances": [
+        "Glace",
+        "Foudre",
+        "Lumière",
+        "Ténèbres"
+      ],
+      "immunities": [],
+      "absorbs": [
+        "Terre"
+      ],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-glaise",
+      "name": "Chromatic Glaise",
+      "nameEn": "Chromatic Glaise",
+      "weaknesses": [
+        "Feu",
+        "Glace"
+      ],
+      "resistances": [
+        "Foudre"
+      ],
+      "immunities": [],
+      "absorbs": [
+        "Terre"
+      ],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-glissando",
+      "name": "Chromatic Glissando",
+      "nameEn": "Chromatic Glissando",
+      "weaknesses": [
+        "Glace",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Terre",
+        "Lumière"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-goblu",
+      "name": "Chromatic Goblu",
+      "nameEn": "Chromatic Goblu",
+      "weaknesses": [
+        "Foudre"
+      ],
+      "resistances": [
+        "Glace"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-gold-chevaliere",
+      "name": "Chromatic Gold Chevalière",
+      "nameEn": "Chromatic Gold Chevalière",
+      "weaknesses": [
+        "Lumière",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Feu",
+        "Glace"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-greatsword-cultist",
+      "name": "Chromatic Greatsword Cultist",
+      "nameEn": "Chromatic Greatsword Cultist",
+      "weaknesses": [
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Lumière"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-hexga",
+      "name": "Chromatic Hexga",
+      "nameEn": "Chromatic Hexga",
+      "weaknesses": [
+        "Glace"
+      ],
+      "resistances": [
+        "Feu"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-jar",
+      "name": "Chromatic Jar",
+      "nameEn": "Chromatic Jar",
+      "weaknesses": [
+        "Feu",
+        "Glace",
+        "Terre",
+        "Foudre"
+      ],
+      "resistances": [
+        "Physique"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-lancelier",
+      "name": "Chromatic Lancelier",
+      "nameEn": "Chromatic Lancelier",
+      "weaknesses": [
+        "Glace"
+      ],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-luster",
+      "name": "Chromatic Luster",
+      "nameEn": "Chromatic Luster",
+      "weaknesses": [
+        "Foudre"
+      ],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [
+        "Feu"
+      ],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-mage-cultist",
+      "name": "Chromatic Mage Cultist",
+      "nameEn": "Chromatic Mage Cultist",
+      "weaknesses": [
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Lumière"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-moissonneuse",
+      "name": "Chromatic Moissonneuse",
+      "nameEn": "Chromatic Moissonneuse",
+      "weaknesses": [
+        "Feu",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Glace"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-orphelin",
+      "name": "Chromatic Orphelin",
+      "nameEn": "Chromatic Orphelin",
+      "weaknesses": [
+        "Terre"
+      ],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-pelerin",
+      "name": "Chromatic Pèlerin",
+      "nameEn": "Chromatic Pèlerin",
+      "weaknesses": [
+        "Feu"
+      ],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [
+        "Glace"
+      ],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-potier",
+      "name": "Chromatic Potier",
+      "nameEn": "Chromatic Potier",
+      "weaknesses": [],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "medium"
+    },
+    {
+      "id": "chromatic-ramasseur",
+      "name": "Chromatic Ramasseur",
+      "nameEn": "Chromatic Ramasseur",
+      "weaknesses": [
+        "Lumière"
+      ],
+      "resistances": [
+        "Ténèbres"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-ranger-sakapatate",
+      "name": "Chromatic Ranger Sakapatate",
+      "nameEn": "Chromatic Ranger Sakapatate",
+      "weaknesses": [],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "medium"
+    },
+    {
+      "id": "chromatic-reaper-cultist",
+      "name": "Chromatic Reaper Cultist",
+      "nameEn": "Chromatic Reaper Cultist",
+      "weaknesses": [
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Lumière"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-robust-sakapatate",
+      "name": "Chromatic Robust Sakapatate",
+      "nameEn": "Chromatic Robust Sakapatate",
+      "weaknesses": [
+        "Feu"
+      ],
+      "resistances": [
+        "Foudre"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-sapling",
+      "name": "Chromatic Sapling",
+      "nameEn": "Chromatic Sapling",
+      "weaknesses": [
+        "Lumière"
+      ],
+      "resistances": [
+        "Feu",
+        "Glace",
+        "Terre",
+        "Foudre"
+      ],
+      "immunities": [],
+      "absorbs": [
+        "Ténèbres"
+      ],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-stalact",
+      "name": "Chromatic Stalact",
+      "nameEn": "Chromatic Stalact",
+      "weaknesses": [
+        "Glace"
+      ],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [
+        "Feu"
+      ],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-steel-chevaliere",
+      "name": "Chromatic Steel Chevalière",
+      "nameEn": "Chromatic Steel Chevalière",
+      "weaknesses": [
+        "Physique"
+      ],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-troubadour",
+      "name": "Chromatic Troubadour",
+      "nameEn": "Chromatic Troubadour",
+      "weaknesses": [
+        "Lumière"
+      ],
+      "resistances": [
+        "Ténèbres"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-ultimate-sakapatate",
+      "name": "Chromatic Ultimate Sakapatate",
+      "nameEn": "Chromatic Ultimate Sakapatate",
+      "weaknesses": [
+        "Feu"
+      ],
+      "resistances": [
+        "Foudre"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-veilleur",
+      "name": "Chromatic Veilleur",
+      "nameEn": "Chromatic Veilleur",
+      "weaknesses": [
+        "Foudre",
+        "Lumière"
+      ],
+      "resistances": [
+        "Ténèbres"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "chromatic-volester",
+      "name": "Chromatic Volester",
+      "nameEn": "Chromatic Volester",
+      "weaknesses": [
+        "Glace"
+      ],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
       "confidence": "high"
     },
     {
@@ -4145,7 +4985,7 @@
       "weakpoint": null,
       "region": null,
       "attacks": null,
-      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/513915",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
       "confidence": "high"
     },
     {
@@ -4164,7 +5004,7 @@
       "weakpoint": null,
       "region": null,
       "attacks": null,
-      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/513915",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
       "confidence": "high"
     },
     {
@@ -4180,7 +5020,25 @@
       "weakpoint": null,
       "region": null,
       "attacks": null,
-      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/513915",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "danseuse",
+      "name": "Danseuse",
+      "nameEn": "Danseuse",
+      "weaknesses": [
+        "Glace"
+      ],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [
+        "Feu"
+      ],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
       "confidence": "high"
     },
     {
@@ -4196,7 +5054,25 @@
       "weakpoint": null,
       "region": null,
       "attacks": null,
-      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/513915",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "dualsword-cultist",
+      "name": "Dualsword Cultist",
+      "nameEn": "Dualsword Cultist",
+      "weaknesses": [
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Lumière"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
       "confidence": "high"
     },
     {
@@ -4212,7 +5088,115 @@
       "weakpoint": null,
       "region": null,
       "attacks": null,
-      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/513915",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "eveque",
+      "name": "Évêque",
+      "nameEn": "Évêque",
+      "weaknesses": [
+        "Glace"
+      ],
+      "resistances": [
+        "Terre"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "flame-eveque",
+      "name": "Flame Évêque",
+      "nameEn": "Flame Évêque",
+      "weaknesses": [
+        "Glace"
+      ],
+      "resistances": [
+        "Physique",
+        "Foudre",
+        "Terre",
+        "Ténèbres",
+        "Lumière"
+      ],
+      "immunities": [],
+      "absorbs": [
+        "Feu"
+      ],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "frost-eveque",
+      "name": "Frost Évêque",
+      "nameEn": "Frost Évêque",
+      "weaknesses": [
+        "Foudre"
+      ],
+      "resistances": [
+        "Physique",
+        "Feu",
+        "Terre",
+        "Ténèbres",
+        "Lumière"
+      ],
+      "immunities": [],
+      "absorbs": [
+        "Glace"
+      ],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "thunder-eveque",
+      "name": "Thunder Évêque",
+      "nameEn": "Thunder Évêque",
+      "weaknesses": [
+        "Terre"
+      ],
+      "resistances": [
+        "Physique",
+        "Feu",
+        "Glace",
+        "Ténèbres",
+        "Lumière"
+      ],
+      "immunities": [],
+      "absorbs": [
+        "Foudre"
+      ],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "gargant",
+      "name": "Gargant",
+      "nameEn": "Gargant",
+      "weaknesses": [
+        "Feu"
+      ],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [
+        "Glace"
+      ],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
       "confidence": "high"
     },
     {
@@ -4233,7 +5217,7 @@
       "weakpoint": null,
       "region": null,
       "attacks": null,
-      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/513915",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
       "confidence": "high"
     },
     {
@@ -4254,7 +5238,7 @@
       "weakpoint": null,
       "region": null,
       "attacks": null,
-      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/513915",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
       "confidence": "high"
     },
     {
@@ -4274,7 +5258,7 @@
       "weakpoint": null,
       "region": null,
       "attacks": null,
-      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/513915",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
       "confidence": "high"
     },
     {
@@ -4284,13 +5268,31 @@
       "weaknesses": [
         "Ténèbres"
       ],
+      "resistances": [
+        "Lumière"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "grown-bourgeon",
+      "name": "Grown Bourgeon",
+      "nameEn": "Grown Bourgeon",
+      "weaknesses": [
+        "Foudre"
+      ],
       "resistances": [],
       "immunities": [],
       "absorbs": [],
       "weakpoint": null,
       "region": null,
       "attacks": null,
-      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/513915",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
       "confidence": "high"
     },
     {
@@ -4308,7 +5310,7 @@
       "weakpoint": null,
       "region": null,
       "attacks": null,
-      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/513915",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
       "confidence": "high"
     },
     {
@@ -4329,7 +5331,7 @@
       "weakpoint": null,
       "region": null,
       "attacks": null,
-      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/513915",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
       "confidence": "high"
     },
     {
@@ -4345,7 +5347,389 @@
       "weakpoint": "Orbe lumineux sur la tête.",
       "region": "Vallons fleuris / Monolithe",
       "attacks": null,
-      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/520424",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "luster",
+      "name": "Luster",
+      "nameEn": "Luster",
+      "weaknesses": [
+        "Foudre"
+      ],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": "Eaux volantes",
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "mage-cultist",
+      "name": "Mage Cultist",
+      "nameEn": "Mage Cultist",
+      "weaknesses": [
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Lumière"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "moissonneuse",
+      "name": "Moissonneuse",
+      "nameEn": "Moissonneuse",
+      "weaknesses": [
+        "Feu",
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Glace"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "noire",
+      "name": "Noire",
+      "nameEn": "Noire",
+      "weaknesses": [
+        "Lumière"
+      ],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [
+        "Ténèbres"
+      ],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "obscur",
+      "name": "Obscur",
+      "nameEn": "Obscur",
+      "weaknesses": [
+        "Lumière"
+      ],
+      "resistances": [],
+      "immunities": [
+        "Ténèbres"
+      ],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "orphelin",
+      "name": "Orphelin",
+      "nameEn": "Orphelin",
+      "weaknesses": [
+        "Terre"
+      ],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "pelerin",
+      "name": "Pèlerin",
+      "nameEn": "Pèlerin",
+      "weaknesses": [
+        "Feu"
+      ],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [
+        "Glace"
+      ],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "portier",
+      "name": "Portier",
+      "nameEn": "Portier",
+      "weaknesses": [
+        "Glace"
+      ],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "potier",
+      "name": "Potier",
+      "nameEn": "Potier",
+      "weaknesses": [
+        "Feu"
+      ],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [
+        "Terre"
+      ],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "ramasseur",
+      "name": "Ramasseur",
+      "nameEn": "Ramasseur",
+      "weaknesses": [
+        "Lumière"
+      ],
+      "resistances": [
+        "Ténèbres"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "ranger-sakapatate",
+      "name": "Ranger Sakapatate",
+      "nameEn": "Ranger Sakapatate",
+      "weaknesses": [
+        "Feu"
+      ],
+      "resistances": [
+        "Foudre"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "reaper-cultist",
+      "name": "Reaper Cultist",
+      "nameEn": "Reaper Cultist",
+      "weaknesses": [
+        "Ténèbres"
+      ],
+      "resistances": [
+        "Lumière"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "robust-sakapatate",
+      "name": "Robust Sakapatate",
+      "nameEn": "Robust Sakapatate",
+      "weaknesses": [
+        "Feu"
+      ],
+      "resistances": [
+        "Foudre"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "rocher",
+      "name": "Rocher",
+      "nameEn": "Rocher",
+      "weaknesses": [
+        "Glace"
+      ],
+      "resistances": [
+        "Feu"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "sapling",
+      "name": "Sapling",
+      "nameEn": "Sapling",
+      "weaknesses": [
+        "Lumière"
+      ],
+      "resistances": [
+        "Feu",
+        "Glace",
+        "Terre",
+        "Foudre"
+      ],
+      "immunities": [],
+      "absorbs": [
+        "Ténèbres"
+      ],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "scavenger",
+      "name": "Scavenger",
+      "nameEn": "Scavenger",
+      "weaknesses": [
+        "Lumière"
+      ],
+      "resistances": [
+        "Feu",
+        "Glace",
+        "Foudre",
+        "Terre"
+      ],
+      "immunities": [],
+      "absorbs": [
+        "Ténèbres"
+      ],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "stalact",
+      "name": "Stalact",
+      "nameEn": "Stalact",
+      "weaknesses": [
+        "Glace"
+      ],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [
+        "Feu"
+      ],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "steel-chevaliere",
+      "name": "Steel Chevalière",
+      "nameEn": "Steel Chevalière",
+      "weaknesses": [
+        "Physique"
+      ],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "troubadour",
+      "name": "Troubadour",
+      "nameEn": "Troubadour",
+      "weaknesses": [
+        "Lumière"
+      ],
+      "resistances": [
+        "Ténèbres"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "ultimate-sakapatate",
+      "name": "Ultimate Sakapatate",
+      "nameEn": "Ultimate Sakapatate",
+      "weaknesses": [
+        "Feu"
+      ],
+      "resistances": [
+        "Foudre"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "high"
+    },
+    {
+      "id": "veilleur",
+      "name": "Veilleur",
+      "nameEn": "Veilleur",
+      "weaknesses": [
+        "Foudre",
+        "Lumière"
+      ],
+      "resistances": [
+        "Ténèbres"
+      ],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
       "confidence": "high"
     },
     {
@@ -4361,8 +5745,36 @@
       "weakpoint": null,
       "region": null,
       "attacks": null,
-      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/513915",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
       "confidence": "high"
+    },
+    {
+      "id": "mime",
+      "name": "Mime",
+      "nameEn": "Mime",
+      "weaknesses": [],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "medium"
+    },
+    {
+      "id": "giant-sapling",
+      "name": "Giant Sapling",
+      "nameEn": "Giant Sapling",
+      "weaknesses": [],
+      "resistances": [],
+      "immunities": [],
+      "absorbs": [],
+      "weakpoint": null,
+      "region": null,
+      "attacks": null,
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/enemy-weakness-resistance-guide",
+      "confidence": "medium"
     },
     {
       "id": "barbasucette",
@@ -4422,26 +5834,6 @@
       "resistances": [],
       "immunities": [],
       "absorbs": [],
-      "weakpoint": null,
-      "region": null,
-      "attacks": null,
-      "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/513915",
-      "confidence": "high"
-    },
-    {
-      "id": "danseuse",
-      "name": "Danseuse",
-      "nameEn": "Danseuse",
-      "weaknesses": [
-        "Feu en posture Glace",
-        "Glace en posture Feu"
-      ],
-      "resistances": [],
-      "immunities": [],
-      "absorbs": [
-        "Feu en posture Feu",
-        "Glace en posture Glace"
-      ],
       "weakpoint": null,
       "region": null,
       "attacks": null,
@@ -4946,6 +6338,234 @@
       ],
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/515688",
       "confidence": "editorial"
+    },
+    {
+      "id": "lumina-points-sources",
+      "title": "D'où viennent les points de Lumina",
+      "category": "Progression",
+      "steps": [
+        "Chaque montée de niveau d'un personnage lui donne 1 point de Lumina.",
+        "Chaque Couleur de Lumina utilisée auprès du Conservateur, au camp, donne 1 point de Lumina supplémentaire.",
+        "Ramasser toutes les Couleurs de Lumina en exploration est donc la façon la plus directe d'élargir les builds sans monter de niveau."
+      ],
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/getting-started-in-clair-obscur-expedition-33-beginners-guide",
+      "confidence": "guide",
+      "versionNote": "Règle de base du jeu, inchangée par la 1.5."
+    },
+    {
+      "id": "lumina-farm-danseuse",
+      "title": "Couleurs de Lumina : les clones de la Danseuse chromatique",
+      "category": "Farm",
+      "steps": [
+        "Revenir dans le Vieux Lumière après y avoir fini l'histoire, au drapeau des ruines de la gare ; descendre en rappel : la Danseuse chromatique (boss optionnel) est en vue.",
+        "Tuer les clones qu'elle invoque sans jamais tuer le boss : chaque clone rapporte 5 Couleurs de Lumina.",
+        "Ne pas contre-attaquer la Danseuse, elle a peu de PV. Le guide rapporte environ 1 600 couleurs en une heure.",
+        "Ne marche qu'une fois par partie (à refaire en New Game+). En cas de saccades, finir le combat pour encaisser le butin avant un éventuel plantage."
+      ],
+      "sourceUrl": "https://mein-mmo.de/expedition-33-colour-of-lumina-farmen/",
+      "confidence": "guide",
+      "versionNote": "Méthode publiée en 2025 ; vérifier qu'elle fonctionne toujours sur votre version."
+    },
+    {
+      "id": "lumina-farm-renoir-drafts",
+      "title": "Couleurs de Lumina répétables : Contorsionnistes des Esquisses de Renoir",
+      "category": "Farm",
+      "steps": [
+        "Nécessite la plongée d'Esquie ; zone de fin de partie au nord de la carte (zone de mer circulaire avec un portail).",
+        "À l'entrée, descendre la rampe puis aller à gauche : trois Contorsionnistes donnent chacun 3 Couleurs de Lumina.",
+        "Viser leurs yeux en Visée libre pour de gros dégâts, puis se reposer au drapeau pour les faire réapparaître."
+      ],
+      "sourceUrl": "https://mein-mmo.de/expedition-33-colour-of-lumina-farmen/",
+      "confidence": "guide",
+      "versionNote": "Rapporté en 2025, non testé ici."
+    },
+    {
+      "id": "picto-4-battles",
+      "title": "Apprendre un Picto en 4 combats",
+      "category": "Progression",
+      "steps": [
+        "Un Picto équipé pendant 4 combats donne son effet Lumina au personnage, qui peut ensuite l'activer contre des points de Lumina sans porter le Picto.",
+        "Chaque personnage porte 3 Pictos maximum, et un Picto ne peut être porté que par un seul personnage à la fois.",
+        "Une Lumina apprise peut être activée sur plusieurs personnages ; en revanche, inutile d'activer une Lumina dont le Picto est déjà équipé.",
+        "Faire tourner les Pictos fraîchement trouvés sur des combats faciles pour les apprendre vite."
+      ],
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/getting-started-in-clair-obscur-expedition-33-beginners-guide",
+      "confidence": "guide"
+    },
+    {
+      "id": "picto-colors",
+      "title": "Lire la couleur d'un Picto",
+      "category": "Progression",
+      "steps": [
+        "Rouge : effet offensif. Bleu : défensif. Vert : soutien.",
+        "Servez-vous de ce code pour équilibrer les points de Lumina dépensés entre attaque et survie."
+      ],
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/getting-started-in-clair-obscur-expedition-33-beginners-guide",
+      "confidence": "guide"
+    },
+    {
+      "id": "parry-ap",
+      "title": "Parer rapporte des PA",
+      "category": "Combat",
+      "steps": [
+        "Chaque parade réussie donne +1 PA.",
+        "Parer tous les coups d'une séquence déclenche une contre-attaque automatique qui bloque aussi tous les dégâts.",
+        "Si une séquence vous échappe, esquivez : l'esquive est plus permissive et suffit pour l'essentiel de l'histoire."
+      ],
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/getting-started-in-clair-obscur-expedition-33-beginners-guide",
+      "confidence": "guide"
+    },
+    {
+      "id": "perfect-dodge-timing",
+      "title": "Apprendre le timing par l'esquive parfaite",
+      "category": "Combat",
+      "steps": [
+        "Esquiver au tout dernier moment affiche « PERFECT » : c'est une esquive parfaite.",
+        "Cette fenêtre correspond à peu près à celle de la parade : entraînez-vous à enchaîner les esquives parfaites avant de passer à la parade."
+      ],
+      "sourceUrl": "https://automaton-media.com/en/tips/clair-obscur-expedition-33-how-to-get-the-hang-of-dodges-parries-jumps-and-gradient-counters/",
+      "confidence": "community"
+    },
+    {
+      "id": "jump-flares",
+      "title": "Sauter au lieu d'esquiver",
+      "category": "Combat",
+      "steps": [
+        "Certaines attaques sont signalées par une lueur de saut : elles ne peuvent être ni esquivées ni parées.",
+        "Sauter au bon moment les évite et déclenche une contre-attaque sautée."
+      ],
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/getting-started-in-clair-obscur-expedition-33-beginners-guide",
+      "confidence": "guide"
+    },
+    {
+      "id": "gradient-counter",
+      "title": "Contre-gradient : quand l'écran devient gris",
+      "category": "Combat",
+      "steps": [
+        "À partir de l'acte II, des ennemis lancent des attaques de gradient, signalées par un filtre noir et blanc à l'écran.",
+        "Elles ne se parent pas avec la touche de parade : utiliser la commande de contre-gradient (RT sur manette Xbox).",
+        "Repère rapporté par des joueurs : le bon moment coïncide souvent avec la disparition du texte qui annonce l'attaque ennemie."
+      ],
+      "sourceUrl": "https://automaton-media.com/en/tips/clair-obscur-expedition-33-how-to-get-the-hang-of-dodges-parries-jumps-and-gradient-counters/",
+      "confidence": "guide"
+    },
+    {
+      "id": "gradient-attacks-charge",
+      "title": "Charger vos propres attaques de gradient",
+      "category": "Combat",
+      "steps": [
+        "La jauge de gradient se remplit quand vous dépensez des PA (5 % par PA).",
+        "Les attaques de gradient se débloquent avec le niveau de relation au camp.",
+        "Un personnage ne peut « rejouer » qu'une fois par tour."
+      ],
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/getting-started-in-clair-obscur-expedition-33-beginners-guide",
+      "confidence": "guide",
+      "versionNote": "Le niveau exact de relation requis varie selon les sources (3, 4 ou 7)."
+    },
+    {
+      "id": "free-aim-weakpoints",
+      "title": "Visée libre : points faibles et ennemis volants",
+      "category": "Combat",
+      "steps": [
+        "Les tirs en Visée libre brisent les points faibles des ennemis et touchent les ennemis volants.",
+        "La Visée libre peut être réglée en mode bascule dans les options, plus confortable que le maintien."
+      ],
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/getting-started-in-clair-obscur-expedition-33-beginners-guide",
+      "confidence": "guide"
+    },
+    {
+      "id": "weapon-upgrades",
+      "title": "Améliorer les armes avec les Catalyseurs de Chroma",
+      "category": "Progression",
+      "steps": [
+        "Après avoir rencontré le Conservateur, les Catalyseurs de Chroma permettent d'améliorer les armes au camp.",
+        "Les armes vont du niveau 1 au niveau 33 ; leurs passifs se débloquent aux niveaux 4, 10 et 20.",
+        "Trouver ou acheter un exemplaire de plus haut niveau d'une arme déjà possédée l'améliore aussi."
+      ],
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/getting-started-in-clair-obscur-expedition-33-beginners-guide",
+      "confidence": "guide"
+    },
+    {
+      "id": "camp-curator",
+      "title": "Ce que fait le Conservateur au camp",
+      "category": "Progression",
+      "steps": [
+        "Le camp s'ouvre depuis la carte du monde (croix directionnelle bas sur manette).",
+        "Le Conservateur améliore les consommables, ajoute des points de Lumina (Couleurs de Lumina) et améliore les armes.",
+        "Les relations entre personnages montent jusqu'au niveau 7 : discuter au camp à chaque occasion."
+      ],
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/getting-started-in-clair-obscur-expedition-33-beginners-guide",
+      "confidence": "guide"
+    },
+    {
+      "id": "flags-respawn",
+      "title": "Drapeaux : recharge et réapparition",
+      "category": "Farm",
+      "steps": [
+        "Se reposer à un drapeau d'expédition recharge tous les consommables mais fait réapparaître les ennemis.",
+        "C'est la base de toute boucle de farm (XP, Chroma, Couleurs de Lumina) : un combat, un repos, on recommence."
+      ],
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/getting-started-in-clair-obscur-expedition-33-beginners-guide",
+      "confidence": "guide"
+    },
+    {
+      "id": "esquie-traversal",
+      "title": "Débloquer les capacités d'Esquie",
+      "category": "Exploration",
+      "steps": [
+        "Retrouver les rochers perdus d'Esquie débloque ses nouveaux déplacements : nage, plongée puis vol.",
+        "Retrouver 5 Gestrals perdus permet de briser les pics de peinture qui bloquent des passages sur le continent.",
+        "Noter les zones bloquées pour y revenir une fois la capacité obtenue."
+      ],
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/getting-started-in-clair-obscur-expedition-33-beginners-guide",
+      "confidence": "guide"
+    },
+    {
+      "id": "xp-farm-spots",
+      "title": "Où farmer l'XP selon l'avancée",
+      "category": "Farm",
+      "steps": [
+        "Début de partie : l'arène cachée des Gestrals.",
+        "Milieu de partie : la zone de Sirène.",
+        "Fin de partie : les Esquisses de Renoir, où certains ennemis rapportent des millions d'XP, mais ce sont parmi les plus durs du jeu."
+      ],
+      "sourceUrl": "https://www.destructoid.com/best-places-for-xp-farming-in-clair-obscur-expedition-33",
+      "confidence": "guide"
+    },
+    {
+      "id": "chroma-ngplus",
+      "title": "Chroma : la New Game+ paie beaucoup plus",
+      "category": "Farm",
+      "steps": [
+        "Tous les tas de Chroma réapparaissent dans une nouvelle partie et valent bien plus.",
+        "Exemple cité : la cage des Ruines ésotériques donne 4 990 Chroma en première partie et 21 590 en New Game+.",
+        "Refaire tôt le tour du continent en NG+ pour remplir la bourse."
+      ],
+      "sourceUrl": "https://mapmaster.io/games/clair-obscur-expedition-33/guides/Chroma",
+      "confidence": "guide"
+    },
+    {
+      "id": "ngplus-carryover",
+      "title": "New Game+ : ce qui est conservé",
+      "category": "Fin de partie",
+      "steps": [
+        "Se débloque après le boss final et n'importe quelle fin ; lancer ensuite la NG+ depuis un drapeau d'expédition.",
+        "Conservés : niveaux, compétences, Pictos, Luminas apprises, points de Lumina, armes et leurs niveaux, tenues et coiffures.",
+        "Réinitialisés : objets de quête, journaux, disques, progression des quêtes secondaires et niveaux de relation."
+      ],
+      "sourceUrl": "https://mein-mmo.de/en/clair-obscur-expedition-33-all-information-about-new-game-plus,1299374/",
+      "confidence": "guide"
+    },
+    {
+      "id": "merchants-pictos",
+      "title": "Fouiller les zones secondaires pour les marchands",
+      "category": "Exploration",
+      "steps": [
+        "Des marchands se cachent dans des zones secondaires optionnelles et vendent armes et Pictos.",
+        "Certains Pictos ajoutés par la mise à jour 1.5, comme AP Discount, s'achètent chez des marchands."
+      ],
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/getting-started-in-clair-obscur-expedition-33-beginners-guide",
+      "confidence": "guide"
     }
   ],
   "sources": [
