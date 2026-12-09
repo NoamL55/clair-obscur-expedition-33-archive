@@ -1,6 +1,7 @@
 import {useMemo,useState} from 'react';
 import type {Catalog} from '../types';
 import {navigate} from '../navigate';
+import collectDoc from '../../public/data/collectibles.json';
 import secretsDoc from '../../public/data/secrets.json';
 import anecdotesDoc from '../../public/data/anecdotes.json';
 
@@ -23,6 +24,7 @@ export function buildIndex(data:Catalog|null,fr:boolean):Record<string,IndexItem
     data.enemies.forEach(e=>add('bestiaire',fr?e.name:e.nameEn||e.name,'/bestiaire?q='+encodeURIComponent(fr?e.name:e.nameEn||e.name),fr?e.nameEn:e.name));
     data.tips.forEach(t=>add('astuces',t.title,'/astuces?q='+encodeURIComponent(t.title)));
   }
+  (collectDoc.items as {id:string;name:string;nameFr?:string}[]).forEach(i=>add('collections',fr?(i.nameFr||i.name):i.name,'/collections?objet='+i.id,fr?i.name:i.nameFr));
   (secretsDoc.entries as {id:string;titleFr:string;titleEn:string}[]).forEach(e=>add('secrets',fr?e.titleFr:e.titleEn,'/secrets?q='+encodeURIComponent(fr?e.titleFr:e.titleEn),fr?e.titleEn:e.titleFr));
   (anecdotesDoc.anecdotes as {id:string;titleFr:string;titleEn:string}[]).forEach(a=>add('anecdotes',fr?a.titleFr:a.titleEn,'/anecdotes?q='+encodeURIComponent(fr?a.titleFr:a.titleEn)));
   return out;

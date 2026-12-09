@@ -1,0 +1,2820 @@
+{
+ "source": "Fextralife (expedition33.wiki.fextralife.com)",
+ "weapons": [
+  {
+   "name": "Abysseram",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Physique",
+   "scaling": "Vitalité S, Défense A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "+50 % de dégâts au rang D ; aucun bonus de dégâts aux autres rangs."
+    },
+    {
+     "level": 10,
+     "effectFr": "+50 % de dégâts de l'attaque de base."
+    },
+    {
+     "level": 20,
+     "effectFr": "Au rang D, l'attaque de base rend 20 % de PV."
+    }
+   ],
+   "howToGet": "Récompense pour avoir vaincu le Bourgeon (Eaux volantes / Continent).",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Abysseram",
+   "confidence": "high"
+  },
+  {
+   "name": "Algueron",
+   "nameInGuide": null,
+   "character": "Sciel",
+   "element": "Glace",
+   "scaling": "Vitalité S, Chance A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Les tirs en visée libre peuvent consommer 1 Présage pour infliger 100 % de dégâts en plus."
+    },
+    {
+     "level": 10,
+     "effectFr": "L'attaque de base applique 3 Présages."
+    },
+    {
+     "level": 20,
+     "effectFr": "Pendant le Crépuscule, les tirs en visée libre infligent le double de dégâts."
+    }
+   ],
+   "howToGet": "Vendue par le marchand gestral Mandelgo (Vieille Lumière) pour 13 600 Chroma.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Algueron",
+   "confidence": "high"
+  },
+  {
+   "name": "Angerim",
+   "nameInGuide": null,
+   "character": "Lune",
+   "element": "Feu",
+   "scaling": "Défense A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "L'attaque de base applique 2 Brûlures par Tache de feu."
+    },
+    {
+     "level": 10,
+     "effectFr": "Génère une Tache de feu au début de chaque tour."
+    },
+    {
+     "level": 20,
+     "effectFr": "+30 % de dégâts de Brûlure par Tache de feu."
+    }
+   ],
+   "howToGet": "Récompense pour avoir vaincu le Démineur chromatique (Continent).",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Angerim",
+   "confidence": "high"
+  },
+  {
+   "name": "Baguettaro",
+   "nameInGuide": null,
+   "character": "Monoco",
+   "element": "Feu",
+   "scaling": "Défense B, Chance A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Les coups critiques appliquent Brûlure."
+    },
+    {
+     "level": 10,
+     "effectFr": "Le Masque tout-puissant donne +50 % de dégâts (cumulable) et double la Brûlure des ennemis."
+    },
+    {
+     "level": 20,
+     "effectFr": "Les compétences du Masque tout-puissant consomment jusqu'à 100 Brûlures pour infliger 2 % de dégâts en plus par Brûlure consommée."
+    }
+   ],
+   "howToGet": "Récompense pour avoir vaincu le Mime près du drapeau Candy Land (Brouillons de Verso, mise à jour « Thank You »).",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Baguettaro",
+   "confidence": "high"
+  },
+  {
+   "name": "Baguette",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Néant",
+   "scaling": "Agilité A, Défense S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Se tue au début du combat."
+    },
+    {
+     "level": 10,
+     "effectFr": "Ressuscite avec 100 % des PV. Une fois par combat."
+    },
+    {
+     "level": 20,
+     "effectFr": "Joue en premier."
+    }
+   ],
+   "howToGet": "Objet bonus (easter egg) : en NG+, échanger les jetons de festival à la boulangerie.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Baguette",
+   "confidence": "medium"
+  },
+  {
+   "name": "Baguette (Lune)",
+   "nameInGuide": null,
+   "character": "Lune",
+   "element": "Néant",
+   "scaling": "Vitalité A, Défense S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Se tue au début du combat."
+    },
+    {
+     "level": 10,
+     "effectFr": "Ressuscite avec 100 % des PV. Une fois par combat."
+    },
+    {
+     "level": 20,
+     "effectFr": "Joue en premier."
+    }
+   ],
+   "howToGet": "Objet bonus (easter egg) : en NG+, échanger les jetons de festival à la boulangerie.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Baguette+(Lune)",
+   "confidence": "medium"
+  },
+  {
+   "name": "Baguette (Maelle)",
+   "nameInGuide": null,
+   "character": "Maelle",
+   "element": "Néant",
+   "scaling": "Défense A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Se tue au début du combat."
+    },
+    {
+     "level": 10,
+     "effectFr": "Ressuscite avec 100 % des PV. Une fois par combat."
+    },
+    {
+     "level": 20,
+     "effectFr": "Joue en premier."
+    }
+   ],
+   "howToGet": "Objet bonus (easter egg) : en NG+, échanger les jetons de festival à la boulangerie.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Baguette+(Maelle)",
+   "confidence": "medium"
+  },
+  {
+   "name": "Baguette (Sciel)",
+   "nameInGuide": null,
+   "character": "Sciel",
+   "element": "Néant",
+   "scaling": "Agilité A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Se tue au début du combat."
+    },
+    {
+     "level": 10,
+     "effectFr": "Ressuscite avec 100 % des PV. Une fois par combat."
+    },
+    {
+     "level": 20,
+     "effectFr": "Joue en premier."
+    }
+   ],
+   "howToGet": "Objet bonus (easter egg) : en NG+, échanger les jetons de festival à la boulangerie.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Baguette+(Sciel)",
+   "confidence": "medium"
+  },
+  {
+   "name": "Ballaro",
+   "nameInGuide": null,
+   "character": "Monoco",
+   "element": "Lumière",
+   "scaling": "Défense A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Inverse l'ordre de la Roue bestiale."
+    },
+    {
+     "level": 10,
+     "effectFr": "Utiliser une compétence améliorée donne 1 PA à tous les autres alliés."
+    },
+    {
+     "level": 20,
+     "effectFr": "Le Masque tout-puissant donne 2 PA à tous les alliés."
+    }
+   ],
+   "howToGet": "Butin d'un groupe de Nevrons.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Ballaro",
+   "confidence": "high"
+  },
+  {
+   "name": "Barrier Breaker",
+   "nameInGuide": null,
+   "character": "Maelle",
+   "element": "Néant",
+   "scaling": "Défense S, Agilité A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Vole les Boucliers retirés en frappant les ennemis."
+    },
+    {
+     "level": 10,
+     "effectFr": "Passe en Posture virtuose en brisant un Bouclier."
+    },
+    {
+     "level": 20,
+     "effectFr": "Frapper un ennemi Marqué brise tous ses Boucliers."
+    }
+   ],
+   "howToGet": "Offerte à Maelle par le Conservateur après avoir vaincu Visages et Sirène (impossible à rater).",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Barrier+Breaker",
+   "confidence": "high"
+  },
+  {
+   "name": "Battlum",
+   "nameInGuide": null,
+   "character": "Maelle",
+   "element": "Physique",
+   "scaling": "Défense S, Chance A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Double la génération de Gradient en Posture défensive."
+    },
+    {
+     "level": 10,
+     "effectFr": "Sans posture, l'attaque de base fait passer en Posture défensive."
+    },
+    {
+     "level": 20,
+     "effectFr": "+5 % d'une charge de Gradient sur Parade."
+    }
+   ],
+   "howToGet": "Récompense pour avoir vaincu les Chevalières d'acier, après le drapeau Right Street (Vieille Lumière).",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Battlum",
+   "confidence": "high"
+  },
+  {
+   "name": "Benisim",
+   "nameInGuide": null,
+   "character": "Lune",
+   "element": "Terre",
+   "scaling": "Vitalité S, Défense A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Les compétences de soin coûtent 1 PA de moins."
+    },
+    {
+     "level": 10,
+     "effectFr": "Génère une Tache de terre au début de chaque tour."
+    },
+    {
+     "level": 20,
+     "effectFr": "Rejoue instantanément en consommant des Taches avec une compétence de soin."
+    }
+   ],
+   "howToGet": "Vendue par le marchand gestral Kasumi pour 7 990 Chroma.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Benisim",
+   "confidence": "high"
+  },
+  {
+   "name": "Betelim",
+   "nameInGuide": null,
+   "character": "Lune",
+   "element": "Terre",
+   "scaling": "Vitalité A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Utiliser une compétence qui consomme des Taches augmente les dégâts de 20 % (cumulable 5 fois) ; réinitialisé en utilisant une compétence sans consommer de Taches."
+    },
+    {
+     "level": 10,
+     "effectFr": "En début de tour, s'il n'y a aucune Tache, 2 Taches aléatoires sont générées."
+    },
+    {
+     "level": 20,
+     "effectFr": "+1 PA quand des Taches sont consommées."
+    }
+   ],
+   "howToGet": "Dans une pièce derrière une Pique de peinture, dans un passage étroit à gauche du drapeau de l'Arène gestrale.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Betelim",
+   "confidence": "high"
+  },
+  {
+   "name": "Blizzon",
+   "nameInGuide": null,
+   "character": "Sciel",
+   "element": "Glace",
+   "scaling": "Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Avec au moins 1 charge de Lune active, les compétences de Lune sont toujours critiques, mais les dégâts subis sont doublés."
+    },
+    {
+     "level": 10,
+     "effectFr": "+25 % de dégâts par charge de Lune."
+    },
+    {
+     "level": 20,
+     "effectFr": "L'attaque de base donne 1 charge de Lune."
+    }
+   ],
+   "howToGet": "Récompense pour avoir vaincu le Ballet chromatique.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Blizzon",
+   "confidence": "high"
+  },
+  {
+   "name": "Blodam",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Lumière",
+   "scaling": "Défense A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "La Perfection dépend désormais des PV actuels : +1 rang par tranche de 20 % de PV manquants."
+    },
+    {
+     "level": 10,
+     "effectFr": "+20 % de dégâts de Lumière avec les compétences."
+    },
+    {
+     "level": 20,
+     "effectFr": "+1 PA en montant de rang."
+    }
+   ],
+   "howToGet": "Récompense pour avoir vaincu le Faucheur cultiste chromatique.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Blodam",
+   "confidence": "high"
+  },
+  {
+   "name": "Bonbim",
+   "nameInGuide": null,
+   "character": "Lune",
+   "element": "Foudre",
+   "scaling": "Vitalité S, Défense A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "+5 % de chances de critique par Brûlure sur la cible."
+    },
+    {
+     "level": 10,
+     "effectFr": "Les coups critiques appliquent Brûlure."
+    },
+    {
+     "level": 20,
+     "effectFr": "Les compétences de Foudre consomment jusqu'à 100 Brûlures pour infliger 2 % de dégâts en plus par Brûlure consommée."
+    }
+   ],
+   "howToGet": "Vendue par le marchand gestral Najabla pour 102 424 Chroma.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Bonbim",
+   "confidence": "high"
+  },
+  {
+   "name": "Boucharo",
+   "nameInGuide": null,
+   "character": "Monoco",
+   "element": "Feu",
+   "scaling": "Agilité A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Commence le combat en Masque agile."
+    },
+    {
+     "level": 10,
+     "effectFr": "Le Masque agile applique Hâte pendant 3 tours."
+    },
+    {
+     "level": 20,
+     "effectFr": "+50 % de chances de critique en Masque agile."
+    }
+   ],
+   "howToGet": "Récompense pour avoir vaincu le Chapelier affligé.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Boucharo",
+   "confidence": "high"
+  },
+  {
+   "name": "Bourgelon",
+   "nameInGuide": null,
+   "character": "Sciel",
+   "element": "Lumière",
+   "scaling": "Vitalité A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Consommer un Présage applique 2 Brûlures à la cible par charge de Soleil."
+    },
+    {
+     "level": 10,
+     "effectFr": "+100 % de dégâts de Brûlure pendant le Crépuscule."
+    },
+    {
+     "level": 20,
+     "effectFr": "Les compétences de Soleil donnent une charge supplémentaire."
+    }
+   ],
+   "howToGet": "Vaincre les forgerons Bruler et Cruler, puis l'acheter pour 17 760 Chroma.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Bourgelon",
+   "confidence": "high"
+  },
+  {
+   "name": "Braselim",
+   "nameInGuide": null,
+   "character": "Lune",
+   "element": "Feu",
+   "scaling": "Vitalité A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "+30 % de chances de critique par Tache de glace."
+    },
+    {
+     "level": 10,
+     "effectFr": "+5 % d'une charge de Gradient sur coup critique."
+    },
+    {
+     "level": 20,
+     "effectFr": "+20 % de dégâts de Feu avec les compétences."
+    }
+   ],
+   "howToGet": "Butin d'un groupe de Nevrons (un Obscur et des Danseuses) après le drapeau Tainted Hearts.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Braselim",
+   "confidence": "high"
+  },
+  {
+   "name": "Brulerum",
+   "nameInGuide": null,
+   "character": "Maelle",
+   "element": "Feu",
+   "scaling": "Agilité A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Les coups critiques appliquent Brûlure."
+    },
+    {
+     "level": 10,
+     "effectFr": "L'attaque de base applique 2 Brûlures."
+    },
+    {
+     "level": 20,
+     "effectFr": "100 % de chances de critique sans posture."
+    }
+   ],
+   "howToGet": "Butin des Bruler après le drapeau de la Hutte de Noco.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Brulerum",
+   "confidence": "high"
+  },
+  {
+   "name": "Brumaro",
+   "nameInGuide": null,
+   "character": "Monoco",
+   "element": "Physique",
+   "scaling": "Vitalité S, Agilité A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Rejoue instantanément en Masque tout-puissant."
+    },
+    {
+     "level": 10,
+     "effectFr": "+3 PA en Masque tout-puissant."
+    },
+    {
+     "level": 20,
+     "effectFr": "Ressuscite instantanément avec tous ses PV en mourant en Masque tout-puissant. Une fois par combat."
+    }
+   ],
+   "howToGet": "Récompense pour avoir vaincu l'Aberration chromatique.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Brumaro",
+   "confidence": "high"
+  },
+  {
+   "name": "Cannaro",
+   "nameInGuide": null,
+   "character": "Monoco",
+   "element": "Lumière",
+   "scaling": "Agilité A, Chance B",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Les tirs en visée libre font avancer la Roue bestiale d'un cran."
+    },
+    {
+     "level": 10,
+     "effectFr": "+25 % de dégâts par changement de Masque ce tour-ci."
+    },
+    {
+     "level": 20,
+     "effectFr": "Les tirs en visée libre infligent le double de dégâts en Masque tout-puissant."
+    }
+   ],
+   "howToGet": "Butin des Machinapieds chromatiques (Brouillons de Verso, mise à jour « Thank You »).",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Cannaro",
+   "confidence": "medium"
+  },
+  {
+   "name": "Chalium",
+   "nameInGuide": null,
+   "character": "Maelle",
+   "element": "Lumière",
+   "scaling": "Vitalité A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "En Posture défensive, gagne 1 Bouclier par Parade ; perd tous les Boucliers en début de tour."
+    },
+    {
+     "level": 10,
+     "effectFr": "+20 % de dégâts de Lumière avec les compétences."
+    },
+    {
+     "level": 20,
+     "effectFr": "+50 % de dégâts de contre-attaque par Bouclier."
+    }
+   ],
+   "howToGet": "Récompense pour avoir vaincu le Chalier chromatique.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Chalium",
+   "confidence": "high"
+  },
+  {
+   "name": "Chantenum",
+   "nameInGuide": null,
+   "character": "Maelle",
+   "element": "Feu",
+   "scaling": "Agilité A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "En début de tour, sans posture, passe en Posture offensive."
+    },
+    {
+     "level": 10,
+     "effectFr": "Les compétences de Feu coûtent 1 PA de moins."
+    },
+    {
+     "level": 20,
+     "effectFr": "+1 Bouclier en passant en Posture offensive."
+    }
+   ],
+   "howToGet": "Vendue par le marchand gestral Klaudiso pour 18 656 Chroma.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Chantenum",
+   "confidence": "high"
+  },
+  {
+   "name": "Chapelim",
+   "nameInGuide": null,
+   "character": "Lune",
+   "element": "Terre",
+   "scaling": "Défense A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "+30 % de dégâts de Rupture par Tache de terre."
+    },
+    {
+     "level": 10,
+     "effectFr": "Gagne 9 PA en brisant un ennemi (Rupture)."
+    },
+    {
+     "level": 20,
+     "effectFr": "Génère une Tache de terre au début de chaque tour."
+    }
+   ],
+   "howToGet": "Récompense pour avoir vaincu la Moissonneuse joviale.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Chapelim",
+   "confidence": "high"
+  },
+  {
+   "name": "Charnon",
+   "nameInGuide": null,
+   "character": "Sciel",
+   "element": "Néant",
+   "scaling": "Défense A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "100 % de chances de critique pendant le Crépuscule."
+    },
+    {
+     "level": 10,
+     "effectFr": "Applique 1 Présage sur coup critique."
+    },
+    {
+     "level": 20,
+     "effectFr": "+20 % de dégâts pour chaque tour consécutif sans subir de dégâts (cumulable 5 fois)."
+    }
+   ],
+   "howToGet": "Vendue par le marchand gestral Grour pour 89 894 Chroma.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Charnon",
+   "confidence": "high"
+  },
+  {
+   "name": "Chation",
+   "nameInGuide": null,
+   "character": "Sciel",
+   "element": "Ténèbres",
+   "scaling": "Vitalité A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Les compétences de Soleil appliquent toujours 10 Présages, mais tous les dégâts subis sont doublés."
+    },
+    {
+     "level": 10,
+     "effectFr": "L'attaque de base donne 1 charge de Lune et consomme tous les Présages pour appliquer Brûlure."
+    },
+    {
+     "level": 20,
+     "effectFr": "+100 % de dégâts de Brûlure pendant le Crépuscule."
+    }
+   ],
+   "howToGet": "Butin d'un duo Cultiste à espadon et Faucheur cultiste près d'un pont, après le drapeau Entrance.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Chation",
+   "confidence": "high"
+  },
+  {
+   "name": "Chevalam",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Physique",
+   "scaling": "Agilité S, Chance A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Commence le combat au rang S, mais ne peut pas être soigné ni gagner de Boucliers."
+    },
+    {
+     "level": 10,
+     "effectFr": "+20 % de dégâts pour chaque tour consécutif sans subir de dégâts (cumulable 5 fois)."
+    },
+    {
+     "level": 20,
+     "effectFr": "Applique Hâte au rang S."
+    }
+   ],
+   "howToGet": "Récompense pour avoir vaincu la Chevalière dorée chromatique.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Chevalam",
+   "confidence": "high"
+  },
+  {
+   "name": "Choralim",
+   "nameInGuide": null,
+   "character": "Lune",
+   "element": "Feu",
+   "scaling": "Défense S, Agilité A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "100 % de chances de critique quand 4 Taches sont actives simultanément."
+    },
+    {
+     "level": 10,
+     "effectFr": "+20 % de dégâts pour chaque tour consécutif sans subir de dégâts (cumulable 5 fois)."
+    },
+    {
+     "level": 20,
+     "effectFr": "Les coups critiques appliquent Brûlure."
+    }
+   ],
+   "howToGet": "Récompense pour avoir vaincu le Glissando chromatique.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Choralim",
+   "confidence": "high"
+  },
+  {
+   "name": "Chromaro",
+   "nameInGuide": null,
+   "character": "Monoco",
+   "element": "Glace",
+   "scaling": "Défense A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Commence le combat en Masque de lanceur de sorts."
+    },
+    {
+     "level": 10,
+     "effectFr": "Le Masque de lanceur de sorts applique Régénération pendant 3 tours."
+    },
+    {
+     "level": 20,
+     "effectFr": "Les compétences coûtent 1 PA de moins en Masque de lanceur de sorts."
+    }
+   ],
+   "howToGet": "Vendue par le marchand gestral Grour pour 102 585 Chroma.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Chromaro",
+   "confidence": "high"
+  },
+  {
+   "name": "Cleim",
+   "nameInGuide": null,
+   "character": "Lune",
+   "element": "Lumière",
+   "scaling": "Agilité A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Les dégâts ne peuvent pas être réduits, bloqués ou absorbés par les affinités élémentaires."
+    },
+    {
+     "level": 10,
+     "effectFr": "Une épée éthérée inflige des dégâts de Lumière à chaque dégât infligé avec une compétence."
+    },
+    {
+     "level": 20,
+     "effectFr": "Commencer un tour avec 1 Tache de terre, de feu, de glace et de foudre double les dégâts infligés ce tour."
+    }
+   ],
+   "howToGet": "Récompense pour avoir vaincu Clea déchaînée.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Cleim",
+   "confidence": "high"
+  },
+  {
+   "name": "Clierum",
+   "nameInGuide": null,
+   "character": "Maelle",
+   "element": "Foudre",
+   "scaling": "Défense A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Les coups critiques avec les compétences donnent 2 PA. Une fois par tour."
+    },
+    {
+     "level": 10,
+     "effectFr": "+20 % de dégâts de Foudre avec les compétences."
+    },
+    {
+     "level": 20,
+     "effectFr": "+50 % de chances de critique en Posture offensive."
+    }
+   ],
+   "howToGet": "Récompense pour avoir vaincu le Boucheclier bouillonnant.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Clierum",
+   "confidence": "high"
+  },
+  {
+   "name": "Coldum",
+   "nameInGuide": null,
+   "character": "Maelle",
+   "element": "Glace",
+   "scaling": "Vitalité S, Défense A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Se soigne de 2 % des PV en infligeant un coup critique."
+    },
+    {
+     "level": 10,
+     "effectFr": "+50 % de chances de critique en Posture défensive."
+    },
+    {
+     "level": 20,
+     "effectFr": "Sans posture, l'attaque de base fait passer en Posture défensive."
+    }
+   ],
+   "howToGet": "Vendue par le marchand Grandis après la quête de la Glace éternelle.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Coldum",
+   "confidence": "high"
+  },
+  {
+   "name": "Colim",
+   "nameInGuide": null,
+   "character": "Lune",
+   "element": "Lumière",
+   "scaling": "Vitalité S, Agilité A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "50 % de chances de générer une Tache de lumière en consommant des Taches."
+    },
+    {
+     "level": 10,
+     "effectFr": "+1 PA en consommant une Tache de lumière."
+    },
+    {
+     "level": 20,
+     "effectFr": "+20 % de dégâts avec les compétences par Tache de lumière active."
+    }
+   ],
+   "howToGet": "Butin des Nevrons situés sous l'entrée de The Reacher, à l'ouest de Visages.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Colim",
+   "confidence": "high"
+  },
+  {
+   "name": "Confuso",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Lumière",
+   "scaling": "Agilité A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Les dégâts de Lumière peuvent appliquer Brûlure sur coup critique."
+    },
+    {
+     "level": 10,
+     "effectFr": "Applique 3 Brûlures au lieu de Marque."
+    },
+    {
+     "level": 20,
+     "effectFr": "+50 % de dégâts de Brûlure par rang, jusqu'à 300 % au rang S."
+    }
+   ],
+   "howToGet": "Vallée joyeuse : vaincre le Contorsionniste à gauche du masque.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Confuso",
+   "confidence": "high"
+  },
+  {
+   "name": "Contorso",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Foudre",
+   "scaling": "Défense A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Passe au rang S sur Rupture ; l'attaque de base peut provoquer une Rupture."
+    },
+    {
+     "level": 10,
+     "effectFr": "100 % de chances de critique au rang S."
+    },
+    {
+     "level": 20,
+     "effectFr": "Déclenche un éclair sur coup critique."
+    }
+   ],
+   "howToGet": "Vallée joyeuse : vaincre le Contorsionniste à droite du drapeau d'expédition.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Contorso",
+   "confidence": "high"
+  },
+  {
+   "name": "Coralim",
+   "nameInGuide": null,
+   "character": "Lune",
+   "element": "Glace",
+   "scaling": "Vitalité A, Défense S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Les compétences de Glace coûtent 1 PA de moins."
+    },
+    {
+     "level": 10,
+     "effectFr": "+20 % de dégâts de Glace avec les compétences."
+    },
+    {
+     "level": 20,
+     "effectFr": "Commence le combat avec 1 Tache de terre."
+    }
+   ],
+   "howToGet": "Après le drapeau Flooded Buildings, au sol d'un bâtiment détruit au bout de la zone.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Coralim",
+   "confidence": "high"
+  },
+  {
+   "name": "Corderon",
+   "nameInGuide": null,
+   "character": "Sciel",
+   "element": "Ténèbres",
+   "scaling": "Défense S, Chance A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Se maudit en début de combat ; +50 % de dégâts tant que Maudit."
+    },
+    {
+     "level": 10,
+     "effectFr": "Réinitialise la durée de la Malédiction en entrant dans le Crépuscule."
+    },
+    {
+     "level": 20,
+     "effectFr": "Rejoue en entrant dans le Crépuscule."
+    }
+   ],
+   "howToGet": "Trouvée à côté du marchand gestral mort.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Corderon",
+   "confidence": "high"
+  },
+  {
+   "name": "Corpeso",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Feu",
+   "scaling": "Vitalité A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "L'attaque de base applique 2 Brûlures par rang."
+    },
+    {
+     "level": 10,
+     "effectFr": "+1 PA en montant de rang."
+    },
+    {
+     "level": 20,
+     "effectFr": "+50 % de dégâts de Brûlure par rang, jusqu'à 300 % au rang S."
+    }
+   ],
+   "howToGet": "Vaincre le groupe de Nevrons (un Noir, un Bénisseur et une Danseuse) près de l'entrée des Rivages sombres.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Corpeso",
+   "confidence": "high"
+  },
+  {
+   "name": "Cruleram",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Glace",
+   "scaling": "Défense S, Chance A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Ne perd pas de rang en subissant des dégâts d'ennemis Affaiblis."
+    },
+    {
+     "level": 10,
+     "effectFr": "+1 Perfection en frappant un ennemi Affaibli."
+    },
+    {
+     "level": 20,
+     "effectFr": "Applique Affaibli sur contre-attaque."
+    }
+   ],
+   "howToGet": "Butin du premier Cruler rencontré.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Cruleram",
+   "confidence": "high"
+  },
+  {
+   "name": "Cultam",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Ténèbres",
+   "scaling": "Défense S, Agilité A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Aucune perte de Perfection en subissant des dégâts ; la Perfection est perdue en étant soigné."
+    },
+    {
+     "level": 10,
+     "effectFr": "Gagne 2 PA sur contre-attaque."
+    },
+    {
+     "level": 20,
+     "effectFr": "Gagne 1 rang sur contre-attaque."
+    }
+   ],
+   "howToGet": "Vendue par le marchand Grandis après la quête de la Glace éternelle.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Cultam",
+   "confidence": "high"
+  },
+  {
+   "name": "Danseso",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Feu",
+   "scaling": "Agilité A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "L'attaque de base donne 1 Perfection par Brûlure sur la cible."
+    },
+    {
+     "level": 10,
+     "effectFr": "Sous Puissance, 20 % de chances d'appliquer Brûlure à l'impact."
+    },
+    {
+     "level": 20,
+     "effectFr": "+1 PA en montant de rang."
+    }
+   ],
+   "howToGet": "Récompense pour avoir vaincu la Danseuse chromatique.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Danseso",
+   "confidence": "high"
+  },
+  {
+   "name": "Delaram",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Lumière",
+   "scaling": "Vitalité A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Commence le combat au rang B, mais avec 50 % des PV."
+    },
+    {
+     "level": 10,
+     "effectFr": "Rend 15 % des PV avec l'attaque de base."
+    },
+    {
+     "level": 20,
+     "effectFr": "Applique Puissance au rang B."
+    }
+   ],
+   "howToGet": "Dans une Cage de peinture, après le drapeau Entrance.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Delaram",
+   "confidence": "high"
+  },
+  {
+   "name": "Deminerim",
+   "nameInGuide": null,
+   "character": "Lune",
+   "element": "Foudre",
+   "scaling": "Agilité A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Les compétences de Foudre coûtent 1 PA de moins."
+    },
+    {
+     "level": 10,
+     "effectFr": "+20 % de dégâts de Foudre avec les compétences."
+    },
+    {
+     "level": 20,
+     "effectFr": "Commence le combat avec 1 Tache de feu."
+    }
+   ],
+   "howToGet": "Récompense de la demande du Démineur blanc, juste après le drapeau de la Hutte de Noco.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Deminerim",
+   "confidence": "high"
+  },
+  {
+   "name": "Demonam",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Lumière",
+   "scaling": "Défense A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Lancer une compétence de Lumière augmente de 50 % les dégâts de la prochaine compétence Physique, et inversement."
+    },
+    {
+     "level": 10,
+     "effectFr": "+20 % de dégâts Physiques avec les compétences."
+    },
+    {
+     "level": 20,
+     "effectFr": "Infliger des dégâts de Lumière avec une compétence rend 3 % des PV."
+    }
+   ],
+   "howToGet": "Vendue par le marchand gestral Jujubree pour 4 002 Chroma.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Demonam",
+   "confidence": "high"
+  },
+  {
+   "name": "Direton",
+   "nameInGuide": null,
+   "character": "Sciel",
+   "element": "Terre",
+   "scaling": "Défense A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "+1 PA par charge de Lune en début de tour."
+    },
+    {
+     "level": 10,
+     "effectFr": "L'attaque de base donne 1 charge de Lune."
+    },
+    {
+     "level": 20,
+     "effectFr": "Pendant le Crépuscule, l'attaque de base consomme tous les PA, applique 1 Présage et inflige +50 % de dégâts par PA consommé."
+    }
+   ],
+   "howToGet": "Vendue par le marchand gestral Persik pour 30 125 Chroma.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Direton",
+   "confidence": "high"
+  },
+  {
+   "name": "Dreameso",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Physique",
+   "scaling": "Agilité S, Chance A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Gagne 1 rang sur contre-attaque."
+    },
+    {
+     "level": 10,
+     "effectFr": "+50 % de dégâts de contre-attaque."
+    },
+    {
+     "level": 20,
+     "effectFr": "Gagne 2 PA sur contre-attaque."
+    }
+   ],
+   "howToGet": "Récompense pour avoir vaincu le Clair Obscur, juste avant le drapeau Tower Peak.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Dreameso",
+   "confidence": "high"
+  },
+  {
+   "name": "Dualiso",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Foudre",
+   "scaling": "Vitalité S, Défense A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Rejoue après une attaque de base."
+    },
+    {
+     "level": 10,
+     "effectFr": "+50 % de dégâts de l'attaque de base."
+    },
+    {
+     "level": 20,
+     "effectFr": "L'attaque de base donne 4 Perfection."
+    }
+   ],
+   "howToGet": "Récompense pour avoir vaincu le Dualliste (impossible à rater).",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Dualiso",
+   "confidence": "high"
+  },
+  {
+   "name": "Duenum",
+   "nameInGuide": null,
+   "character": "Maelle",
+   "element": "Physique",
+   "scaling": "Défense S, Agilité A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "En Posture défensive, gagner des PA donne aussi 1 PA aux alliés."
+    },
+    {
+     "level": 10,
+     "effectFr": "Sans posture, l'attaque de base fait passer en Posture défensive."
+    },
+    {
+     "level": 20,
+     "effectFr": "+1 PA en changeant de posture."
+    }
+   ],
+   "howToGet": "Dans la Cage de peinture après le drapeau Old Farm.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Duenum",
+   "confidence": "high"
+  },
+  {
+   "name": "Duollison",
+   "nameInGuide": null,
+   "character": "Sciel",
+   "element": "Physique",
+   "scaling": "Agilité S, Chance A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Chaque coup successif de l'attaque de base dans le même tour inflige 100 % de dégâts en plus."
+    },
+    {
+     "level": 10,
+     "effectFr": "Les tirs en visée libre appliquent 1 Présage ; l'attaque de base consomme tous les Présages pour infliger +50 % de dégâts par Présage consommé."
+    },
+    {
+     "level": 20,
+     "effectFr": "Pendant le Crépuscule, les Présages consommés ne sont pas retirés."
+    }
+   ],
+   "howToGet": "Récompense pour avoir vaincu les Duollistes.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Duollison",
+   "confidence": "high"
+  },
+  {
+   "name": "Elerim",
+   "nameInGuide": null,
+   "character": "Lune",
+   "element": "Terre",
+   "scaling": "Vitalité S, Défense A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Consommer une Tache de terre applique 1 Bouclier sur soi."
+    },
+    {
+     "level": 10,
+     "effectFr": "+20 % de dégâts de Terre avec les compétences."
+    },
+    {
+     "level": 20,
+     "effectFr": "L'attaque de base génère une Tache de terre."
+    }
+   ],
+   "howToGet": "Trouvée à côté d'un grand Lancelier lumineux mort.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Elerim",
+   "confidence": "high"
+  },
+  {
+   "name": "Esqium",
+   "nameInGuide": null,
+   "character": "Maelle",
+   "element": "Feu",
+   "scaling": "Agilité A, Défense B",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "En début de tour, consomme chaque PA au-delà de 4 pour gagner +50 % de dégâts par PA consommé."
+    },
+    {
+     "level": 10,
+     "effectFr": "En Virtuose, tous les coups appliquent Brûlure."
+    },
+    {
+     "level": 20,
+     "effectFr": "Utiliser une compétence coûtant moins de 4 PA applique Marque à tous les ennemis."
+    }
+   ],
+   "howToGet": "À l'ouest du drapeau Reverie Path, descendre par le point de grappin.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Esqium",
+   "confidence": "high"
+  },
+  {
+   "name": "Esquiaro",
+   "nameInGuide": null,
+   "character": "Monoco",
+   "element": "Terre",
+   "scaling": "Vitalité A, Défense B",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "L'attaque de base place la Roue bestiale sur le Masque lourd."
+    },
+    {
+     "level": 10,
+     "effectFr": "Le Masque lourd donne 1 Bouclier à tous les alliés."
+    },
+    {
+     "level": 20,
+     "effectFr": "Dégâts subis réduits de 50 % en Masque lourd."
+    }
+   ],
+   "howToGet": "Brouillons de Verso (mise à jour « Thank You ») : aux Bains gestraux, attaquer le Nevron sur le plongeoir puis ramasser l'arme au bout.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Esquiaro",
+   "confidence": "medium"
+  },
+  {
+   "name": "Esquim",
+   "nameInGuide": null,
+   "character": "Lune",
+   "element": "Ténèbres",
+   "scaling": "Agilité A, Défense B",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Utiliser une compétence qui ne consomme pas de Taches augmente les dégâts de 20 % ; réinitialisé en utilisant une compétence qui consomme des Taches."
+    },
+    {
+     "level": 10,
+     "effectFr": "L'attaque de base transforme toutes les Taches actuelles en Taches sombres."
+    },
+    {
+     "level": 20,
+     "effectFr": "Avec 4 Taches sombres actives, toute compétence peut les consommer pour infliger 300 % de dégâts en plus."
+    }
+   ],
+   "howToGet": "Résoudre l'énigme de la Cage peinte après le drapeau Open Playground.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Esquim",
+   "confidence": "high"
+  },
+  {
+   "name": "Esquion",
+   "nameInGuide": null,
+   "character": "Sciel",
+   "element": "Physique",
+   "scaling": "Vitalité B, Chance A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Ne peut pas entrer en Crépuscule ; en début de tour, si les charges de Soleil et de Lune sont équilibrées, +100 % de dégâts et Présages doublés."
+    },
+    {
+     "level": 10,
+     "effectFr": "En début de tour, retire toutes les charges de Soleil et de Lune, puis gagne au hasard 1 charge de Soleil ou de Lune."
+    },
+    {
+     "level": 20,
+     "effectFr": "L'attaque de base ajoute 1 charge de Soleil ; utiliser une Teinte ajoute 1 charge de Lune."
+    }
+   ],
+   "howToGet": "Brouillons de Verso (mise à jour « Thank You ») : depuis le drapeau Candy Land, escalader le mur aux prises en forme d'Esquie puis aller à droite.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Esquion",
+   "confidence": "medium"
+  },
+  {
+   "name": "Esquiso",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Lumière",
+   "scaling": "Agilité A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Gagne Auréole au rang S, mais retombe au rang D."
+    },
+    {
+     "level": 10,
+     "effectFr": "+30 % de dégâts après avoir été ressuscité."
+    },
+    {
+     "level": 20,
+     "effectFr": "Les attaques de Gradient infligent 100 % de dégâts en plus."
+    }
+   ],
+   "howToGet": "Récompense pour avoir vaincu Osquio.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Esquiso",
+   "confidence": "high"
+  },
+  {
+   "name": "Facesum",
+   "nameInGuide": null,
+   "character": "Maelle",
+   "element": "Physique",
+   "scaling": "Vitalité A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "En Posture offensive, double la quantité de Brûlure appliquée."
+    },
+    {
+     "level": 10,
+     "effectFr": "+50 % de dégâts de Brûlure."
+    },
+    {
+     "level": 20,
+     "effectFr": "L'attaque de base propage la Brûlure."
+    }
+   ],
+   "howToGet": "Île des Yeux : butin du Boucheclier chromatique.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Facesum",
+   "confidence": "medium"
+  },
+  {
+   "name": "Fragaro",
+   "nameInGuide": null,
+   "character": "Monoco",
+   "element": "Foudre",
+   "scaling": "Défense A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Les tirs en visée libre font tourner la Roue bestiale sur une valeur aléatoire."
+    },
+    {
+     "level": 10,
+     "effectFr": "Les tirs en visée libre infligent 100 % de dégâts en plus avec tous les Masques sauf le Masque tout-puissant."
+    },
+    {
+     "level": 20,
+     "effectFr": "100 % de chances de critique en Masque tout-puissant."
+    }
+   ],
+   "howToGet": "Vendue par Mistra au Monolithe pour 35 360 Chroma.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Fragaro",
+   "confidence": "medium"
+  },
+  {
+   "name": "Garganon",
+   "nameInGuide": null,
+   "character": "Sciel",
+   "element": "Feu",
+   "scaling": "Vitalité S, Défense A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Avec au moins 1 charge de Soleil active, applique une Brûlure par coup subi."
+    },
+    {
+     "level": 10,
+     "effectFr": "Les contre-attaques appliquent 1 Brûlure par charge de Soleil active."
+    },
+    {
+     "level": 20,
+     "effectFr": "L'attaque de base peut consommer 1 charge de Soleil pour appliquer 5 Présages."
+    }
+   ],
+   "howToGet": "Monolithe : battre le marchand Melosh en duel, puis l'acheter pour 26 384 Chroma.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Garganon",
+   "confidence": "medium"
+  },
+  {
+   "name": "Gaulteram",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Terre",
+   "scaling": "Agilité S, Chance A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Touché, perd 1 Perfection au lieu d'1 rang."
+    },
+    {
+     "level": 10,
+     "effectFr": "Applique Hâte au rang S."
+    },
+    {
+     "level": 20,
+     "effectFr": "Gagne 2 Perfection en début de tour."
+    }
+   ],
+   "howToGet": "Continent / Moisson jaune / Lumière (acte III) ; le Bourgeon près des Falaises de la Vague de pierre peut aussi donner une amélioration.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Gaulteram",
+   "confidence": "medium"
+  },
+  {
+   "name": "Gesam",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Physique",
+   "scaling": "Vitalité A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Convertit les compétences à dégâts de Lumière en dégâts Physiques."
+    },
+    {
+     "level": 10,
+     "effectFr": "+20 % de dégâts Physiques avec les compétences."
+    },
+    {
+     "level": 20,
+     "effectFr": "Les compétences Physiques coûtent 1 PA de moins."
+    }
+   ],
+   "howToGet": "Manoir volant : vendue par Fusoka pour 81 500 Chroma (version niv. 28).",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Gesam",
+   "confidence": "medium"
+  },
+  {
+   "name": "Glaceso",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Glace",
+   "scaling": "Défense A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "+1 Perfection sur coup critique."
+    },
+    {
+     "level": 10,
+     "effectFr": "Se soigne de 2 % des PV en infligeant un coup critique."
+    },
+    {
+     "level": 20,
+     "effectFr": "La contre-attaque est toujours un coup critique."
+    }
+   ],
+   "howToGet": "Continent : récompense pour avoir vaincu un groupe d'ennemis.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Glaceso",
+   "confidence": "medium"
+  },
+  {
+   "name": "Glaisum",
+   "nameInGuide": null,
+   "character": "Maelle",
+   "element": "Physique",
+   "scaling": "Défense S, Agilité A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Les alliés récupèrent 20 % de leurs PV quand elle passe en Posture virtuose."
+    },
+    {
+     "level": 10,
+     "effectFr": "Gagne Carapace en quittant la Posture virtuose."
+    },
+    {
+     "level": 20,
+     "effectFr": "Se purge de ses altérations d'état en passant en Posture virtuose."
+    }
+   ],
+   "howToGet": "Butin d'une Glaise dans la section du drapeau Resinveil Grove.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Glaisum",
+   "confidence": "high"
+  },
+  {
+   "name": "Gobluson",
+   "nameInGuide": null,
+   "character": "Sciel",
+   "element": "Feu",
+   "scaling": "Défense S, Agilité A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Pendant le Crépuscule, chaque Présage appliqué touche aussi un autre ennemi aléatoire."
+    },
+    {
+     "level": 10,
+     "effectFr": "Applique 1 Brûlure tous les 3 Présages appliqués avec les compétences."
+    },
+    {
+     "level": 20,
+     "effectFr": "+20 % de dégâts de Feu avec les compétences."
+    }
+   ],
+   "howToGet": "Vaincre les forgerons Bruler et Cruler, puis l'acheter pour 19 240 Chroma.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Gobluson",
+   "confidence": "high"
+  },
+  {
+   "name": "Grandaro",
+   "nameInGuide": null,
+   "character": "Monoco",
+   "element": "Terre",
+   "scaling": "Vitalité S, Défense A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Commence le combat en Masque lourd."
+    },
+    {
+     "level": 10,
+     "effectFr": "Le Masque lourd applique Carapace pendant 3 tours."
+    },
+    {
+     "level": 20,
+     "effectFr": "+1 PA par coup subi."
+    }
+   ],
+   "howToGet": "Vendue par le marchand Grandis après la quête de la Glace éternelle.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Grandaro",
+   "confidence": "high"
+  },
+  {
+   "name": "Guleson",
+   "nameInGuide": null,
+   "character": "Sciel",
+   "element": "Foudre",
+   "scaling": "Agilité A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Au début du Crépuscule, applique Marque à tous les ennemis."
+    },
+    {
+     "level": 10,
+     "effectFr": "Frapper un ennemi Marqué pendant le Crépuscule ne retire pas la Marque."
+    },
+    {
+     "level": 20,
+     "effectFr": "Applique 3 Présages en appliquant Marque."
+    }
+   ],
+   "howToGet": "Sanctuaire de la Nuit sans fin : vendue par le marchand gestral Anthonypo.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Guleson",
+   "confidence": "medium"
+  },
+  {
+   "name": "Hevasson",
+   "nameInGuide": "Hevason",
+   "character": "Sciel",
+   "element": "Physique",
+   "scaling": "Vitalité S, Défense A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Les tirs en visée libre peuvent consommer une charge de Soleil pour appliquer 5 Présages, et une charge de Lune pour infliger 400 % de dégâts en plus."
+    },
+    {
+     "level": 10,
+     "effectFr": "Consommer une charge de Soleil ou de Lune donne 1 PA."
+    },
+    {
+     "level": 20,
+     "effectFr": "L'attaque de base donne 1 charge de Lune."
+    }
+   ],
+   "howToGet": "Village gestral : récompense si on laisse Sciel gagner la finale du tournoi de l'Arène (parler à Golgra).",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Hevasson",
+   "confidence": "medium"
+  },
+  {
+   "name": "Jarum",
+   "nameInGuide": null,
+   "character": "Maelle",
+   "element": "Physique",
+   "scaling": "Défense S, Chance A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Passe en Posture virtuose sur contre-attaque."
+    },
+    {
+     "level": 10,
+     "effectFr": "Applique 5 Brûlures sur contre-attaque."
+    },
+    {
+     "level": 20,
+     "effectFr": "+50 % de dégâts de contre-attaque par Bouclier."
+    }
+   ],
+   "howToGet": "Continent : butin du Jar chromatique.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Jarum",
+   "confidence": "medium"
+  },
+  {
+   "name": "Joyaro",
+   "nameInGuide": null,
+   "character": "Monoco",
+   "element": "Foudre",
+   "scaling": "Défense A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Commence le combat en Masque tout-puissant."
+    },
+    {
+     "level": 10,
+     "effectFr": "+20 % de dégâts pour chaque tour consécutif sans subir de dégâts (cumulable 5 fois)."
+    },
+    {
+     "level": 20,
+     "effectFr": "Dégâts de Rupture doublés en Masque tout-puissant."
+    }
+   ],
+   "howToGet": "Manoir volant / Sanctuaire de la Nuit sans fin.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Joyaro",
+   "confidence": "medium"
+  },
+  {
+   "name": "Kralim",
+   "nameInGuide": null,
+   "character": "Lune",
+   "element": "Foudre",
+   "scaling": "Vitalité A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Lancer une compétence augmente de 20 % les dégâts de compétence de tous les autres éléments ; réinitialisé en lançant une compétence d'un élément précédent."
+    },
+    {
+     "level": 10,
+     "effectFr": "En début de tour, s'il n'y a aucune Tache, 2 Taches aléatoires sont générées."
+    },
+    {
+     "level": 20,
+     "effectFr": "+1 PA quand des Taches sont consommées."
+    }
+   ],
+   "howToGet": "Continent (Moisson jaune) : butin de l'Orphelin chromatique.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Kralim",
+   "confidence": "medium"
+  },
+  {
+   "name": "Lanceram",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Physique",
+   "scaling": "Vitalité S, Agilité A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Le rang ne peut pas descendre sous C."
+    },
+    {
+     "level": 10,
+     "effectFr": "L'attaque de base donne 4 Perfection."
+    },
+    {
+     "level": 20,
+     "effectFr": "La Parade donne 2 Perfection au lieu d'1."
+    }
+   ],
+   "howToGet": "Butin d'un Lancelier juste après le drapeau Meadows Corridor.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Lanceram",
+   "confidence": "high"
+  },
+  {
+   "name": "Licorum",
+   "nameInGuide": null,
+   "character": "Maelle",
+   "element": "Physique",
+   "scaling": "Agilité B, Chance A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Chaque coup successif d'une compétence inflige 10 % de dégâts en plus."
+    },
+    {
+     "level": 10,
+     "effectFr": "Le premier coup d'une compétence applique Marque."
+    },
+    {
+     "level": 20,
+     "effectFr": "Le deuxième coup d'une compétence et les suivants ne consomment pas la Marque."
+    }
+   ],
+   "howToGet": "Brouillons de Verso (mise à jour « Thank You ») : butin de la Licorne chromatique.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Licorum",
+   "confidence": "medium"
+  },
+  {
+   "name": "Lighterim",
+   "nameInGuide": null,
+   "character": "Lune",
+   "element": "Feu",
+   "scaling": "Défense A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Les compétences de Feu coûtent 1 PA de moins."
+    },
+    {
+     "level": 10,
+     "effectFr": "+20 % de dégâts de Feu avec les compétences."
+    },
+    {
+     "level": 20,
+     "effectFr": "Commence le combat avec 1 Tache de glace."
+    }
+   ],
+   "howToGet": "Butin d'un Abbest après le drapeau Abandoned Expeditioner Camp.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Lighterim",
+   "confidence": "high"
+  },
+  {
+   "name": "Liteso",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Physique",
+   "scaling": "Défense S, Agilité A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "L'attaque de base consomme tous les Boucliers pour infliger +100 % de dégâts par Bouclier."
+    },
+    {
+     "level": 10,
+     "effectFr": "+1 Bouclier sur contre-attaque."
+    },
+    {
+     "level": 20,
+     "effectFr": "L'attaque de base donne 4 Perfection."
+    }
+   ],
+   "howToGet": "Lumière (acte III) : vaincre le citoyen de Lumière sur la Place centrale.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Liteso",
+   "confidence": "medium"
+  },
+  {
+   "name": "Lithelim",
+   "nameInGuide": null,
+   "character": "Lune",
+   "element": "Néant",
+   "scaling": "Vitalité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "50 % de chances de générer une Tache sombre en consommant des Taches ; +50 % de dégâts avec les compétences par Tache sombre active."
+    },
+    {
+     "level": 10,
+     "effectFr": "+1 PA en consommant une Tache de lumière."
+    },
+    {
+     "level": 20,
+     "effectFr": "L'attaque de base peut consommer une Tache sombre pour infliger 200 % de dégâts en plus."
+    }
+   ],
+   "howToGet": "Monolithe : sur une table dans la section Lumière corrompue, après le combat contre le Clair Obscur.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Lithelim",
+   "confidence": "medium"
+  },
+  {
+   "name": "Litheson",
+   "nameInGuide": null,
+   "character": "Sciel",
+   "element": "Physique",
+   "scaling": "Agilité A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Pendant la Lune, tous les alliés ont Hâte supérieure ; pendant le Soleil, tous les ennemis ont Lenteur supérieure."
+    },
+    {
+     "level": 10,
+     "effectFr": "Pendant le Crépuscule, tous les alliés ont Hâte supérieure et tous les ennemis Lenteur supérieure."
+    },
+    {
+     "level": 20,
+     "effectFr": "+3 PA en appliquant un bonus ou un malus. Une fois par tour."
+    }
+   ],
+   "howToGet": "Lumière (acte III) : vaincre le citoyen de Lumière près du Catalyseur chroma resplendissant, Place centrale.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Litheson",
+   "confidence": "medium"
+  },
+  {
+   "name": "Lithum",
+   "nameInGuide": null,
+   "character": "Maelle",
+   "element": "Néant",
+   "scaling": "Agilité A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "En Posture virtuose, frapper un ennemi Marqué ne retire pas la Marque."
+    },
+    {
+     "level": 10,
+     "effectFr": "Passe en Posture virtuose sur contre-attaque."
+    },
+    {
+     "level": 20,
+     "effectFr": "Gagne Carapace en quittant la Posture virtuose."
+    }
+   ],
+   "howToGet": "Récompense pour avoir vaincu Alicia.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Lithum",
+   "confidence": "high"
+  },
+  {
+   "name": "Lunerim",
+   "nameInGuide": null,
+   "character": "Lune",
+   "element": "Feu",
+   "scaling": "Vitalité A, Chance S",
+   "passives": null,
+   "howToGet": "Arme de départ de Lune (recrutée à l'acte I, Prairies printanières).",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Lunerim",
+   "confidence": "medium"
+  },
+  {
+   "name": "Lusteson",
+   "nameInGuide": null,
+   "character": "Sciel",
+   "element": "Ténèbres",
+   "scaling": "Vitalité S, Agilité A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Tuer un ennemi porteur de Présages transfère ses Présages à un autre ennemi aléatoire."
+    },
+    {
+     "level": 10,
+     "effectFr": "Applique Marque en consommant des Présages."
+    },
+    {
+     "level": 20,
+     "effectFr": "+20 % de dégâts de Ténèbres avec les compétences."
+    }
+   ],
+   "howToGet": "Champ de bataille oublié : butin du Luster chromatique.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Lusteson",
+   "confidence": "medium"
+  },
+  {
+   "name": "Maellum",
+   "nameInGuide": null,
+   "character": "Maelle",
+   "element": "Physique",
+   "scaling": "Vitalité S",
+   "passives": null,
+   "howToGet": "Arme de départ de Maelle.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Maellum",
+   "confidence": "medium"
+  },
+  {
+   "name": "Martenon",
+   "nameInGuide": null,
+   "character": "Sciel",
+   "element": "Terre",
+   "scaling": "Vitalité S, Agilité A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Au début du Crépuscule, inflige des dégâts à tous les ennemis selon le nombre de charges."
+    },
+    {
+     "level": 10,
+     "effectFr": "Au début du Crépuscule, applique 2 Présages par charge à tous les ennemis."
+    },
+    {
+     "level": 20,
+     "effectFr": "Double la génération de charges de Soleil et de Lune."
+    }
+   ],
+   "howToGet": "Manoir volant : vendue par le marchand gestral Fusoka pour 97 800 Chroma.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Martenon",
+   "confidence": "medium"
+  },
+  {
+   "name": "Medalum",
+   "nameInGuide": null,
+   "character": "Maelle",
+   "element": "Physique",
+   "scaling": "Défense S, Agilité A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Commence en Posture virtuose."
+    },
+    {
+     "level": 10,
+     "effectFr": "En Posture virtuose, chaque Brûlure appliquée est doublée."
+    },
+    {
+     "level": 20,
+     "effectFr": "En Posture virtuose, la Brûlure inflige le double de dégâts."
+    }
+   ],
+   "howToGet": "Récompense en battant Sciel avec Maelle au tournoi de l'Arène gestrale (manquable).",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Medalum",
+   "confidence": "high"
+  },
+  {
+   "name": "Melarum",
+   "nameInGuide": null,
+   "character": "Maelle",
+   "element": "Physique",
+   "scaling": "Vitalité S, Chance A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Les alliés récupèrent 20 % de leurs PV quand elle passe en Posture virtuose."
+    },
+    {
+     "level": 10,
+     "effectFr": "Applique Carapace quand les PV dépassent 80 %."
+    },
+    {
+     "level": 20,
+     "effectFr": "Passe en Posture virtuose quand les PV tombent sous 50 %."
+    }
+   ],
+   "howToGet": "Vieille Lumière : vaincre Renoir.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Melarum",
+   "confidence": "medium"
+  },
+  {
+   "name": "Minason",
+   "nameInGuide": null,
+   "character": "Sciel",
+   "element": "Physique",
+   "scaling": "Vitalité A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Les compétences de Soleil gagnent des dégâts pour chaque Présage sur la cible ; les compétences de Lune ne génèrent plus de charges de Lune."
+    },
+    {
+     "level": 10,
+     "effectFr": "Avec au moins 1 charge de Soleil active, gagne 1 PA supplémentaire par Présage consommé."
+    },
+    {
+     "level": 20,
+     "effectFr": "L'attaque de base peut consommer 1 charge de Soleil pour appliquer 5 Présages."
+    }
+   ],
+   "howToGet": "Les Corbeaux : butin du Chapelier chromatique.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Minason",
+   "confidence": "medium"
+  },
+  {
+   "name": "Moisson",
+   "nameInGuide": null,
+   "character": "Sciel",
+   "element": "Physique",
+   "scaling": "Agilité S, Chance A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Pendant le Crépuscule, tous les dégâts infligés sont convertis en dégâts de Ténèbres."
+    },
+    {
+     "level": 10,
+     "effectFr": "+20 % de dégâts de Ténèbres avec les compétences."
+    },
+    {
+     "level": 20,
+     "effectFr": "Applique Carapace pendant la Lune, Puissance pendant le Soleil et Hâte pendant le Crépuscule."
+    }
+   ],
+   "howToGet": "Continent : butin de la Moissonneuse chromatique.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Moisson",
+   "confidence": "medium"
+  },
+  {
+   "name": "Monocaro",
+   "nameInGuide": null,
+   "character": "Monoco",
+   "element": "Physique",
+   "scaling": "Agilité S, Chance A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Commence le combat en Masque équilibré."
+    },
+    {
+     "level": 10,
+     "effectFr": "Le Masque équilibré applique Puissance pendant 3 tours."
+    },
+    {
+     "level": 20,
+     "effectFr": "Les coups critiques infligent 30 % de dégâts en plus en Masque équilibré."
+    }
+   ],
+   "howToGet": "Arme de départ de Monoco (acte II).",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Monocaro",
+   "confidence": "medium"
+  },
+  {
+   "name": "Noahram",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Physique",
+   "scaling": "Vitalité S",
+   "passives": null,
+   "howToGet": "Arme de départ de Gustave.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Noahram",
+   "confidence": "medium"
+  },
+  {
+   "name": "Nosaram",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Physique",
+   "scaling": "Agilité S, Chance A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Double la Perfection gagnée avec les tirs en visée libre."
+    },
+    {
+     "level": 10,
+     "effectFr": "Les tirs en visée libre brisent 2 Boucliers."
+    },
+    {
+     "level": 20,
+     "effectFr": "+50 % de dégâts en visée libre."
+    }
+   ],
+   "howToGet": "Vendue par le marchand gestral Grour après l'avoir battu en duel.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Nosaram",
+   "confidence": "high"
+  },
+  {
+   "name": "Nusaro",
+   "nameInGuide": null,
+   "character": "Monoco",
+   "element": "Ténèbres",
+   "scaling": "Vitalité A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Les parades font avancer la Roue bestiale d'1 ; subir des dégâts la réinitialise."
+    },
+    {
+     "level": 10,
+     "effectFr": "Les compétences améliorées infligent 30 % de dégâts en plus."
+    },
+    {
+     "level": 20,
+     "effectFr": "+1 PA en changeant de Masque."
+    }
+   ],
+   "howToGet": "Vieille Lumière, depuis le drapeau Right Street.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Nusaro",
+   "confidence": "medium"
+  },
+  {
+   "name": "Painerim",
+   "nameInGuide": null,
+   "character": "Lune",
+   "element": "Terre",
+   "scaling": "Vitalité A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Les compétences de Terre coûtent 1 PA de moins."
+    },
+    {
+     "level": 10,
+     "effectFr": "+20 % de dégâts de Terre avec les compétences."
+    },
+    {
+     "level": 20,
+     "effectFr": "Commence le combat avec 1 Tache de foudre."
+    }
+   ],
+   "howToGet": "Vendue par le marchand gestral Grour après l'avoir battu en duel.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Painerim",
+   "confidence": "high"
+  },
+  {
+   "name": "Plenum",
+   "nameInGuide": null,
+   "character": "Maelle",
+   "element": "Glace",
+   "scaling": "Défense A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "En début de tour, sans posture, passe en Posture défensive."
+    },
+    {
+     "level": 10,
+     "effectFr": "En Posture défensive, double les dégâts de Rupture."
+    },
+    {
+     "level": 20,
+     "effectFr": "Les compétences de soutien coûtent 1 PA de moins."
+    }
+   ],
+   "howToGet": "Moisson jaune : butin de la Glaise dans la section Yellow Spire Wrecks.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Plenum",
+   "confidence": "medium"
+  },
+  {
+   "name": "Potierim",
+   "nameInGuide": null,
+   "character": "Lune",
+   "element": "Glace",
+   "scaling": "Défense A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Les compétences de soin génèrent 1 Tache de lumière supplémentaire."
+    },
+    {
+     "level": 10,
+     "effectFr": "Consommer une Tache de lumière applique Lenteur à un ennemi aléatoire."
+    },
+    {
+     "level": 20,
+     "effectFr": "L'attaque de base génère une Tache de lumière."
+    }
+   ],
+   "howToGet": "Lumière (acte III) : vendue par Cribappa pour 27 360 Chroma (version niv. 15) ; aussi sur le Continent.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Potierim",
+   "confidence": "medium"
+  },
+  {
+   "name": "Ramasson",
+   "nameInGuide": null,
+   "character": "Sciel",
+   "element": "Physique",
+   "scaling": "Vitalité A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Peut consommer 1 charge de Lune en début de tour pour rendre 20 % des PV de chaque allié."
+    },
+    {
+     "level": 10,
+     "effectFr": "L'attaque de base donne 1 charge de Lune."
+    },
+    {
+     "level": 20,
+     "effectFr": "Les compétences de Lune donnent une charge supplémentaire."
+    }
+   ],
+   "howToGet": "Manoir volant : depuis la Place centrale, prendre l'arche à droite et l'ascenseur, vaincre le Cultiste à espadon sur la structure de gauche.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Ramasson",
+   "confidence": "medium"
+  },
+  {
+   "name": "Rangeson",
+   "nameInGuide": null,
+   "character": "Sciel",
+   "element": "Ténèbres",
+   "scaling": "Défense A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Rend 5 % des PV par Présage appliqué."
+    },
+    {
+     "level": 10,
+     "effectFr": "Les compétences de soin coûtent 1 PA de moins."
+    },
+    {
+     "level": 20,
+     "effectFr": "+30 % d'efficacité des soins par charge de Lune ; l'attaque de base donne 1 charge de Lune."
+    }
+   ],
+   "howToGet": "Falaises de la Vague de pierre : vaincre Jerijeri puis l'acheter pour 7 372 Chroma.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Rangeson",
+   "confidence": "medium"
+  },
+  {
+   "name": "Redalim",
+   "nameInGuide": null,
+   "character": "Lune",
+   "element": "Glace",
+   "scaling": "Défense S, Agilité A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Les compétences de soin génèrent 1 Tache de lumière supplémentaire."
+    },
+    {
+     "level": 10,
+     "effectFr": "Génère une Tache de glace au début de chaque tour."
+    },
+    {
+     "level": 20,
+     "effectFr": "Rejoue instantanément en consommant des Taches avec une compétence de soin."
+    }
+   ],
+   "howToGet": "Vieille Lumière (Jardins du manoir, après Renoir) : dans une Cage de peinture.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Redalim",
+   "confidence": "medium"
+  },
+  {
+   "name": "Sadon",
+   "nameInGuide": null,
+   "character": "Sciel",
+   "element": "Lumière",
+   "scaling": "Défense A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "En début de tour, gagne 1 Bouclier si au moins 1 charge de Soleil est active."
+    },
+    {
+     "level": 10,
+     "effectFr": "Applique 5 Présages aux ennemis qui brisent des Boucliers."
+    },
+    {
+     "level": 20,
+     "effectFr": "+2 charges de Soleil sur contre-attaque."
+    }
+   ],
+   "howToGet": "Vaincre le marchand gestral Blooraga puis l'acheter pour 12 800 Chroma.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Sadon",
+   "confidence": "high"
+  },
+  {
+   "name": "Sakaram",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Physique",
+   "scaling": "Agilité S, Chance A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Ne peut pas perdre de Perfection ; aucun bonus de dégâts lié au rang."
+    },
+    {
+     "level": 10,
+     "effectFr": "+50 % de dégâts de l'attaque de base."
+    },
+    {
+     "level": 20,
+     "effectFr": "L'attaque de base donne 4 Perfection."
+    }
+   ],
+   "howToGet": "Sanctuaire ancien : butin du premier Sakapatate robuste ; aussi offerte par Golgra après un duel avec Verso.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Sakaram",
+   "confidence": "medium"
+  },
+  {
+   "name": "Saperim",
+   "nameInGuide": null,
+   "character": "Lune",
+   "element": "Foudre",
+   "scaling": "Défense S, Chance A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Utiliser une attaque de Gradient génère 1 Tache de lumière supplémentaire."
+    },
+    {
+     "level": 10,
+     "effectFr": "Quand une Tache de feu est générée, une Tache de foudre l'est aussi. Une fois par tour."
+    },
+    {
+     "level": 20,
+     "effectFr": "Les attaques et contres de Gradient infligent 50 % de dégâts en plus."
+    }
+   ],
+   "howToGet": "Continent : récompense pour avoir vaincu un groupe d'ennemis.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Saperim",
+   "confidence": "medium"
+  },
+  {
+   "name": "Scaverim",
+   "nameInGuide": null,
+   "character": "Lune",
+   "element": "Ténèbres",
+   "scaling": "Vitalité S, Agilité A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "50 % de chances de générer une Tache sombre en consommant des Taches ; +50 % de dégâts avec les compétences par Tache sombre active."
+    },
+    {
+     "level": 10,
+     "effectFr": "L'attaque de base peut consommer une Tache sombre pour infliger 200 % de dégâts en plus."
+    },
+    {
+     "level": 20,
+     "effectFr": "Avec 4 Taches sombres actives, toute compétence peut les consommer pour infliger 300 % de dégâts en plus."
+    }
+   ],
+   "howToGet": "Feuilles tombantes : récompense pour avoir vaincu le Scavenger.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Scaverim",
+   "confidence": "medium"
+  },
+  {
+   "name": "Scieleson",
+   "nameInGuide": null,
+   "character": "Sciel",
+   "element": "Physique",
+   "scaling": "Agilité S, Chance A",
+   "passives": null,
+   "howToGet": "Arme de départ de Sciel (Village gestral, acte I).",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Scieleson",
+   "confidence": "medium"
+  },
+  {
+   "name": "Seashellum",
+   "nameInGuide": "Seashelum",
+   "character": "Maelle",
+   "element": null,
+   "scaling": "Défense A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "+1 Bouclier en passant en Posture offensive."
+    },
+    {
+     "level": 10,
+     "effectFr": "Sans posture, l'attaque de base fait passer en Posture offensive."
+    },
+    {
+     "level": 20,
+     "effectFr": "+50 % de chances de critique en Posture offensive."
+    }
+   ],
+   "howToGet": "Manoir volant : vendue par le marchand gestral Fusoka pour 75 795 Chroma.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Seashellum",
+   "confidence": "medium"
+  },
+  {
+   "name": "Seeram",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Lumière",
+   "scaling": "Vitalité A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "+1 à tous les gains de Perfection, mais ne peut pas atteindre le rang S."
+    },
+    {
+     "level": 10,
+     "effectFr": "L'attaque de base donne 4 Perfection."
+    },
+    {
+     "level": 20,
+     "effectFr": "+20 % de dégâts de Lumière avec les compétences."
+    }
+   ],
+   "howToGet": "Vaincre les forgerons Bruler et Cruler, puis l'acheter pour 21 275 Chroma.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Seeram",
+   "confidence": "high"
+  },
+  {
+   "name": "Sekarum",
+   "nameInGuide": null,
+   "character": "Maelle",
+   "element": "Physique",
+   "scaling": "Vitalité S, Agilité A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Passe en Posture virtuose en brisant un Bouclier."
+    },
+    {
+     "level": 10,
+     "effectFr": "Les tirs en visée libre brisent 2 Boucliers."
+    },
+    {
+     "level": 20,
+     "effectFr": "En Posture virtuose, tous les dégâts traversent les Boucliers."
+    }
+   ],
+   "howToGet": "Village gestral : vendue par le marchand gestral Eesda pour 4 830 Chroma.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Sekarum",
+   "confidence": "medium"
+  },
+  {
+   "name": "Sidaro",
+   "nameInGuide": null,
+   "character": "Monoco",
+   "element": "Ténèbres",
+   "scaling": "Puissance A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "+30 % de dégâts par compétence améliorée utilisée ; réinitialisé en utilisant une compétence non améliorée."
+    },
+    {
+     "level": 10,
+     "effectFr": "L'attaque de base fait tourner la Roue bestiale sur une valeur aléatoire."
+    },
+    {
+     "level": 20,
+     "effectFr": "Utiliser une compétence améliorée donne 1 PA à tous les autres alliés."
+    }
+   ],
+   "howToGet": "Village gestral : vaincre Golgra en duel avec Monoco.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Sidaro",
+   "confidence": "medium"
+  },
+  {
+   "name": "Simoso",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Lumière",
+   "scaling": "Vitalité A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Une épée éthérée inflige des dégâts de Lumière à chaque dégât infligé avec une compétence."
+    },
+    {
+     "level": 10,
+     "effectFr": "20 % de chances d'appliquer Brûlure en infligeant des dégâts de Lumière."
+    },
+    {
+     "level": 20,
+     "effectFr": "Ne peut pas mourir tant qu'il est au moins au rang A."
+    }
+   ],
+   "howToGet": "Récompense pour avoir vaincu Simon.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Simoso",
+   "confidence": "high"
+  },
+  {
+   "name": "Sireso",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Physique",
+   "scaling": "Vitalité S, Agilité A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Le bonus de dégâts de Perfection s'applique à tous les alliés à moitié ; il ne s'applique plus à Verso."
+    },
+    {
+     "level": 10,
+     "effectFr": "+1 Perfection gagnée sous Puissance."
+    },
+    {
+     "level": 20,
+     "effectFr": "Les compétences de soutien coûtent 1 PA de moins."
+    }
+   ],
+   "howToGet": "Sirène : butin du Cultiste à espadon chromatique.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Sireso",
+   "confidence": "medium"
+  },
+  {
+   "name": "Snowim",
+   "nameInGuide": null,
+   "character": "Lune",
+   "element": "Glace",
+   "scaling": "Vitalité A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Se gèle sous 30 % de PV ; empêche la prochaine instance de dégâts tant que Gelé."
+    },
+    {
+     "level": 10,
+     "effectFr": "En début de tour, si Gelé, retire le Gel et rend 60 % des PV."
+    },
+    {
+     "level": 20,
+     "effectFr": "Gagne 2 Taches de glace et 3 PA en étant Gelé."
+    }
+   ],
+   "howToGet": "Cœurs gelés (ou Manoir volant) : récompense pour avoir vaincu le Gargant.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Snowim",
+   "confidence": "medium"
+  },
+  {
+   "name": "Stalum",
+   "nameInGuide": null,
+   "character": "Maelle",
+   "element": "Feu",
+   "scaling": "Défense S, Chance A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "S'applique Brûlure en début de tour ; +10 % de dégâts par Brûlure sur soi."
+    },
+    {
+     "level": 10,
+     "effectFr": "L'attaque de base applique 2 Brûlures."
+    },
+    {
+     "level": 20,
+     "effectFr": "En Posture défensive, reçoit des soins au lieu des dégâts de Brûlure."
+    }
+   ],
+   "howToGet": "Continent : récompense pour avoir vaincu un groupe d'ennemis (Cœurs gelés).",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Stalum",
+   "confidence": "medium"
+  },
+  {
+   "name": "Sucetton",
+   "nameInGuide": null,
+   "character": "Sciel",
+   "element": "Feu",
+   "scaling": "Agilité B, Chance A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Chaque quatrième coup d'une compétence génère 1 charge de Soleil et applique 5 Présages."
+    },
+    {
+     "level": 10,
+     "effectFr": "+20 % de dégâts par charge de Soleil."
+    },
+    {
+     "level": 20,
+     "effectFr": "Les compétences de Soleil coûtent 1 PA de moins."
+    }
+   ],
+   "howToGet": "Brouillons de Verso (mise à jour « Thank You »).",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Sucetton",
+   "confidence": "medium"
+  },
+  {
+   "name": "Sucreso",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Terre",
+   "scaling": "Vitalité B, Défense A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Rang D en début de tour."
+    },
+    {
+     "level": 10,
+     "effectFr": "Les rangs réduisent les dégâts subis de 20 % par rang au lieu d'augmenter les dégâts infligés."
+    },
+    {
+     "level": 20,
+     "effectFr": "+25 % de dégâts en montant de rang ; réinitialisé en subissant des dégâts."
+    }
+   ],
+   "howToGet": "Derrière le piano à queue sur le balcon de la cabane, au nord de la porte qui parle.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Sucreso",
+   "confidence": "high"
+  },
+  {
+   "name": "Tireso",
+   "nameInGuide": null,
+   "character": "Gustave / Verso",
+   "element": "Terre",
+   "scaling": "Vitalité S, Défense A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Gagne 1 rang en appliquant Marque."
+    },
+    {
+     "level": 10,
+     "effectFr": "L'attaque de base Marque un ennemi."
+    },
+    {
+     "level": 20,
+     "effectFr": "Applique Affaibli en Marquant un ennemi."
+    }
+   ],
+   "howToGet": "The Reacher : défier Eragol en duel puis l'acheter pour 51 635 Chroma.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Tireso",
+   "confidence": "medium"
+  },
+  {
+   "name": "Tissenum",
+   "nameInGuide": null,
+   "character": "Maelle",
+   "element": "Terre",
+   "scaling": "Vitalité A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "En Posture défensive, double les dégâts de Rupture."
+    },
+    {
+     "level": 10,
+     "effectFr": "Gagne 9 PA en brisant un ennemi (Rupture)."
+    },
+    {
+     "level": 20,
+     "effectFr": "Briser un ennemi inflige d'importants dégâts de Terre."
+    }
+   ],
+   "howToGet": "Récompense pour avoir vaincu le Tisseur.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Tissenum",
+   "confidence": "high"
+  },
+  {
+   "name": "Tisseron",
+   "nameInGuide": null,
+   "character": "Sciel",
+   "element": "Foudre",
+   "scaling": "Défense A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Utiliser une compétence de Lune prolonge le Crépuscule d'un tour ; une compétence de Soleil ajoute +50 % au bonus de dégâts du Crépuscule."
+    },
+    {
+     "level": 10,
+     "effectFr": "La durée du Crépuscule augmente de 1."
+    },
+    {
+     "level": 20,
+     "effectFr": "Rejoue en entrant dans le Crépuscule."
+    }
+   ],
+   "howToGet": "Récompense pour avoir vaincu Sirène (impossible à rater).",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Tisseron",
+   "confidence": "high"
+  },
+  {
+   "name": "Trebuchim",
+   "nameInGuide": null,
+   "character": "Lune",
+   "element": "Foudre",
+   "scaling": "Vitalité S, Chance A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Génère une Tache aléatoire sur tir en visée libre."
+    },
+    {
+     "level": 10,
+     "effectFr": "+1 PA quand des Taches sont consommées."
+    },
+    {
+     "level": 20,
+     "effectFr": "L'attaque de base génère 2 Taches aléatoires."
+    }
+   ],
+   "howToGet": "Sanctuaire ancien / Village gestral (vaincre Golgra en duel avec Lune pour une version niv. 27).",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Trebuchim",
+   "confidence": "medium"
+  },
+  {
+   "name": "Troubadim",
+   "nameInGuide": null,
+   "character": "Lune",
+   "element": "Physique",
+   "scaling": "Vitalité A, Défense S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Les tirs en visée libre touchent une cible aléatoire supplémentaire."
+    },
+    {
+     "level": 10,
+     "effectFr": "+50 % de dégâts en visée libre."
+    },
+    {
+     "level": 20,
+     "effectFr": "Génère une Tache aléatoire sur tir en visée libre."
+    }
+   ],
+   "howToGet": "Eaux volantes : butin du boss optionnel Troubadour chromatique.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Troubadim",
+   "confidence": "medium"
+  },
+  {
+   "name": "Urnaro",
+   "nameInGuide": null,
+   "character": "Monoco",
+   "element": "Terre",
+   "scaling": "Vitalité S, Chance A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Passe en Masque tout-puissant en brisant un ennemi (Rupture)."
+    },
+    {
+     "level": 10,
+     "effectFr": "Le Masque tout-puissant donne 2 PA à tous les alliés."
+    },
+    {
+     "level": 20,
+     "effectFr": "+50 % de dégâts de Rupture."
+    }
+   ],
+   "howToGet": "Île céleste (vol d'Esquie requis) : butin de la Glaise chromatique.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Urnaro",
+   "confidence": "medium"
+  },
+  {
+   "name": "Veremum",
+   "nameInGuide": null,
+   "character": "Maelle",
+   "element": "Physique",
+   "scaling": "Vitalité A, Chance S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Sans posture, l'attaque de base fait passer en Posture offensive."
+    },
+    {
+     "level": 10,
+     "effectFr": "Les contre-attaques appliquent Sans défense."
+    },
+    {
+     "level": 20,
+     "effectFr": "+50 % de chances de critique en Posture offensive."
+    }
+   ],
+   "howToGet": "Vendue par Mistra pour 27 744 Chroma.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Veremum",
+   "confidence": "high"
+  },
+  {
+   "name": "Verleso",
+   "nameInGuide": null,
+   "character": "Verso",
+   "element": "Physique",
+   "scaling": "Vitalité S",
+   "passives": null,
+   "howToGet": "Arme de départ de Verso (rejoint le groupe à la fin de l'acte I).",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Verleso",
+   "confidence": "medium"
+  },
+  {
+   "name": "Volesterum",
+   "nameInGuide": null,
+   "character": "Maelle",
+   "element": "Physique",
+   "scaling": "Vitalité A, Agilité S",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "+1 PA en changeant de posture."
+    },
+    {
+     "level": 10,
+     "effectFr": "Sans posture, l'attaque de base fait passer en Posture défensive."
+    },
+    {
+     "level": 20,
+     "effectFr": "Rend 5 % des PV en changeant de posture."
+    }
+   ],
+   "howToGet": "Lumière (acte III).",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Volesterum",
+   "confidence": "medium"
+  },
+  {
+   "name": "Yeverum",
+   "nameInGuide": null,
+   "character": "Maelle",
+   "element": "Physique",
+   "scaling": "Défense S, Agilité A",
+   "passives": [
+    {
+     "level": 4,
+     "effectFr": "Appliquer Carapace applique aussi 1 Bouclier."
+    },
+    {
+     "level": 10,
+     "effectFr": "En appliquant des Boucliers, donne aussi 1 PA."
+    },
+    {
+     "level": 20,
+     "effectFr": "En passant en Posture virtuose, double tous les Boucliers des alliés."
+    }
+   ],
+   "howToGet": "Vendue par le marchand gestral Grour pour 101 608 Chroma.",
+   "sourceUrl": "https://expedition33.wiki.fextralife.com/Yeverum",
+   "confidence": "high"
+  }
+ ]
+}

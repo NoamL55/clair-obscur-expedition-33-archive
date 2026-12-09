@@ -1,7 +1,7 @@
 export interface Source { sourceUrl:string; confidence:string }
 export interface Character extends Source {id:string;name:string;role:string;mechanic:string;stage?:string}
 export interface Build extends Source {id:string;characterId:string;name:string;style:'puissant'|'fun';stage:string;weapon:string;attributes:string[];skills:string[];pictos:string[];luminas:string[];rotation:string[];team:string[];caveat:string}
-export interface Picto extends Source {id:string;name:string;nameEn:string;category:string;cost:number|null;effect:string;region:string|null;location:string|null;locationPrecision?:'region'|'condition'|'detailed';mapUrl?:string|null}
+export interface Picto extends Source {spotImage?:string;spotMap?:string;spotUrl?:string;howTo?:string;howToLang?:string;id:string;name:string;nameEn:string;category:string;cost:number|null;effect:string;region:string|null;location:string|null;locationPrecision?:'region'|'condition'|'detailed';mapUrl?:string|null}
 export interface Enemy extends Source {id:string;name:string;nameEn?:string;weaknesses:string[]|null;resistances:string[]|null;immunities?:string[]|null;absorbs?:string[]|null;weakpoint?:string|null;region:string|null;attacks?:string[]|null}
 export interface Boss extends Enemy {category:string;strategy:string[];team:string[];buildIds:string[];rewards?:string[];strategyConfidence?:string}
 export interface Trial extends Source{id:string;stage:number;trial:number;enemies:string[]}
