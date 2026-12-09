@@ -487,3 +487,13 @@ html body .app-shell.nav-closed .site-header nav.guide-nav{transform:translateX(
 @media(max-width:1099px){.archive-menu{right:4%!important}}
 html body .site-header .archive-music{z-index:90}
 html body .music-info{z-index:90}
+/* Sommaire : croix en haut, languette fléchée au milieu de son bord gauche pour le refermer vers la droite. */
+.guide-nav-top{display:flex;justify-content:flex-end;margin:-8px -4px 6px}
+.guide-nav-close{width:34px;height:34px;display:grid;place-items:center;border:1px solid #d8b87244;background:none;color:#e9dcc0;cursor:pointer;transition:color .2s,border-color .2s,box-shadow .2s}
+.guide-nav-close svg{width:18px;height:18px}
+.guide-nav-close:hover,.guide-nav-close:focus-visible{color:#f6dfa8;border-color:#d8b872;box-shadow:0 0 14px #d8b87255}
+.guide-nav-tab{position:fixed;z-index:61;top:calc(50% + var(--chrome-h,62px)/2);right:220px;width:26px;height:64px;transform:translateY(-50%);display:grid;place-items:center;border:1px solid #ffffff1f;border-right:0;background:#0b0e12f2;color:#d8b872;cursor:pointer}
+.guide-nav-tab svg{width:16px;height:16px}
+.guide-nav-tab:hover,.guide-nav-tab:focus-visible{color:#f6dfa8;box-shadow:-6px 0 16px #d8b87233}
+.guide-nav-tab{transition:right .45s cubic-bezier(.16,1,.3,1),opacity .3s}
+.app-shell.nav-closed .guide-nav-tab{right:-30px;opacity:0;pointer-events:none}

@@ -20,19 +20,19 @@
   "author": "Clair Obscur Wiki (wiki.gg) - file name credits Alan Reynaud (Sandfall Interactive)"
  },
  "reaper-cultist": {
-  "image": "/images/tower/reaper-cultist.webp",
-  "sourceUrl": "https://clairobscur.wiki.gg/wiki/File:T_UI_HUD_Portrait_CultistMage.png",
-  "author": "Clair Obscur Wiki (wiki.gg) - game asset (Sandfall Interactive)"
+  "image": "/images/encounters/encounter-117-chromatic-reaper-cultist.jpg",
+  "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=vFk1cJFirLY40Ms6zDIM",
+  "author": "GMTreks"
  },
  "ceramic-chevaliere": {
   "image": "/images/tower/ceramic-chevaliere.webp",
-  "sourceUrl": "https://clair-obscur.fandom.com/wiki/File:Coe33_Ceramic_Chevali%C3%A8re.png",
-  "author": "Clair Obscur Wiki (Fandom)"
+  "sourceUrl": "https://clairobscur.wiki.gg/wiki/File:Reynaud-alan-enemy-10old-lumiere-chevaliere-bg.jpg",
+  "author": "Clair Obscur Wiki (wiki.gg) - render by Alan Reynaud (Sandfall Interactive)"
  },
  "moissonneuse": {
-  "image": "/images/tower/moissonneuse.webp",
-  "sourceUrl": "https://clairobscur.wiki.gg/wiki/File:T_UI_HUD_Portrait_Moissoneusse.png",
-  "author": "Clair Obscur Wiki (wiki.gg) - game asset (Sandfall Interactive)"
+  "image": "/images/encounters/encounter-021-jovial-moissonneuse.jpg",
+  "sourceUrl": "https://gmtreks.com/expedition-33/map/visages?markerId=MvtPrpD7TmLRd52ZkgBn",
+  "author": "GMTreks"
  },
  "orphelin": {
   "image": "/images/tower/orphelin.webp",
@@ -41,13 +41,13 @@
  },
  "sapling": {
   "image": "/images/tower/sapling.webp",
-  "sourceUrl": "https://clair-obscur.fandom.com/wiki/File:Coe33_Sapling.png",
-  "author": "Clair Obscur Wiki (Fandom)"
+  "sourceUrl": "https://clairobscur.wiki.gg/wiki/File:Reynaud-alan-enemy-00yellow-sapling-bg.jpg",
+  "author": "Clair Obscur Wiki (wiki.gg) - render by Alan Reynaud (Sandfall Interactive)"
  },
  "portier": {
-  "image": "/images/tower/portier.webp",
-  "sourceUrl": "https://clair-obscur.fandom.com/wiki/File:Portier.png",
-  "author": "Clair Obscur Wiki (Fandom)"
+  "image": "/images/encounters/encounter-114-chromatic-portier.jpg",
+  "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=QRmLxTIdqIhNoUuQxtWc",
+  "author": "GMTreks"
  },
  "pelerin": {
   "image": "/images/tower/pelerin.webp",
@@ -60,9 +60,9 @@
   "author": "Clair Obscur Wiki (wiki.gg) - file name credits Alan Reynaud (Sandfall Interactive)"
  },
  "flame-eveque": {
-  "image": "/images/tower/flame-eveque.webp",
-  "sourceUrl": "https://clairobscur.wiki.gg/wiki/File:T_UI_HUD_Portrait_EvequeFire.png",
-  "author": "Clair Obscur Wiki (wiki.gg) - game asset (Sandfall Interactive)"
+  "image": "/images/encounters/encounter-057-flame-eveque.jpg",
+  "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=GhMvCyPZJqlbThWZYXbe",
+  "author": "GMTreks"
  },
  "francois": {
   "image": "/images/tower/francois.webp",
@@ -75,13 +75,13 @@
   "author": "Clair Obscur Wiki (Fandom)"
  },
  "thunder-eveque": {
-  "image": "/images/tower/thunder-eveque.webp",
-  "sourceUrl": "https://clairobscur.wiki.gg/wiki/File:T_UI_HUD_Portrait_EvequeLightning.png",
-  "author": "Clair Obscur Wiki (wiki.gg) - game asset (Sandfall Interactive)"
+  "image": "/images/encounters/encounter-079-thunder-eveque.jpg",
+  "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=2riuqOxbmmRN30CbKIBF",
+  "author": "GMTreks"
  },
  "frost-eveque": {
-  "image": "/images/tower/frost-eveque.webp",
-  "sourceUrl": "https://clairobscur.wiki.gg/wiki/File:T_UI_HUD_Portrait_EvequeIce.png",
-  "author": "Clair Obscur Wiki (wiki.gg) - game asset (Sandfall Interactive)"
+  "image": "/images/encounters/encounter-058-frost-eveque.jpg",
+  "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=LNPebISHbdA6zkXYSSDI",
+  "author": "GMTreks"
  }
 }

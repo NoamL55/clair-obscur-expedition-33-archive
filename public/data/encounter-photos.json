@@ -163,8 +163,8 @@
   },
   "encounter-023-sorrowful-chapelier": {
     "image": "/images/encounters/encounter-023-sorrowful-chapelier.jpg",
-    "sourceUrl": "https://gmtreks.com/expedition-33/map/visages?markerId=VnBGxBkmjd70ehZmgYLn",
-    "author": "GMTreks",
+    "sourceUrl": "https://clairobscur.wiki.gg/wiki/File:Reynaud-alan-enemy-11visage-chapelier-bg.jpg",
+    "author": "Clair Obscur Wiki (wiki.gg) - render by Alan Reynaud (Sandfall Interactive)",
     "name": "Sorrowful Chapelier"
   },
   "encounter-024-visages": {
@@ -541,14 +541,14 @@
   },
   "simon-divergent": {
     "image": "/images/encounters/simon-divergent.jpg",
-    "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/570981",
-    "author": "Game8",
+    "sourceUrl": "Capture fournie par Noam",
+    "author": "Sandfall Interactive / Kepler Interactive",
     "name": "simon-divergent"
   },
   "clea-unleashed": {
     "image": "/images/encounters/clea-unleashed.jpg",
-    "sourceUrl": "https://www.gamer.org/clair-obscur-expedition-33-clea-unleashed-guide-how-to-defeat-location/",
-    "author": "gamer.org",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/flying-manor?markerId=j6GMxW3aPGB1AxRaHAWX",
+    "author": "GMTreks",
     "name": "clea-unleashed"
   },
   "renoir-final": {
@@ -559,8 +559,8 @@
   },
   "chromatic-lampmaster": {
     "image": "/images/encounters/chromatic-lampmaster.jpg",
-    "sourceUrl": "https://www.neoseeker.com/clair-obscur-expedition-33/Lampmaster",
-    "author": "Neoseeker",
+    "sourceUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=bFg7stFUx858OP4hY3rS",
+    "author": "GMTreks",
     "name": "chromatic-lampmaster"
   }
 }
