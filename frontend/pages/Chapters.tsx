@@ -4,8 +4,8 @@ import '../chapters.css';
 
 const acts=[
  {fr:'Prologue',en:'Prologue',place:'Lumière',image:'/images/chapters/prologue.jpg',source:'https://www.neoseeker.com/clair-obscur-expedition-33/Lumiere',zones:['Lumière']},
- {fr:'Acte I',en:'Act I',place:'Spring Meadows',image:'/images/chapters/act-one.jpg',source:'https://game-checklists.com/expedition33/spring-meadows-checklist.html',zones:['Spring Meadows','Flying Waters','Ancient Sanctuary','Gestral Village',"Esquie’s Nest",'Stone Wave Cliffs']},
- {fr:'Acte II',en:'Act II',place:'Visages',image:'/images/chapters/act-two.jpg',source:'https://www.mobygames.com/game/241065/clair-obscur-expedition-33/screenshots/playstation-5/1224421/',zones:['Forgotten Battlefield',"Monoco’s Station",'Old Lumière','Visages','Sirène','The Monolith','The Manor']},
+ {fr:'Acte I',en:'Act I',place:'Spring Meadows',image:'/images/chapters/act-one.jpg',source:'https://clairobscur.wiki.gg/wiki/File:T_UI_Level_SpringMeadows.png',zones:['Spring Meadows','Flying Waters','Ancient Sanctuary','Gestral Village',"Esquie’s Nest",'Stone Wave Cliffs']},
+ {fr:'Acte II',en:'Act II',place:'Visages',image:'/images/chapters/act-two.jpg',source:'https://clairobscur.wiki.gg/wiki/File:T_UI_Level_Visages.png',zones:['Forgotten Battlefield',"Monoco’s Station",'Old Lumière','Visages','Sirène','The Monolith','The Manor']},
  {fr:'Acte III',en:'Act III',place:'Lumière',image:'/images/chapters/act-three.jpg',source:'https://vandal.elespanol.com/guias/guia-clair-obscur-expedition-33-trucos-consejos-y-secretos/final-lumire',zones:['Lumière']}
 ];
 

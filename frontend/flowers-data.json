@@ -98,7 +98,7 @@
     "id": "arvensis",
     "name": "Knautia arvensis",
     "image": "/images/flowers/arvensis.jpeg",
-    "sourceUrl": "https://www.rhs.org.uk/plants/knautia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20130528Knautia_arvensis1.jpg",
     "group": "botany",
     "fr": {
       "height": "≈ 1–1,5 m",
@@ -111,13 +111,14 @@
       "colour": "Lilac to mauve",
       "interest": "Field scabious, for flower meadows, wild gardens and pollinator-friendly planting.",
       "culture": "Sun; meadow, ordinary to drained soil."
-    }
+    },
+    "credit": "AnRo0002, CC0 (Wikimedia Commons)"
   },
   {
     "id": "integrifolia",
     "name": "Knautia integrifolia",
     "image": "/images/flowers/integrifolia.jpeg",
-    "sourceUrl": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A319392-1",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Knautia_integrifolia_(13605768393).jpg",
     "group": "botany",
     "fr": {
       "height": "≈ 30–60 cm",
@@ -130,13 +131,14 @@
       "colour": "Pale pink to lilac",
       "interest": "An annual for seed-growing enthusiasts, sometimes with strikingly radiating outer florets.",
       "culture": "Grow as an annual from seed in a bright position."
-    }
+    },
+    "credit": "Donald Hobern from Copenhagen, Denmark, CC BY 2.0 (Wikimedia Commons)"
   },
   {
     "id": "longifolia",
     "name": "Knautia longifolia",
     "image": "/images/flowers/longifolia.jpeg",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/Category:Knautia_longifolia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Knautia_longifolia_IMG_1054.jpg",
     "group": "botany",
     "fr": {
       "height": "Variable",
@@ -149,13 +151,14 @@
       "colour": "Pale mauve",
       "interest": "A less common species with long leaves and pale flower heads, of interest to collectors.",
       "culture": "Best suited to naturalistic gardens."
-    }
+    },
+    "credit": "Michael Schmid, CC BY 3.0 (Wikimedia Commons)"
   },
   {
     "id": "dipsacifolia",
     "name": "Knautia dipsacifolia",
     "image": "/images/flowers/dipsacifolia.jpeg",
-    "sourceUrl": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A319369-1",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Knautia_dipsacifolia_at_Lac_de_Tavaneuse_(1).jpg",
     "group": "botany",
     "fr": {
       "height": "Souvent haute",
@@ -168,13 +171,14 @@
       "colour": "Lilac to violet",
       "interest": "A European woodland and mountain species for naturalistic planting.",
       "culture": "A cool, natural setting, depending on provenance."
-    }
+    },
+    "credit": "Krzysztof Golik, CC BY-SA 4.0 (Wikimedia Commons)"
   },
   {
     "id": "drymeja",
     "name": "Knautia drymeja",
     "image": "/images/flowers/drymeja.jpeg",
-    "sourceUrl": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A319371-1",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:IKAL20140608_Knautie2.jpg",
     "group": "botany",
     "fr": {
       "height": "Variable",
@@ -187,6 +191,7 @@
       "colour": "Violet-pink",
       "interest": "A European species rarely found in commerce, of interest to botanical collectors.",
       "culture": "Best suited to enthusiasts of rare species."
-    }
+    },
+    "credit": "IKAl, CC BY-SA 3.0 (Wikimedia Commons)"
   }
 ]
