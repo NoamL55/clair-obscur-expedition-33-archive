@@ -13,7 +13,7 @@
 .gateway-prelude-echo-two{bottom:19%;left:6%;opacity:clamp(0,calc((var(--prelude-progress) - .48)*8),1);transform:translateY(calc((1 - var(--prelude-progress))*80px))}
 .gateway-prelude-end{right:6%;bottom:8%;text-align:right;opacity:clamp(0,calc((var(--prelude-progress) - .72)*7),1);pointer-events:auto}
 .gateway-prelude-end a{display:inline-flex;align-items:center;gap:22px;margin-top:8px;padding:12px 0;border-bottom:1px solid #e6ca94;color:#fff4db;font:500 clamp(29px,3vw,45px)/1 var(--serif)}
-.gateway-prelude-end a:hover{color:#f3ca74}
+@media (hover:hover) and (pointer:fine){.gateway-prelude-end a:hover{color:#f3ca74}}
 .gateway-prelude-scroll{bottom:25px}
 .character-gateway-v2{position:relative;isolation:isolate;border-top:1px solid #bf985c55;box-shadow:0 -35px 75px #060706dd}
 .character-gateway-v2:before{content:'';position:absolute;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(180deg,#0b0d12e8,#0b0d12f2 63%,#0b0d12),url('/images/monolith-index-noam.webp') center 20%/cover fixed;opacity:.63}
@@ -36,7 +36,7 @@
 .archive-menu-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;padding-bottom:13px;border-bottom:1px solid #d7bc8550;color:#d9bd87;font-size:11px;letter-spacing:.18em}
 .archive-menu-heading button{border:0;background:transparent;color:#ead8ae;font-size:26px;line-height:1;cursor:pointer}
 .archive-menu>button{display:flex;justify-content:space-between;align-items:center;width:100%;padding:12px 2px;border:0;border-bottom:1px solid #ffffff20;background:transparent;color:#f3e8d0;text-align:left;cursor:pointer}
-.archive-menu>button:hover,.archive-menu-links a:hover{color:#f7c771}
+@media (hover:hover) and (pointer:fine){.archive-menu>button:hover,.archive-menu-links a:hover{color:#f7c771}}
 .archive-menu b{color:#d8b872;font-size:11px;letter-spacing:.1em}
 .archive-menu-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 18px;margin-top:20px}
 .archive-menu-links a{padding:7px 0;color:#cbc6b6;font-size:12px;line-height:1.35}

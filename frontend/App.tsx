@@ -1,3 +1,6 @@
+// Parallaxe au défilement : la variable est posée sur ces seuls calques, pas sur <html>,
+// sinon chaque image du défilement recalcule le style de toute la page.
+const PARALLAX='.gommage-botany,.archive-atmosphere,.world-backdrop,.world-depth-one,.world-depth-two,.hero-depth-far,.hero-depth-near,.hero-astral-ring,.hero-drift-mark';
 const Credits=lazy(()=>import('./pages/Credits'));
 const Chapters=lazy(()=>import('./pages/Chapters'));
 const Collectibles=lazy(()=>import('./pages/Collectibles'));
@@ -9,7 +12,7 @@ import VideoLinks from './components/VideoLinks';
 const sectionVideos:Record<string,'bosses'|'collectibles'|'atlas'|'bestiary'>={boss:'bosses',collections:'collectibles',atlas:'atlas',bestiaire:'bestiary'};
 import {useI18n,localizeCatalog} from './i18n';
 import {buildIndex,SectionNav,GlobalSearch} from './components/SiteIndex';
-import {lazy,Suspense,useEffect,useState,useMemo,useRef,type CSSProperties} from 'react';
+import {lazy,Suspense,useEffect,useState,useMemo,useRef,useLayoutEffect,type CSSProperties} from 'react';
 import {useCatalog} from './useCatalog';
 import type {Section} from './types';
 import CharacterGateway from './components/CharacterGateway';
@@ -48,7 +51,7 @@ export default function App(){const {tr,locale,setLocale}=useI18n();
   useEffect(()=>{setNavOpen(wide()&&!immersive(current.section)&&!navClosedByUser.current);},[current.section]);
   useEffect(()=>{const h=document.querySelector<HTMLElement>('.site-header');if(!h)return;const set=()=>document.documentElement.style.setProperty('--chrome-h',h.offsetHeight+'px');set();const ro=new ResizeObserver(set);ro.observe(h);return()=>ro.disconnect();},[]);
   // Vues immersives : l'en-tête flotte, transparent, au-dessus de l'image, sans coupure.
-  useEffect(()=>{document.documentElement.dataset.view=immersive(current.section)?'immersive':'page';document.documentElement.dataset.section=current.section;},[current.section]);
+  useLayoutEffect(()=>{document.documentElement.dataset.view=immersive(current.section)?'immersive':'page';document.documentElement.dataset.section=current.section;},[current.section]);
   const [explore,setExplore]=useState(false),[moon,setMoon]=useState(false),[zoom,setZoom]=useState(35),[burst,setBurst]=useState(0),[menuOpen,setMenuOpen]=useState(false);
   useEffect(()=>{
     const listener=()=>{const next=route();setCurrent(next);setQuery(next.params.get('q')??'');setPicto(next.section==='pictos'?next.params.get('picto'):null);setExplore(false);setMenuOpen(false);requestAnimationFrame(()=>next.section==='personnages'||next.section==='accueil'?window.scrollTo({top:0,behavior:'instant'}):document.querySelector('#guide')?.scrollIntoView({behavior:'instant'}));};
@@ -57,7 +60,7 @@ export default function App(){const {tr,locale,setLocale}=useI18n();
     return()=>{window.removeEventListener('hashchange',listener);media.removeEventListener('change',reduce);};
   },[]);
   useEffect(()=>{document.documentElement.dataset.motion=motion?'full':'reduced';},[motion]);
-  useEffect(()=>{if(!motion)return;let frame=0;const update=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>{document.documentElement.style.setProperty('--archive-scroll',String(Math.min(window.scrollY,1600)));});};update();window.addEventListener('scroll',update,{passive:true});return()=>{window.removeEventListener('scroll',update);cancelAnimationFrame(frame);document.documentElement.style.removeProperty('--archive-scroll');};},[motion]);
+  useEffect(()=>{if(!motion)return;let frame=0;const update=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>{const v=String(Math.min(window.scrollY,1600));document.querySelectorAll<HTMLElement>(PARALLAX).forEach(el=>el.style.setProperty('--archive-scroll',v));});};update();window.addEventListener('scroll',update,{passive:true});return()=>{window.removeEventListener('scroll',update);cancelAnimationFrame(frame);document.querySelectorAll<HTMLElement>(PARALLAX).forEach(el=>el.style.removeProperty('--archive-scroll'));};},[motion]);
   useEffect(()=>{document.documentElement.dataset.palette=moon?'moon':'gold';},[moon]);
   useEffect(()=>{if(!menuOpen)return;const closeWithKey=(event:KeyboardEvent)=>{if(event.key==='Escape')setMenuOpen(false);};const closeOutside=(event:PointerEvent)=>{const target=event.target;if(target instanceof Element&&!target.closest('.archive-menu,.archive-menu-toggle'))setMenuOpen(false);};window.addEventListener('keydown',closeWithKey);document.addEventListener('pointerdown',closeOutside);return()=>{window.removeEventListener('keydown',closeWithKey);document.removeEventListener('pointerdown',closeOutside);};},[menuOpen]);
   const selected=data?.pictos.find(p=>p.id===picto),sectionLabel=[...sections,...legalPages].find(([s])=>s===current.section)?.[1]??'Guide';

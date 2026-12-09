@@ -5,9 +5,9 @@
 .boss-journey-intro p{max-width:560px;color:#c9c4b8;font-size:16px;line-height:1.75}
 .boss-story-stack{display:grid;gap:22px}
 .boss-journey-card,.boss-challenge-card,.boss-simon-card,.boss-divergent-card{position:relative;display:block;width:100%;overflow:hidden;border:1px solid #d5b5824d;background:#101419;color:#f5ebdb;text-align:left;cursor:pointer;isolation:isolate;box-shadow:0 25px 70px #0009;transition:border-color .3s,box-shadow .3s}
-.boss-journey-card:hover,.boss-challenge-card:hover,.boss-simon-card:hover,.boss-divergent-card:hover{border-color:#f0d093;box-shadow:0 35px 90px #000c}
+@media (hover:hover) and (pointer:fine){.boss-journey-card:hover,.boss-challenge-card:hover,.boss-simon-card:hover,.boss-divergent-card:hover{border-color:#f0d093;box-shadow:0 35px 90px #000c}}
 .boss-journey-card:before,.boss-challenge-card:before,.boss-simon-card:before,.boss-divergent-card:before{content:'';position:absolute;inset:0;background-image:var(--boss-image);background-position:center;background-size:cover;filter:saturate(.8) contrast(1.13);transform:scale(1.01);transition:transform .8s cubic-bezier(.16,1,.3,1)}
-.boss-journey-card:hover:before,.boss-challenge-card:hover:before,.boss-simon-card:hover:before,.boss-divergent-card:hover:before{transform:scale(1.065)}
+@media (hover:hover) and (pointer:fine){.boss-journey-card:hover:before,.boss-challenge-card:hover:before,.boss-simon-card:hover:before,.boss-divergent-card:hover:before{transform:scale(1.065)}}
 .boss-journey-card:after,.boss-challenge-card:after,.boss-simon-card:after,.boss-divergent-card:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#090b10f2 0%,#090b10c0 34%,#090b1032 76%),linear-gradient(0deg,#080a0ee8,transparent 28%,#080a0e44)}
 .boss-journey-card{height:clamp(500px,78svh,840px);position:sticky;top:var(--header-h,132px)}
 .boss-story-stack .boss-journey-card:nth-child(n+3):after{background:linear-gradient(90deg,#090b10f5 0%,#090b10cc 38%,#090b1055 82%),linear-gradient(0deg,#080a0eeb,transparent 35%,#080a0e99)}
@@ -132,7 +132,7 @@
 .tower-chips>*:not(:has(img)){padding-left:14px}
 .tower-chips img{width:32px;height:32px;border-radius:50%;object-fit:cover;background:#000}
 .tower-chips button{cursor:pointer;transition:border-color .2s,background .2s}
-.tower-chips button:hover,.tower-chips button:focus-visible{border-color:#f0d093;background:#2a2114}
+.tower-chips button:focus-visible{border-color:#f0d093;background:#2a2114}@media (hover:hover) and (pointer:fine){.tower-chips button:hover{border-color:#f0d093;background:#2a2114}}
 @media(max-width:700px){.boss-tower-panel{justify-content:flex-start;padding:16px 12px 44px}.boss-tower-panel thead{display:none}.boss-tower-panel tbody th{width:44px;font-size:30px;padding:8px 6px}.boss-tower-panel td{padding:5px 6px}.boss-tower-panel td:nth-child(2),.boss-tower-panel tr:not(.stage-start) td:first-child{width:22px}.tower-chips{gap:5px}.tower-chips>*{min-height:32px;font-size:11.5px;padding:3px 9px 3px 3px}.tower-chips img{width:24px;height:24px}}
 @media(prefers-reduced-motion:reduce){.boss-journey-panel[data-fx]{transform:none!important;filter:none!important;clip-path:none!important;box-shadow:none!important;transition:none!important}.boss-descent:before,.boss-descent>i{animation:none}}
 [data-motion=reduced] .boss-journey-panel[data-fx]{transform:none!important;filter:none!important;clip-path:none!important;box-shadow:none!important;transition:none!important}
@@ -177,7 +177,7 @@ button.tower-foe{cursor:pointer}
 .tower-foe-img b{font:400 64px var(--serif);color:#3a3f48}
 .tower-foe:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#06080bee,transparent 55%)}
 .tower-foe-name{position:relative;z-index:1;padding:10px 12px;font:600 13px/1.25 Manrope,Arial,sans-serif}
-button.tower-foe:hover .tower-foe-img{transform:scale(1.07)}
+@media (hover:hover) and (pointer:fine){button.tower-foe:hover .tower-foe-img{transform:scale(1.07)}}
 button.tower-foe:focus-visible{outline:2px solid #e3c18d;outline-offset:-2px}
 .boss-journey-panel[data-fx=tower]{transform:translateY(8%) scale(.96);filter:none;opacity:0;transition:opacity .6s ease,transform .9s cubic-bezier(.16,1,.3,1),visibility 0s linear .9s}
 .boss-journey-panel[data-fx=tower].is-before{transform:translateY(-8%) scale(1.04)}
@@ -188,7 +188,7 @@ html,body{overflow-x:clip}
 .tower-explorer{grid-template-rows:auto auto auto 1fr}
 .tower-picker{display:flex;flex-wrap:wrap;gap:6px}
 .tower-picker button{min-width:46px;height:42px;border:1px solid #ffffff26;background:#0b0e12cc;color:#d9cfbb;font:400 20px var(--serif);cursor:pointer;transition:background .2s,border-color .2s,color .2s}
-.tower-picker button:hover{border-color:#e3c18d}
+@media (hover:hover) and (pointer:fine){.tower-picker button:hover{border-color:#e3c18d}}
 .tower-picker button[aria-pressed=true]{background:#e3c18d;border-color:#e3c18d;color:#14110b}
 .tower-trial-tabs{display:flex;gap:4px;border-bottom:1px solid #ffffff22}
 .tower-trial-tabs button{padding:10px 18px;border:0;border-bottom:2px solid transparent;background:none;color:#a9a08c;font:600 14px Manrope,Arial,sans-serif;cursor:pointer}
