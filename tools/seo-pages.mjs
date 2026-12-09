@@ -77,7 +77,39 @@ for (const extra of ['credits', 'confidentialite', 'cookies', 'droits-rgpd', 'me
   fs.writeFileSync(path.join(dist, extra, 'index.html'), html);
 }
 
+// Pages détail : une par boss, Picto, personnage (ses builds) et arme. Ce sont elles qui répondent
+// aux recherches précises (« Simon Clair Obscur », « Picto Painted Power », « build Maëlle »).
+const weapons = read('public/data/weapons.json').weapons ?? [];
+const items = read('public/data/collectibles.json').items ?? [];
+const ul = (a) => (Array.isArray(a) && a.length ? list(a.map(esc)) : a ? `<p>${esc(a)}</p>` : '');
+const pictoName = (id) => catalog.pictos.find((p) => p.id === id)?.name ?? id;
+const details = [];
+const G = 'Clair Obscur: Expedition 33';
+for (const b of catalog.bosses) details.push({ section: 'boss', path: `/boss/${b.id}`, h1: `${b.name} : comment le battre`, title: `${b.name} : stratégie, faiblesses et équipe | ${G}`, description: `Comment battre ${b.name} dans ${G} (${b.region}) : faiblesses, attaques à surveiller, équipe et builds conseillés.`.slice(0, 160), image: b.image,
+  html: `<p>Région : ${esc(b.region)}. Faible à : ${esc(join(b.weaknesses)) || '—'}. Résiste à : ${esc(join(b.resistances)) || '—'}.</p><h2>Attaques</h2>${ul(b.attacks)}<h2>Stratégie</h2>${ul(b.strategy)}${b.rewards?.length ? `<h2>Récompenses</h2>${ul(b.rewards)}` : ''}` });
+for (const p of catalog.pictos) details.push({ section: 'pictos', path: `/pictos/${p.id}`, h1: `Picto ${p.name}`, title: `Picto ${p.name} : effet et emplacement | ${G}`, description: `${p.name} (${G}) : ${p.effect} Où le trouver : ${p.location || p.region}.`.slice(0, 160), image: p.spotImage,
+  html: `<p><strong>Effet :</strong> ${esc(p.effect)}</p><p><strong>Coût en Lumina :</strong> ${esc(p.cost)}. <strong>Catégorie :</strong> ${esc(p.category)}.</p><h2>Où le trouver</h2><p>${esc(p.region)}. ${esc(p.location)}</p>${p.howTo && p.howToLang === 'fr' ? `<p>${esc(p.howTo)}</p>` : ''}` });
+for (const c of catalog.characters) { const bs = catalog.builds.filter((b) => b.characterId === c.id); if (!bs.length) continue;
+  details.push({ section: 'builds', path: `/builds/${c.id}`, h1: `Meilleurs builds ${c.name}`, title: `Meilleurs builds ${c.name} : armes, Pictos et Luminas | ${G}`, description: `${bs.length} builds pour ${c.name} dans ${G} : arme, attributs, compétences, Pictos, Luminas et rotation, du début du jeu au post-game.`.slice(0, 160),
+  html: `<p>${esc(c.role)}. ${esc(c.mechanic)}</p>` + bs.map((b) => `<h2>${esc(b.name)}</h2><p>${esc(b.stage)} · style ${esc(b.style)} · arme ${esc(b.weapon)} · attributs ${esc(join(b.attributes))}</p><p>Compétences : ${esc(join(b.skills))}. Pictos : ${esc((b.pictos ?? []).map(pictoName).join(', '))}. Luminas : ${esc((b.luminas ?? []).map(pictoName).join(', '))}.</p>${ul(b.rotation)}`).join('') }); }
+for (const w of weapons) { const it = items.find((i) => i.kind === 'weapon' && (i.name === w.name || i.nameFr === w.name)); if (!it) continue;
+  details.push({ section: 'collections', path: `/collections/${it.id}`, h1: `${w.name}, arme de ${w.character}`, title: `${w.name} : stats, passifs et emplacement | ${G}`, description: `${w.name}, arme de ${w.character} dans ${G} : élément ${w.element}, ${w.scaling}, passifs et où l'obtenir.`.slice(0, 160), image: it.image,
+  html: `<p>Élément : ${esc(w.element)}. Attributs : ${esc(w.scaling)}.</p><h2>Passifs</h2>${list((w.passives ?? []).map((x) => `Niveau ${x.level} : ${esc(x.effectFr)}`))}<h2>Comment l'obtenir</h2><p>${esc(w.howToGet)}</p>` }); }
+
+for (const d of details) {
+  const parent = seo.pages[d.section];
+  const page = { path: d.path, title: d.title, description: d.description, h1: d.h1, intro: '' };
+  let html = render('__detail', page)
+    .replace(`<h1>${esc(d.h1)}</h1><p></p>`, `<h1>${esc(d.h1)}</h1>${d.image ? `<img src="${esc(d.image)}" alt="${esc(d.h1)}" width="640">` : ''}${d.html}<p><a href="${parent.path}">← ${esc(parent.h1)}</a></p>`)
+    .replace('"name":"' + d.h1.replace(/"/g, '\\"') + '","item"', '"name":"' + d.h1.replace(/"/g, '\\"') + '","item"');
+  if (d.image) html = html.replace(/(<meta property="og:image" content=")[^"]*"/, `$1${seo.site}${d.image}"`);
+  const file = path.join(dist, d.path.slice(1) + '.html');
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, html);
+}
+pages.push(...details.map((d) => [d.path, { path: d.path }]));
+
 const today = new Date().toISOString().slice(0, 10);
 fs.writeFileSync(path.join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map(([, p]) => `  <url><loc>${url(p)}</loc><lastmod>${today}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 fs.writeFileSync(path.join(dist, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${seo.site}/sitemap.xml\n`);
-console.log(`Pages SEO : ${pages.length} pages, sitemap.xml et robots.txt écrits.`);
+console.log(`Pages SEO : ${pages.length} pages (dont ${details.length} fiches), sitemap.xml et robots.txt écrits.`);
