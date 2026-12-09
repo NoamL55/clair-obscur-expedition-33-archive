@@ -67,6 +67,14 @@ for (const [id, page] of pages) {
   if (page.path !== '/') fs.writeFileSync(path.join(dist, page.path.slice(1) + '.html'), html);
 }
 
+// Pages hors rubriques (crédits, mentions légales) : même application, pour qu'un rechargement ne donne pas une 404.
+for (const extra of ['credits', 'confidentialite', 'cookies', 'droits-rgpd', 'mentions-legales']) {
+  const html = shell.replace(/(<link rel="canonical" href=")[^"]*"/, `$1${seo.site}/${extra}"`).replace(/(<meta property="og:url" content=")[^"]*"/, `$1${seo.site}/${extra}"`);
+  fs.writeFileSync(path.join(dist, extra + '.html'), html);
+  fs.mkdirSync(path.join(dist, extra), { recursive: true });
+  fs.writeFileSync(path.join(dist, extra, 'index.html'), html);
+}
+
 const today = new Date().toISOString().slice(0, 10);
 fs.writeFileSync(path.join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map(([, p]) => `  <url><loc>${url(p)}</loc><lastmod>${today}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 fs.writeFileSync(path.join(dist, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${seo.site}/sitemap.xml\n`);
