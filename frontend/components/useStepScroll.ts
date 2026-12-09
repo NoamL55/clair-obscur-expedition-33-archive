@@ -38,11 +38,15 @@ export function useStepScroll(ref:RefObject<HTMLElement|null>,count:number,index
     const pinned=()=>{const r=scene.getBoundingClientRect();const raw=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--header-h')),header=Number.isNaN(raw)?Math.min(topOffset,132):raw;return r.top<=header+1&&r.bottom>=window.innerHeight-2;};
     const inRange=(dir:number)=>{const target=current.current+dir;return !!dir&&target>=0&&target<count;};
     // Rythme dynamique : plus les gestes s'enchaînent vite, plus le passage est court (820 → 560 → 420 → 340 ms).
-    let lastStep=0,streak=0;
-    const step=(dir:number)=>{if(!inRange(dir))return false;const now=performance.now();if(now<lockUntil)return true;
+    let lastStep=0,streak=0,lastDir=0,target=index;
+    // Pendant un passage, un geste dans le même sens est ignoré (inertie), mais un demi-tour
+    // est pris tout de suite : on repart de la position actuelle vers l'étape d'où l'on venait.
+    const reversing=(dir:number)=>performance.now()<lockUntil&&dir!==0&&dir!==lastDir;
+    const step=(dir:number)=>{const now=performance.now(),turn=reversing(dir),base=now<lockUntil?target:current.current,next=base+dir;
+      if(!dir||next<0||next>=count)return false;if(now<lockUntil&&!turn)return true;
       streak=now-lastStep<1400?Math.min(streak+1,3):0;lastStep=now;
       const ms=[GLIDE_MS,560,420,340][streak];
-      lockUntil=now+(motion?ms*.72:200);goTo(current.current+dir,ms);return true;};
+      lastDir=dir;target=next;lockUntil=now+(motion?ms*.72:200);goTo(next,ms);return true;};
     const wheel=(e:WheelEvent)=>{
       if(e.ctrlKey)return;
       const now=performance.now(),size=Math.abs(e.deltaY);
@@ -51,7 +55,7 @@ export function useStepScroll(ref:RefObject<HTMLElement|null>,count:number,index
       lastWheel=now;lastDelta=size;
       if(!sameGesture)consumed=false;
       if(size<4||!pinned())return;
-      if(now<lockUntil||consumed){e.preventDefault();return;}
+      if(consumed||(now<lockUntil&&!reversing(Math.sign(e.deltaY)))){e.preventDefault();return;}
       if(step(Math.sign(e.deltaY))){consumed=true;e.preventDefault();}
     };
     const start=(e:TouchEvent)=>{touchY=e.touches[0].clientY;};

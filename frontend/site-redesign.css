@@ -2,15 +2,15 @@
 :root{--surface:#141b20;--line:#d6b77d35;--muted:#b9b8ae;--gold:#dcc18c}
 body{background:#0b0f13;color:#ede8dc}
 .site-header{background:linear-gradient(180deg,#0c1016f9,#111821f0);border-bottom-color:#d6b77d4d;box-shadow:0 12px 35px #0006;backdrop-filter:blur(20px)}
-.site-header nav a{position:relative;transition:color .25s,text-shadow .25s}.site-header nav a:hover,.site-header nav a.active{text-shadow:0 0 18px #e6c9978a}
+.site-header nav a{position:relative;transition:color .25s,text-shadow .25s}.site-header nav a.active{text-shadow:0 0 18px #e6c9978a}@media (hover:hover) and (pointer:fine){.site-header nav a:hover{text-shadow:0 0 18px #e6c9978a}}
 .brand-mark{background:radial-gradient(circle at 50% 40%,#dcc08325,#161b20 70%);box-shadow:inset 0 0 18px #d4b77a33,0 0 23px #d4b77a12;display:grid;place-items:center;padding:0;letter-spacing:0}.brand-mark span{display:block;transform:scale(.82);transform-origin:center;line-height:1}
 .guide-toolbar{background:linear-gradient(90deg,#181d22,#11161b);border-bottom-color:#ddbd8052;box-shadow:0 14px 28px #0004}
 .content{position:relative}.content:before{content:'';position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 92% 10%,#a38d6920,transparent 37%),radial-gradient(ellipse at 6% 45%,#344b5425,transparent 38%);pointer-events:none}
 .section-heading{border-bottom:1px solid #d2b37b33;padding-bottom:24px}.section-heading h2{color:#f3e8d1;letter-spacing:-.03em}.section-heading .eyebrow{color:#d9bd87}
 .boss-feature,.chapter-card,.picto-card,.boss-card,.trial-card,.tip-card,.flower-card,.social-card,.collection-card,.bestial-card{box-shadow:0 16px 35px #0004;border-color:#c5ab7940;transition:border-color .3s,box-shadow .3s,transform .3s}
-.boss-feature:hover,.chapter-card:hover,.picto-card:hover,.boss-card:hover,.trial-card:hover,.tip-card:hover,.flower-card:hover,.social-card:hover,.collection-card:hover,.bestial-card:hover{border-color:#e1c48b8c;box-shadow:0 22px 48px #0008,0 0 25px #d4b6801a}
-.primary-button,.source-link,.segmented button{transition:background .25s,box-shadow .25s,transform .25s}.primary-button:hover{box-shadow:0 0 30px #d1ad7370;transform:translateY(-2px)}
+@media (hover:hover) and (pointer:fine){.boss-feature:hover,.chapter-card:hover,.picto-card:hover,.boss-card:hover,.trial-card:hover,.tip-card:hover,.flower-card:hover,.social-card:hover,.collection-card:hover,.bestial-card:hover{border-color:#e1c48b8c;box-shadow:0 22px 48px #0008,0 0 25px #d4b6801a}}
+.primary-button,.source-link,.segmented button{transition:background .25s,box-shadow .25s,transform .25s}@media (hover:hover) and (pointer:fine){.primary-button:hover{box-shadow:0 0 30px #d1ad7370;transform:translateY(-2px)}}
 .archive-note{background:linear-gradient(110deg,#242825a8,#161b1f);box-shadow:0 24px 60px #0005}
 footer{background:linear-gradient(160deg,#171b1e,#0b0e11);border-top-color:#cbb27f55}
 @media(max-width:760px){.section-heading{gap:12px}.section-heading h2{overflow-wrap:anywhere}.guide-toolbar{box-shadow:none}}
-@media(prefers-reduced-motion:reduce){.primary-button:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){@media (hover:hover) and (pointer:fine){.primary-button:hover{transform:none}}}

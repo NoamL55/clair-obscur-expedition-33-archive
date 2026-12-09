@@ -6,7 +6,7 @@
 .gestral-hero strong{align-self:flex-start;margin-top:24px;padding:12px 17px;border:1px solid #e6c58e8c;color:#f4dba7;font-size:12px;letter-spacing:.22em}
 .gestral-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .gestral-place{min-height:330px;padding:27px;display:flex;flex-direction:column;border:1px solid #d2b37d55;background:radial-gradient(ellipse at 85% 0,#a27b4625,transparent 58%),linear-gradient(145deg,#191b1a,#0d1217);box-shadow:0 15px 40px #0007;transition:border-color .25s,transform .25s}
-.gestral-place:hover{border-color:#e8c88e;transform:translateY(-3px)}
+@media (hover:hover) and (pointer:fine){.gestral-place:hover{border-color:#e8c88e;transform:translateY(-3px)}}
 .gestral-place.is-found{border-color:#dec381a6;background:linear-gradient(145deg,#25251a,#0d1413)}
 .gestral-place>div{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
 .gestral-place>div>span{color:#dfc487;font:italic 36px var(--serif)}
@@ -16,7 +16,7 @@
 .gestral-place footer{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-top:auto;padding-top:18px;border-top:1px solid #d0b78238}
 .gestral-place footer span{max-width:170px;color:#e3c68d;font-size:11px;line-height:1.4}
 .gestral-place footer button{padding:9px 11px;border:1px solid #d5b78577;background:#101519;color:#f3dec0;cursor:pointer;font-size:11px;white-space:nowrap}
-.gestral-place footer button:hover{background:#a67f3b4d}
+@media (hover:hover) and (pointer:fine){.gestral-place footer button:hover{background:#a67f3b4d}}
 .gestral-sources{display:flex;flex-wrap:wrap;gap:13px;margin-top:28px;padding:25px;border:1px solid #cfb07d44;background:#0d1216}
 .gestral-sources p{width:100%;margin:0 0 5px;color:#c7c1b6;line-height:1.6}
 .gestral-sources a{padding:8px 11px;border:1px solid #d9b67755;color:#e8cb99;font-size:12px;text-decoration:none}
