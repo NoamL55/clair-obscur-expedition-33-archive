@@ -479,3 +479,11 @@ html[data-section=personnages] .app-shell>main{padding-top:var(--chrome-h,62px)}
 .thanks-album figcaption small{font-size:.68rem;opacity:.6}
 @media (max-width:560px){.thanks-portrait{grid-template-columns:1fr}.thanks-portrait img{aspect-ratio:4/3}}
 .thanks-portrait:first-child img{object-position:80% 25%}
+/* Menu des rubriques : collé à droite, sous le bouton hamburger. Le lecteur de musique passe au-dessus. */
+html body .app-shell .site-header nav.guide-nav{left:auto!important;right:0!important;padding:18px 14px!important;border-right:0!important;border-left:1px solid #ffffff14!important}
+html body .app-shell.nav-closed .site-header nav.guide-nav{transform:translateX(101%)!important}
+@media(min-width:1100px){.app-shell.nav-open>main,.app-shell.nav-open>footer{margin-left:0!important;margin-right:220px}}
+.archive-menu{left:auto!important;right:240px!important}
+@media(max-width:1099px){.archive-menu{right:4%!important}}
+html body .site-header .archive-music{z-index:90}
+html body .music-info{z-index:90}
