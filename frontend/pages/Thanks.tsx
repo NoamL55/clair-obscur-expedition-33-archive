@@ -32,6 +32,8 @@ const portraits:Portrait[]=[
 type Photo={image:string;credit:string;fr:string;en:string;tall?:boolean};
 /** Album de l'équipe, chaque photo avec sa légende et son crédit. */
 const album:Photo[]=[
+  {image:'/images/sandfall/equipe/tga-scene.webp',credit:'The Game Awards (capture de la diffusion), via Le Journal des Entreprises',fr:'Sur la scène des Game Awards, le 11 décembre 2025 : bérets rouges et marinières pour recevoir le jeu de l’année. Guillaume Broche au micro, avec Tom Guillermin, François Meurisse et Nicholas Maxson-Francombe.',en:'On stage at The Game Awards, 11 December 2025: red berets and Breton shirts to collect Game of the Year. Guillaume Broche at the mic, with Tom Guillermin, François Meurisse and Nicholas Maxson-Francombe.'},
+  {image:'/images/sandfall/equipe/pleyel.webp',credit:'Sortiraparis',fr:'Le premier concert de la bande originale, salle Pleyel à Paris, en octobre 2025.',en:'The soundtrack’s first concert, Salle Pleyel in Paris, October 2025.'},
   {image:'/images/sandfall/equipe/02.webp',credit:'Austin Wintory & Angela Bermúdez, CC BY-SA 4.0',tall:true,fr:'Nicholas Maxson-Francombe, Angela Bermúdez et Guillaume Broche, la même nuit.',en:'Nicholas Maxson-Francombe, Angela Bermúdez and Guillaume Broche, the same night.'},
   {image:'/images/sandfall/equipe/07.webp',credit:GDC,fr:'Raphaël Joffres, Maxance Playez et Olivier Penchenier, prix du meilleur son.',en:'Raphaël Joffres, Maxance Playez and Olivier Penchenier, Best Audio.'},
   {image:'/images/sandfall/equipe/09.webp',credit:GDC,tall:true,fr:'Mathieu Costat et Alan Reynaud, prix de la meilleure direction artistique.',en:'Mathieu Costat and Alan Reynaud, Best Visual Art.'},
@@ -83,7 +85,7 @@ export default function Thanks({motion}:{motion:boolean}){
     <div className="thanks-album">
       {album.map(a=><figure key={a.image} className={a.tall?'is-tall':''} data-reveal>
         <img src={a.image} alt={fr?a.fr:a.en} loading="lazy" decoding="async"/>
-        <figcaption><span>{fr?a.fr:a.en}</span><small>Photo · {a.credit} (Wikimedia Commons)</small></figcaption>
+        <figcaption><span>{fr?a.fr:a.en}</span><small>Photo · {a.credit}{a.credit.includes('CC BY')?' (Wikimedia Commons)':''}</small></figcaption>
       </figure>)}
     </div>
     <header className="anecdote-chapter" data-reveal style={{backgroundImage:'url("/images/sandfall/concert.webp")'}}><h2>{fr?'A Painted Symphony':'A Painted Symphony'}</h2><p>{fr?'Lorien Testard, Alice Duport-Percier et le Curieux Orchestra, en concert.':'Lorien Testard, Alice Duport-Percier and the Curieux Orchestra, live.'}</p></header>
