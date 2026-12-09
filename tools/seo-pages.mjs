@@ -11,6 +11,7 @@ const read = (p) => JSON.parse(fs.readFileSync(path.join(root, p), 'utf8'));
 const seo = read('frontend/seo-pages.json');
 const catalog = read('public/data/catalog.json');
 const anecdotes = read('public/data/anecdotes.json').anecdotes ?? [];
+const secrets = read('public/data/secrets.json').entries ?? [];
 const shell = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
 
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -25,6 +26,7 @@ const content = {
   boss: () => list(catalog.bosses.map((b) => `<strong>${esc(b.name)}</strong> (${esc(b.region)}) : faible à ${esc(join(b.weaknesses)) || '—'}. ${esc(b.strategy)}`)),
   bestiaire: () => list(catalog.enemies.map((e) => `<strong>${esc(e.name)}</strong> (${esc(e.region)}) : faible à ${esc(join(e.weaknesses)) || '—'}, résiste à ${esc(join(e.resistances)) || '—'}.`)),
   astuces: () => list(catalog.tips.map((t) => `<strong>${esc(t.title)}</strong>${Array.isArray(t.steps) ? ' : ' + esc(t.steps.join(' ')) : ''}`)),
+  secrets: () => list(secrets.filter((s) => !s.spoiler).map((s) => `<strong>${esc(s.titleFr)}</strong> : ${esc(s.textFr)}`)),
   anecdotes: () => list(anecdotes.map((a) => `<strong>${esc(a.titleFr)}</strong> : ${esc(a.textFr)}`)),
 };
 

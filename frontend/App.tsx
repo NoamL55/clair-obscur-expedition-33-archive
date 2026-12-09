@@ -15,6 +15,7 @@ import {buildIndex,SectionNav,GlobalSearch} from './components/SiteIndex';
 import {lazy,Suspense,useEffect,useState,useMemo,useRef,useLayoutEffect,type CSSProperties} from 'react';
 import {useCatalog} from './useCatalog';
 import seoPages from './seo-pages.json';
+import HomeShortcuts from './components/HomeShortcuts';
 import {navigate} from './navigate';
 import type {Section} from './types';
 import CharacterGateway from './components/CharacterGateway';
@@ -32,10 +33,11 @@ const Gestrals=lazy(()=>import('./pages/Gestrals'));
 const Socials=lazy(()=>import('./pages/Socials'));
 const Flowers=lazy(()=>import('./pages/Flowers'));
 const Anecdotes=lazy(()=>import('./pages/Anecdotes'));
+const Secrets=lazy(()=>import('./pages/Secrets'));
 const Thanks=lazy(()=>import('./pages/Thanks'));
 import Legal,{isLegalPage,legalPages} from './pages/Legal';
 
-const sections:[Section,string][]=[['accueil','Accueil'],['personnages','Personnages'],['builds','Builds'],['pictos','Pictos'],['atlas','Atlas'],['collections','Collections'],['chapitres','Chapitres'],['boss','Boss'],['bestiaire','Bestiaire'],['astuces','Astuces'],['anecdotes','Anecdotes'],['gestrals','Gestrals'],['fleurs','Fleurs'],['reseaux','Réseaux'],['merci','Merci Sandfall']];
+const sections:[Section,string][]=[['accueil','Accueil'],['personnages','Personnages'],['builds','Builds'],['pictos','Pictos'],['atlas','Atlas'],['collections','Collections'],['chapitres','Chapitres'],['boss','Boss'],['bestiaire','Bestiaire'],['astuces','Astuces'],['secrets','Secrets'],['anecdotes','Anecdotes'],['gestrals','Gestrals'],['fleurs','Fleurs'],['reseaux','Réseaux'],['merci','Merci Sandfall']];
 // Adresses en clair (/boss, /pictos?picto=…) pour que chaque rubrique soit une vraie page aux yeux de Google.
 // Les anciens liens en dièse (#boss) restent valides : ils sont convertis en adresse propre.
 const known=(s:string)=>sections.some(([x])=>x===s)||isLegalPage(s)||s==='credits';
@@ -48,7 +50,7 @@ export default function App(){const {tr,locale,setLocale}=useI18n();
   const siteIndex=useMemo(()=>buildIndex(data,locale==='fr'),[data,locale]);
   const [current,setCurrent]=useState(route),[query,setQuery]=useState(()=>route().params.get('q')??''),[picto,setPicto]=useState<string|null>(()=>route().section==='pictos'?route().params.get('picto'):null);
   const [motion,setMotion]=useState(()=>!matchMedia('(prefers-reduced-motion: reduce)').matches);
-  const immersive=(section:string)=>['accueil','personnages','boss'].includes(section);
+  const immersive=(section:string)=>section==='accueil';
   const wide=()=>matchMedia('(min-width:1100px)').matches;
   const [navOpen,setNavOpen]=useState(()=>wide()&&!immersive(route().section)&&sessionStorage.getItem('archive-nav-closed')!=='1');
   // Le sommaire garde le choix du visiteur : fermé à la main, il ne se rouvre pas tout seul en changeant d'onglet.
@@ -89,10 +91,11 @@ export default function App(){const {tr,locale,setLocale}=useI18n();
     </header>
     <main>{(current.section==='accueil'||current.section==='personnages')&&<CharacterGateway key={current.section} motion={motion} data={data} initial={current.params.get('perso')??''} showPrelude={current.section==='accueil'}/>}
       {current.section==='accueil'&&<WorldDive motion={motion}/>}
+      {current.section==='accueil'&&<HomeShortcuts data={data}/>}
       {current.section!=='personnages'&&current.section!=='accueil'&&<>
       <div className="guide-toolbar" id="guide" tabIndex={-1}><div className="guide-location"><span className="gold-text">{tr("◇")}</span> {tr(" GUIDE DE L’EXPÉDITION ")}<span className="toolbar-divider">{tr("/")}</span> <span>{tr(sectionLabel)}</span></div>{tr(current.section!=='reseaux'&&current.section!=='chapitres'&&!isLegalPage(current.section)&&<label className="search-box"><span aria-hidden="true">{tr("⌕")}</span><input type="search" maxLength={100} value={query} onChange={e=>setQuery(e.target.value)} placeholder={tr('Rechercher dans')+' '+tr(sectionLabel).toLowerCase()} aria-label={tr("Rechercher dans la rubrique")}/>{tr(query&&<button onClick={()=>setQuery('')} aria-label={tr("Effacer la recherche")}>{tr("×")}</button>)}</label>)}</div>
       <div className="content page-reveal" key={current.section+current.params.toString()+locale}><Suspense fallback={<p role="status" className="loading">{tr("Ouverture des archives…")}</p>}>
-        {tr(isLegalPage(current.section)?<Legal page={current.section}/>:current.section==='credits'?<Credits/>:current.section==='fleurs'?<Flowers query={query} motion={motion}/>:current.section==='anecdotes'?<Anecdotes query={query} motion={motion}/>:current.section==='merci'?<Thanks motion={motion}/>:error?<div role="alert" className="empty"><h2>{tr("Les archives sont momentanément indisponibles.")}</h2><p>{tr(error)}</p><button className="primary-button" onClick={()=>location.reload()}>{tr("Réessayer")}</button></div>:!data?<p role="status" className="loading">{tr("Ouverture des archives…")}</p>:<>
+        {tr(isLegalPage(current.section)?<Legal page={current.section}/>:current.section==='credits'?<Credits/>:current.section==='fleurs'?<Flowers query={query} motion={motion}/>:current.section==='anecdotes'?<Anecdotes query={query} motion={motion}/>:current.section==='secrets'?<Secrets query={query}/>:current.section==='merci'?<Thanks motion={motion}/>:error?<div role="alert" className="empty"><h2>{tr("Les archives sont momentanément indisponibles.")}</h2><p>{tr(error)}</p><button className="primary-button" onClick={()=>location.reload()}>{tr("Réessayer")}</button></div>:!data?<p role="status" className="loading">{tr("Ouverture des archives…")}</p>:<>
           {tr(current.section==='builds'&&<Playground data={data} onExplore={()=>setExplore(true)}/>)}
           {tr(current.section==='builds'&&<Characters key={current.section+current.params.toString()+locale} data={data} initial={current.params.get('perso')??''} initialStyle={current.params.get('style')??'tous'} allBuilds query={query} motion={motion} onPicto={setPicto}/>)}
           {tr(current.section==='pictos'&&<Pictos data={data} query={query} onPicto={setPicto}/>)}

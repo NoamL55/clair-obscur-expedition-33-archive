@@ -72,6 +72,13 @@
       "h1": "Astuces pour Clair Obscur: Expedition 33",
       "intro": "Ce que les joueurs expérimentés auraient aimé savoir plus tôt."
     },
+    "secrets": {
+      "path": "/secrets",
+      "title": "Secrets, easter eggs et trophées de Clair Obscur: Expedition 33 | L'Archive",
+      "description": "Les secrets de Clair Obscur: Expedition 33 : boss cachés (Simon, Clea), zones secrètes, easter eggs, trophées piégeux et les deux fins, avec où et comment.",
+      "h1": "Secrets et easter eggs de Clair Obscur: Expedition 33",
+      "intro": "Ce qu'on rate sans guide : boss cachés, zones secrètes, clins d'œil, trophées piégeux et fins."
+    },
     "anecdotes": {
       "path": "/anecdotes",
       "title": "Anecdotes et secrets de Clair Obscur: Expedition 33 | L'Archive",
