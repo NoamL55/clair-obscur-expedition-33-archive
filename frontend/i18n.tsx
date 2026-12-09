@@ -16,9 +16,8 @@ export function LanguageProvider({children,initialLocale='fr'}:{children:ReactNo
   const [locale,setLocale]=useState<Locale>(()=>typeof window==='undefined'?initialLocale:new URLSearchParams(location.search).get('lang')==='en'?'en':initialLocale);
   useEffect(()=>{
     document.documentElement.lang=locale;
-    document.title=locale==='fr'?'L’Archive — Clair Obscur: Expedition 33':'The Archive — Clair Obscur: Expedition 33';
-    document.querySelector('meta[name="description"]')?.setAttribute('content',locale==='fr'?'Guide Clair Obscur : personnages, builds, Pictos et cartes interactives.':'Clair Obscur guide: characters, builds, Pictos and interactive maps.');
-    const url=new URL(location.href);url.searchParams.set('lang',locale);history.replaceState(history.state,'',url);
+    // Titre et description : fixés par App, rubrique par rubrique.
+    const url=new URL(location.href);if(locale==='en')url.searchParams.set('lang','en');else url.searchParams.delete('lang');history.replaceState(history.state,'',url);
   },[locale]);
   const value=useMemo(()=>({locale,setLocale,tr:<T,>(text:T)=>translate(text,locale)}),[locale]);
   return <Context.Provider value={value}>{children}</Context.Provider>;

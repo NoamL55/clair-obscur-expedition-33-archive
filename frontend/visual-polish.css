@@ -539,3 +539,9 @@ html body .app-shell .site-header:before{content:'';position:absolute;inset:0;z-
 html[data-view=immersive] body .app-shell .site-header:before{display:none}
 @media (max-width:700px){html body .app-shell .site-header nav.guide-nav{background:#0b0e12!important;box-shadow:-18px 0 40px #000a}}
 html[data-view=immersive] .content.page-reveal{min-height:150svh}
+/* Contenu HTML servi avant le JavaScript (lu par les moteurs de recherche, visible le temps du chargement). */
+.seo-static{max-width:880px;margin:0 auto;padding:150px 6% 70px;color:#cfc8b6;font:16px/1.7 Arial,sans-serif}
+.seo-static h1{font:500 clamp(40px,6vw,72px)/1 var(--serif);color:#f4ead6;margin:10px 0 18px}
+.seo-static header>p:first-child{color:#d8b872;letter-spacing:.08em;font-size:13px}
+.seo-static ul{padding-left:1.2em}.seo-static li{margin:.35em 0}.seo-static strong{color:#efe3c8}
+.seo-static nav ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:40px}.seo-static nav a{color:#d8b872}

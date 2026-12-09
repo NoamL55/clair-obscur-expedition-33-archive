@@ -1,0 +1,111 @@
+{
+  "site": "https://clair-obscur-expedition-33-archive.vercel.app",
+  "name": "L'Archive",
+  "pages": {
+    "accueil": {
+      "path": "/",
+      "title": "Guide Clair Obscur: Expedition 33 complet en français | L'Archive",
+      "description": "Le guide complet de Clair Obscur: Expedition 33 en français : personnages, builds, 210 Pictos avec leur emplacement, boss, bestiaire, atlas, collections et astuces.",
+      "h1": "Guide complet de Clair Obscur: Expedition 33",
+      "intro": "L'Archive rassemble tout ce qu'il faut pour finir Clair Obscur: Expedition 33 : les six personnages et leurs builds, les 210 Pictos avec l'endroit où les trouver, les stratégies contre chaque boss, le bestiaire avec faiblesses et résistances, les cartes des régions, les objets à collectionner et les Gestrals perdus."
+    },
+    "personnages": {
+      "path": "/personnages",
+      "title": "Personnages de Clair Obscur: Expedition 33 : rôles et histoire | L'Archive",
+      "description": "Gustave, Maëlle, Lune, Sciel, Verso et Monoco : rôle en combat, mécanique propre, histoire et tenues de chaque personnage de Clair Obscur: Expedition 33.",
+      "h1": "Les personnages de Clair Obscur: Expedition 33",
+      "intro": "Chaque membre de l'Expédition 33 a sa mécanique de combat. Voici leur rôle, leur histoire et ce qui les rend uniques."
+    },
+    "builds": {
+      "path": "/builds",
+      "title": "Meilleurs builds Clair Obscur: Expedition 33 par personnage | L'Archive",
+      "description": "Les meilleurs builds de Clair Obscur: Expedition 33 pour chaque personnage : arme, attributs, compétences, Pictos, Luminas et rotation, du début du jeu à la fin.",
+      "h1": "Builds de Clair Obscur: Expedition 33",
+      "intro": "Des builds complets pour chaque personnage : arme, répartition des attributs, compétences, Pictos et Luminas, avec la rotation à jouer et l'équipe conseillée."
+    },
+    "pictos": {
+      "path": "/pictos",
+      "title": "Liste des 210 Pictos de Clair Obscur: Expedition 33 et emplacements | L'Archive",
+      "description": "Les 210 Pictos de Clair Obscur: Expedition 33 : effet, coût, région et emplacement exact de chacun, avec une vidéo calée au moment où on le trouve.",
+      "h1": "Les 210 Pictos de Clair Obscur: Expedition 33",
+      "intro": "Tous les Pictos du jeu avec leur effet, leur coût en points de Lumina et l'endroit précis où les récupérer."
+    },
+    "atlas": {
+      "path": "/atlas",
+      "title": "Carte et régions de Clair Obscur: Expedition 33 | L'Archive",
+      "description": "Atlas des régions de Clair Obscur: Expedition 33 : cartes, chemins, secrets et objets de chaque zone du Continent, de Lumière au Monolithe.",
+      "h1": "Atlas des régions de Clair Obscur: Expedition 33",
+      "intro": "Les régions du Continent avec leurs cartes, leurs chemins et leurs secrets."
+    },
+    "collections": {
+      "path": "/collections",
+      "title": "Collectibles de Clair Obscur: Expedition 33 : journaux, disques, armes, tenues | L'Archive",
+      "description": "Tous les objets à collectionner de Clair Obscur: Expedition 33 : journaux d'expédition, disques, armes, tenues et coiffures, avec leur emplacement en image.",
+      "h1": "Objets à collectionner de Clair Obscur: Expedition 33",
+      "intro": "Journaux, disques, armes, tenues et coiffures : chaque objet avec une capture de l'endroit où il se trouve."
+    },
+    "chapitres": {
+      "path": "/chapitres",
+      "title": "Chapitres et histoire de Clair Obscur: Expedition 33 | L'Archive",
+      "description": "Les actes et chapitres de Clair Obscur: Expedition 33 : zones visitées, ordre conseillé et résumé de l'histoire, acte par acte.",
+      "h1": "Les chapitres de Clair Obscur: Expedition 33",
+      "intro": "Le jeu acte par acte : les zones traversées et l'ordre dans lequel les visiter."
+    },
+    "boss": {
+      "path": "/boss",
+      "title": "Boss de Clair Obscur: Expedition 33 : stratégies et faiblesses | L'Archive",
+      "description": "Comment battre chaque boss de Clair Obscur: Expedition 33 : faiblesses, résistances, attaques, équipe et build conseillés, jusqu'à Simon et ses versions les plus dures.",
+      "h1": "Les boss de Clair Obscur: Expedition 33",
+      "intro": "Pour chaque boss : faiblesses, résistances, attaques à parer, équipe et builds conseillés."
+    },
+    "bestiaire": {
+      "path": "/bestiaire",
+      "title": "Bestiaire de Clair Obscur: Expedition 33 : faiblesses des ennemis | L'Archive",
+      "description": "Le bestiaire de Clair Obscur: Expedition 33 : faiblesses, résistances, immunités, point faible et région de chaque ennemi.",
+      "h1": "Bestiaire de Clair Obscur: Expedition 33",
+      "intro": "Chaque ennemi avec ses faiblesses élémentaires, ses résistances et l'endroit où le croiser."
+    },
+    "astuces": {
+      "path": "/astuces",
+      "title": "Astuces et conseils pour Clair Obscur: Expedition 33 | L'Archive",
+      "description": "Les astuces pour bien jouer à Clair Obscur: Expedition 33 : parade, esquive, gestion des Pictos, montée en niveau et pièges à éviter.",
+      "h1": "Astuces pour Clair Obscur: Expedition 33",
+      "intro": "Ce que les joueurs expérimentés auraient aimé savoir plus tôt."
+    },
+    "anecdotes": {
+      "path": "/anecdotes",
+      "title": "Anecdotes et secrets de Clair Obscur: Expedition 33 | L'Archive",
+      "description": "Les coulisses de Clair Obscur: Expedition 33 : origine des noms, références cachées, inspirations et histoires du développement, chacune avec sa source.",
+      "h1": "Anecdotes sur Clair Obscur: Expedition 33",
+      "intro": "Les histoires derrière le jeu, chacune avec sa source."
+    },
+    "gestrals": {
+      "path": "/gestrals",
+      "title": "Les 9 Gestrals perdus de Clair Obscur: Expedition 33 : emplacements | L'Archive",
+      "description": "Où trouver les neuf Gestrals perdus de Clair Obscur: Expedition 33 sur la carte du Continent, et les récompenses de Sastro.",
+      "h1": "Les Gestrals perdus de Clair Obscur: Expedition 33",
+      "intro": "Les neuf Gestrals perdus sur la carte du Continent, et ce que Sastro donne en échange."
+    },
+    "fleurs": {
+      "path": "/fleurs",
+      "title": "Les fleurs de Clair Obscur: Expedition 33 et leurs vraies plantes | L'Archive",
+      "description": "Les fleurs de Clair Obscur: Expedition 33 comparées aux vraies plantes (Knautia) : portrait botanique et capture du jeu.",
+      "h1": "Les fleurs de Clair Obscur: Expedition 33",
+      "intro": "Les fleurs du jeu face aux vraies plantes dont elles semblent s'inspirer."
+    },
+    "reseaux": {
+      "path": "/reseaux",
+      "title": "Communauté Clair Obscur: Expedition 33 : chaînes et réseaux | L'Archive",
+      "description": "Les chaînes, serveurs et comptes à suivre pour Clair Obscur: Expedition 33 : YouTube, Twitch, TikTok et Discord.",
+      "h1": "La communauté Clair Obscur: Expedition 33",
+      "intro": "Les créateurs et les espaces où parler du jeu."
+    },
+    "merci": {
+      "path": "/merci",
+      "title": "Merci Sandfall Interactive : le studio de Clair Obscur: Expedition 33 | L'Archive",
+      "description": "L'histoire de Sandfall Interactive, le studio de Montpellier derrière Clair Obscur: Expedition 33 : débuts, prototype « We Lost », 9 trophées aux Game Awards et concerts.",
+      "h1": "Merci, Sandfall Interactive",
+      "intro": "Le studio de Montpellier, ses débuts, ses récompenses et les concerts de la bande originale."
+    }
+  }
+}
