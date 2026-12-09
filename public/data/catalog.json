@@ -554,6 +554,541 @@
       "caveat": "Soutien flexible ; From Fire profite d’une cible déjà en feu.",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/513878",
       "confidence": "editorial"
+    },
+    {
+      "id": "gustave-visee-libre-rupture",
+      "characterId": "gustave",
+      "name": "Visée libre et rupture",
+      "style": "rupture",
+      "stage": "Acte I",
+      "weapon": "Lanceram",
+      "attributes": [
+        "Puissance",
+        "Chance",
+        "Agilité"
+      ],
+      "skills": [
+        "Lumiere Assault",
+        "Overcharge",
+        "Powerful",
+        "Recovery",
+        "Marking Shot",
+        "Shatter"
+      ],
+      "pictos": [
+        "dead-energy-ii",
+        "energising-start-ii",
+        "energising-start-iii"
+      ],
+      "luminas": [
+        "critical-burn",
+        "versatile",
+        "staggering-attack",
+        "augmented-aim",
+        "burning-shots",
+        "marking-shots"
+      ],
+      "rotation": [
+        "Dépenser les PA en trop en tirs de visée libre pour marquer et brûler.",
+        "Lancer Powerful sur un allié ou Lumiere Assault pour remplir la Surcharge.",
+        "Briser avec Shatter, puis finir ou rompre avec Overcharge."
+      ],
+      "team": [
+        "gustave",
+        "lune",
+        "maelle"
+      ],
+      "caveat": "Gustave quitte l'équipe à la fin de l'Acte I : build limité au début de partie.",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/early-game-builds-for-expert-difficulty",
+      "confidence": "editorial"
+    },
+    {
+      "id": "lune-feu-et-foudre",
+      "characterId": "lune",
+      "name": "Feu et foudre",
+      "style": "brûlure",
+      "stage": "Acte I",
+      "weapon": "Deminerim",
+      "attributes": [
+        "Puissance",
+        "Chance",
+        "Agilité"
+      ],
+      "skills": [
+        "Electrify",
+        "Wildfire",
+        "Immolation",
+        "Rockslide",
+        "Earth Rising",
+        "Lightning Dance"
+      ],
+      "pictos": [
+        "first-strike",
+        "breaker",
+        "roulette"
+      ],
+      "luminas": [
+        "critical-burn",
+        "dead-energy-ii",
+        "augmented-counter-i",
+        "sos-shell",
+        "energising-start-i",
+        "energising-start-ii"
+      ],
+      "rotation": [
+        "Ouvrir avec Immolation ou Wildfire pour poser la brûlure.",
+        "Enchaîner Electrify pour regagner des PA et générer des pigments.",
+        "Rompre avec Rockslide ou finir avec Lightning Dance, qui frappe deux fois en critique grâce à Critical Burn."
+      ],
+      "team": [
+        "lune",
+        "gustave",
+        "maelle"
+      ],
+      "caveat": "Roulette rend les dégâts aléatoires ; remplacez-le par Energising Break si besoin.",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/early-game-builds-for-expert-difficulty",
+      "confidence": "editorial"
+    },
+    {
+      "id": "lune-kralim-pigments",
+      "characterId": "lune",
+      "name": "Kralim, genèse aléatoire",
+      "style": "puissant",
+      "stage": "Post-game",
+      "weapon": "Kralim",
+      "attributes": [
+        "Agilité",
+        "Vitalité",
+        "Puissance"
+      ],
+      "skills": [
+        "Wildfire",
+        "Ice Lance",
+        "Lightning Dance",
+        "Elemental Genesis"
+      ],
+      "pictos": [
+        "immaculate",
+        "inverted-affinity",
+        "first-strike"
+      ],
+      "luminas": [
+        "painted-power",
+        "cheater",
+        "energising-start-i",
+        "dead-energy-ii",
+        "burning-shots"
+      ],
+      "rotation": [
+        "Kralim donne 2 pigments aléatoires au début du combat.",
+        "Lancer d'abord les sorts qui consomment les pigments obtenus.",
+        "Garder Elemental Genesis pour la fin du cycle, une fois les pigments réunis."
+      ],
+      "team": [
+        "lune",
+        "sciel",
+        "verso"
+      ],
+      "caveat": "Aucune rotation fixe : tout dépend des pigments tirés par Kralim.",
+      "sourceUrl": "https://www.redbull.com/fr-fr/clair-obscur-expedition-33-builds-endgame",
+      "confidence": "editorial"
+    },
+    {
+      "id": "maelle-ballet-avant-l-epee",
+      "characterId": "maelle",
+      "name": "Ballet d'avant l'épée",
+      "style": "puissant",
+      "stage": "Acte I",
+      "weapon": "Brulerum",
+      "attributes": [
+        "Puissance",
+        "Chance",
+        "Agilité"
+      ],
+      "skills": [
+        "Spark",
+        "Swift Stride",
+        "Offensive Switch",
+        "Percée",
+        "Guard Down",
+        "Fleuret Fury"
+      ],
+      "pictos": [
+        "augmented-first-strike",
+        "auto-shell",
+        "augmented-counter-i"
+      ],
+      "luminas": [
+        "dead-energy-ii",
+        "critical-burn",
+        "energising-start-i",
+        "energising-start-ii",
+        "energising-jump"
+      ],
+      "rotation": [
+        "Ouvrir avec Guard Down : la cible subit 25 % de dégâts en plus.",
+        "Entrer en Virtuose avec Swift Stride, ou via les brûlures critiques de Brulerum.",
+        "Percée en début de partie, puis Fleuret Fury qui garde Maëlle en Virtuose."
+      ],
+      "team": [
+        "maelle",
+        "gustave",
+        "lune"
+      ],
+      "caveat": "Mezzo Forte dépanne en PA mais devient faible en fin de partie.",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/early-game-builds-for-expert-difficulty",
+      "confidence": "editorial"
+    },
+    {
+      "id": "maelle-virtuose-brulures",
+      "characterId": "maelle",
+      "name": "Virtuose des brûlures",
+      "style": "brûlure",
+      "stage": "Post-game",
+      "weapon": "Medalum",
+      "attributes": [
+        "Défense",
+        "Agilité",
+        "Puissance"
+      ],
+      "skills": [
+        "Burning Canvas",
+        "Swift Stride",
+        "Stendhal",
+        "Last Chance"
+      ],
+      "pictos": [
+        "burn-affinity",
+        "breaking-burn",
+        "critical-burn"
+      ],
+      "luminas": [
+        "augmented-counter-i",
+        "charging-burn",
+        "energising-start-i"
+      ],
+      "rotation": [
+        "Verso et Sciel cumulent les brûlures et les bonus sur la cible.",
+        "Passer en Virtuose avec Swift Stride.",
+        "Vider la fenêtre de dégâts dans Burning Canvas, Stendhal en finisseur."
+      ],
+      "team": [
+        "maelle",
+        "verso",
+        "sciel"
+      ],
+      "caveat": "Dépend fortement des supports : seule, Maëlle pose peu de brûlures.",
+      "sourceUrl": "https://www.redbull.com/fr-fr/clair-obscur-expedition-33-builds-endgame",
+      "confidence": "editorial"
+    },
+    {
+      "id": "sciel-loup-solitaire",
+      "characterId": "sciel",
+      "name": "Loup solitaire",
+      "style": "critique",
+      "stage": "Acte I",
+      "weapon": "Scieleson",
+      "attributes": [
+        "Puissance",
+        "Chance",
+        "Agilité"
+      ],
+      "skills": [
+        "Focused Foretell",
+        "Sealed Fate",
+        "Marking Card",
+        "Phantom Blade",
+        "Bad Omen",
+        "Harvest"
+      ],
+      "pictos": [
+        "accelerating-last-stand",
+        "last-stand-critical",
+        "protecting-last-stand"
+      ],
+      "luminas": [
+        "solo-fighter",
+        "augmented-counter-i",
+        "dead-energy-ii",
+        "rewarding-mark",
+        "breaking-counter",
+        "first-strike"
+      ],
+      "rotation": [
+        "Ouvrir avec un sort de Présage : Bad Omen en zone, Marking Card en cible unique.",
+        "Sealed Fate est la source de dégâts principale, critique à 100 % en Dernier rempart.",
+        "Finir avec Phantom Blade pour rompre l'ennemi."
+      ],
+      "team": [
+        "sciel",
+        "gustave",
+        "lune"
+      ],
+      "caveat": "Exige que Sciel combatte seule (Pictos de la série Last Stand, arène gestrale cachée).",
+      "sourceUrl": "https://maxroll.gg/clair-obscur-expedition-33/guides/early-game-builds-for-expert-difficulty",
+      "confidence": "editorial"
+    },
+    {
+      "id": "sciel-chation-crepuscule",
+      "characterId": "sciel",
+      "name": "Chation crépusculaire",
+      "style": "puissant",
+      "stage": "Post-game",
+      "weapon": "Chation",
+      "attributes": [
+        "Vitalité",
+        "Chance"
+      ],
+      "skills": [
+        "Our Sacrifice",
+        "Bad Omen",
+        "Twilight Dance",
+        "Phantom Blade",
+        "Dark Wave"
+      ],
+      "pictos": [
+        "first-strike",
+        "inverted-affinity",
+        "immaculate"
+      ],
+      "luminas": [
+        "cheater",
+        "energising-start-i",
+        "painted-power",
+        "second-chance"
+      ],
+      "rotation": [
+        "Commencer le tour par une compétence Soleil pour poser beaucoup de Présages.",
+        "Consommer les Présages avec Dark Wave ou Twilight Dance.",
+        "Our Sacrifice en zone si l'équipe peut encaisser le coût."
+      ],
+      "team": [
+        "sciel",
+        "maelle",
+        "monoco"
+      ],
+      "caveat": "Chation double les dégâts reçus par Sciel : une erreur d'esquive est souvent fatale.",
+      "sourceUrl": "https://www.redbull.com/fr-fr/clair-obscur-expedition-33-builds-endgame",
+      "confidence": "editorial"
+    },
+    {
+      "id": "sciel-soutien-fortune",
+      "characterId": "sciel",
+      "name": "Soutien de la Fortune",
+      "style": "soutien",
+      "stage": "Acte III",
+      "weapon": "Arme adaptée à votre progression",
+      "attributes": [
+        "Vitalité",
+        "Défense",
+        "Agilité"
+      ],
+      "skills": [
+        "Fortune's Fury",
+        "Intervention",
+        "Grim Harvest",
+        "Our Sacrifice"
+      ],
+      "pictos": [
+        "energising-turn",
+        "energising-parry",
+        "energising-heal"
+      ],
+      "luminas": [
+        "energising-start-i",
+        "energising-start-ii",
+        "energising-start-iii",
+        "energising-start-iv"
+      ],
+      "rotation": [
+        "Accumuler les PA grâce aux Luminas Energising.",
+        "Lancer Fortune's Fury sur le DPS principal.",
+        "Utiliser Intervention pour lui donner immédiatement son tour."
+      ],
+      "team": [
+        "sciel",
+        "verso",
+        "maelle"
+      ],
+      "caveat": "Sciel n'inflige presque aucun dégât : build entièrement au service d'un DPS.",
+      "sourceUrl": "https://www.redbull.com/fr-fr/clair-obscur-expedition-33-builds-endgame",
+      "confidence": "editorial"
+    },
+    {
+      "id": "verso-rangs-gaulteram",
+      "characterId": "verso",
+      "name": "Montée de rangs",
+      "style": "puissant",
+      "stage": "Acte II",
+      "weapon": "Gaulteram",
+      "attributes": [
+        "Agilité",
+        "Chance"
+      ],
+      "skills": [
+        "Quick Strike",
+        "Light Holder",
+        "Assault Zero",
+        "Paradigm Shift",
+        "Defiant Strike",
+        "Perfect Recovery"
+      ],
+      "pictos": [
+        "sweet-kill",
+        "first-strike",
+        "critical-burn"
+      ],
+      "luminas": [
+        "dead-energy-ii",
+        "breaker",
+        "healing-parry"
+      ],
+      "rotation": [
+        "Quick Strike pour le rang B, Assault Zero pour le rang A, Light Holder pour le rang S.",
+        "Au rang S, Defiant Strike pour le maximum de dégâts.",
+        "Paradigm Shift ou Perfect Recovery quand les PA ou les PV baissent."
+      ],
+      "team": [
+        "verso",
+        "maelle",
+        "sciel"
+      ],
+      "caveat": "Gaulteram limite la perte de Perfection, mais encaisser des coups fait toujours baisser le rang.",
+      "sourceUrl": "https://mein-mmo.de/en/expedition-33-best-verso-build-optimal-skills-and-lumina,1299239",
+      "confidence": "editorial"
+    },
+    {
+      "id": "verso-surcharge-marques",
+      "characterId": "verso",
+      "name": "Marques infinies",
+      "style": "critique",
+      "stage": "Post-game",
+      "weapon": "Simoso",
+      "attributes": [
+        "Agilité",
+        "Vitalité",
+        "Puissance"
+      ],
+      "skills": [
+        "Overload",
+        "Follow Up",
+        "Radiant Slash"
+      ],
+      "pictos": [
+        "glass-canon",
+        "at-death-s-door",
+        "immaculate"
+      ],
+      "luminas": [
+        "painted-power",
+        "cheater",
+        "fueling-break",
+        "stay-marked",
+        "marking-shots",
+        "augmented-aim"
+      ],
+      "rotation": [
+        "Au premier tour, tirer en visée libre jusqu'à garder 6 PA.",
+        "Overload : PV à 1 et PA remplis ; Cheater redonne un tour pour tirer encore.",
+        "Au rang S avec 2 PA, finir avec Follow Up, qui grandit avec le nombre de tirs."
+      ],
+      "team": [
+        "verso",
+        "maelle",
+        "sciel"
+      ],
+      "caveat": "Verso joue à 1 PV : sans Simoso (immortel au rang A ou plus), le build s'effondre.",
+      "sourceUrl": "https://mein-mmo.de/en/expedition-33-best-verso-build-optimal-skills-and-lumina,1299239",
+      "confidence": "editorial"
+    },
+    {
+      "id": "verso-mitrailleuse",
+      "characterId": "verso",
+      "name": "Mitrailleuse",
+      "style": "puissant",
+      "stage": "Acte III",
+      "weapon": "Dualiso",
+      "attributes": [
+        "Vitalité",
+        "Défense"
+      ],
+      "skills": [
+        "Follow Up",
+        "Paradigm Shift",
+        "Leadership",
+        "Defiant Strike",
+        "Strike Storm",
+        "Phantom Stars"
+      ],
+      "pictos": [
+        "energising-shots",
+        "accelerating-shots",
+        "energising-turn"
+      ],
+      "luminas": [
+        "augmented-aim",
+        "breaking-shots",
+        "marking-shots",
+        "powerful-shots",
+        "sniper",
+        "burning-shots"
+      ],
+      "rotation": [
+        "Tirer en visée libre, puis attaque de base, puis compétence.",
+        "Avec Dualiso niveau 4, l'attaque de base redonne un tour.",
+        "Ne pas encaisser de coups pour garder le rang de Verso."
+      ],
+      "team": [
+        "verso",
+        "maelle",
+        "sciel"
+      ],
+      "caveat": "Beaucoup de Pictos de tir ne s'obtiennent qu'en Acte III.",
+      "sourceUrl": "https://www.gfinityesports.com/article/clair-obscur-expedition-33-best-verso-build",
+      "confidence": "editorial"
+    },
+    {
+      "id": "monoco-masque-omnipotent",
+      "characterId": "monoco",
+      "name": "Masque omnipotent express",
+      "style": "puissant",
+      "stage": "Post-game",
+      "weapon": "Joyaro",
+      "attributes": [
+        "Agilité",
+        "Défense",
+        "Puissance"
+      ],
+      "skills": [
+        "Cultist Blood",
+        "Benisseur Mortar",
+        "Duallist Storm",
+        "Sakapatate Fire",
+        "Cultist Slashes"
+      ],
+      "pictos": [
+        "immaculate",
+        "energising-parry",
+        "empowering-parry"
+      ],
+      "luminas": [
+        "energising-turn",
+        "healing-parry",
+        "energising-start-i"
+      ],
+      "rotation": [
+        "Joyaro lance le combat en masque omnipotent.",
+        "Ouvrir avec Cultist Blood, puis Benisseur Mortar sur cible marquée pour revenir en masque omnipotent.",
+        "Finir avec Duallist Storm (cible unique) ou Sakapatate Fire (plusieurs cibles)."
+      ],
+      "team": [
+        "monoco",
+        "verso",
+        "sciel"
+      ],
+      "caveat": "Cultist Blood fait tomber Monoco à 10 % de PV : à éviter sans parades fiables.",
+      "sourceUrl": "https://www.redbull.com/fr-fr/clair-obscur-expedition-33-builds-endgame",
+      "confidence": "editorial"
     }
   ],
   "pictos": [
@@ -569,7 +1104,11 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/517476",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "howTo": "Lâché par la Peintresse.",
+      "howToLang": "fr",
+      "spotMap": "Le Monolithe",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-monolith?markerId=AnifUJ4IXsbuOgXPGqQo"
     },
     {
       "id": "cheater",
@@ -583,7 +1122,10 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/517738",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=z7Dfi08qr09yZwmgyCxZ",
+      "spotImage": "/images/pictos/cheater.jpg"
     },
     {
       "id": "energy-master",
@@ -597,7 +1139,12 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/519149",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "howTo": "Butin du combat contre Serpenphare.",
+      "howToLang": "fr",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=SenkabNDm2Ms0BqV7aZn",
+      "spotImage": "/images/pictos/energy-master.jpg"
     },
     {
       "id": "second-chance",
@@ -611,7 +1158,12 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/517967",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "howTo": "Lâché par Renoir.",
+      "howToLang": "fr",
+      "spotMap": "Le Monolithe",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-monolith?markerId=UBkMToOkyGnpVeNBUT4K",
+      "spotImage": "/images/pictos/second-chance.jpg"
     },
     {
       "id": "energising-parry",
@@ -625,7 +1177,12 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/517441",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "howTo": "Butin du combat contre Chromatic Luster.",
+      "howToLang": "fr",
+      "spotMap": "Champ de bataille oublié",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/forgotten-battlefield?markerId=qDbYWIidAEz6iqhud2Fm",
+      "spotImage": "/images/pictos/energising-parry.jpg"
     },
     {
       "id": "first-strike",
@@ -639,7 +1196,10 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/517433",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "spotMap": "Falaises de la Vague de pierre",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs?markerId=vHryvh6PhoV0Y0aKdtFs",
+      "spotImage": "/images/pictos/first-strike.jpg"
     },
     {
       "id": "glass-canon",
@@ -653,7 +1213,10 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/517450",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "spotMap": "Visages",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/visages?markerId=mnTzhJJtL0M35jVJpAcm",
+      "spotImage": "/images/pictos/glass-canon.jpg"
     },
     {
       "id": "augmented-first-strike",
@@ -667,7 +1230,10 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/517431",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "spotMap": "Nid d'Esquie",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/esquies-nest?markerId=QDb7tddXBhoNFaZVF9cv",
+      "spotImage": "/images/pictos/augmented-first-strike.jpg"
     },
     {
       "id": "energising-turn",
@@ -681,7 +1247,12 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/517437",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "howTo": "Butin du combat contre Sirene.",
+      "howToLang": "fr",
+      "spotMap": "Sirène",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/sirene?markerId=FNnObyIzCSMlgQBlc551",
+      "spotImage": "/images/pictos/energising-turn.jpg"
     },
     {
       "id": "burning-shots",
@@ -695,7 +1266,10 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/517408",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "spotMap": "Prairies printanières",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/spring-meadows?markerId=lnOwa4qZWSgWdeepuoQe",
+      "spotImage": "/images/pictos/burning-shots.jpg"
     },
     {
       "id": "rewarding-mark",
@@ -709,7 +1283,10 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/517412",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "spotMap": "Eaux volantes",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/flying-waters?markerId=gRH3Qxq2BY7RO7spBRXw",
+      "spotImage": "/images/pictos/rewarding-mark.jpg"
     },
     {
       "id": "critical-burn",
@@ -723,7 +1300,10 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/514038",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "spotMap": "Prairies printanières",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/spring-meadows?markerId=LXkTHs7RDPkMczzm4TT5",
+      "spotImage": "/images/pictos/critical-burn.jpg"
     },
     {
       "id": "double-burn",
@@ -737,7 +1317,10 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/517466",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "spotMap": "Visages",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/visages?markerId=IC9UNGFSE3z39nnMbJbD",
+      "spotImage": "/images/pictos/double-burn.jpg"
     },
     {
       "id": "ap-discount",
@@ -751,7 +1334,12 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/570887",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "howTo": "À acheter chez le marchand Najabla pour 217 000 Chroma.",
+      "howToLang": "fr",
+      "spotMap": "Esquisses de Verso",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/versos-drafts?markerId=8qHAx9Hb145WdLduruWJ",
+      "spotImage": "/images/pictos/ap-discount.jpg"
     },
     {
       "id": "frenzy",
@@ -765,7 +1353,12 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/571008",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "howTo": "Vaincre les Licornapieds.",
+      "howToLang": "fr",
+      "spotMap": "Esquisses de Verso",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/versos-drafts?markerId=PESTjFXTFU1TQURR18P1",
+      "spotImage": "/images/pictos/frenzy.jpg"
     },
     {
       "id": "immaculate",
@@ -779,7 +1372,9 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/517438",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "spotMap": "Visages",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/visages?markerId=GjorYtfpOODawHdv5TyR"
     },
     {
       "id": "empowering-parry",
@@ -807,7 +1402,10 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/517434",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=hApmwNP56s3B6Fz75KNF",
+      "spotImage": "/images/pictos/healing-parry.jpg"
     },
     {
       "id": "warming-up",
@@ -821,7 +1419,10 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/519226",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=UTLZEMUGgORhTHmUGYhV",
+      "spotImage": "/images/pictos/warming-up.jpg"
     },
     {
       "id": "breaker",
@@ -835,7 +1436,12 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/517420",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "howTo": "Lâché par Ultimate Sakapatate.",
+      "howToLang": "fr",
+      "spotMap": "Sanctuaire ancien",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/ancient-sanctuary?markerId=8ghbMvFFzsbKQp14K1rt",
+      "spotImage": "/images/pictos/breaker.jpg"
     },
     {
       "id": "gradient-breaker",
@@ -863,7 +1469,10 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/519175",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "spotMap": "Le Monolithe",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-monolith?markerId=tYzF0zDJPqfoY3kva7Tl",
+      "spotImage": "/images/pictos/breaking-attack.jpg"
     },
     {
       "id": "augmented-counter-iii",
@@ -877,7 +1486,10 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/519171",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "spotMap": "Lumière",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/lumiere?markerId=ldXmD16H2rrWIkN9fDaL",
+      "spotImage": "/images/pictos/augmented-counter-iii.jpg"
     },
     {
       "id": "solo-fighter",
@@ -891,7 +1503,10 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/517969",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=knvdDh5nNenNar4OCpjg",
+      "spotImage": "/images/pictos/solo-fighter.jpg"
     },
     {
       "id": "energising-shots",
@@ -905,7 +1520,10 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/519151",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "spotMap": "Manoir volant",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/flying-manor?markerId=s6qAsrpG1p11pAZE55k6",
+      "spotImage": "/images/pictos/energising-shots.jpg"
     },
     {
       "id": "marking-shots",
@@ -919,7 +1537,12 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/517416",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "howTo": "Vaincre les deux Lusters qui bloquent le chemin.",
+      "howToLang": "fr",
+      "spotMap": "Eaux volantes",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/flying-waters?markerId=ssASCzTtELWVgcgUDv4f",
+      "spotImage": "/images/pictos/marking-shots.jpg"
     },
     {
       "id": "dodger",
@@ -933,7 +1556,12 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/517403",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "howTo": "Obtenu après avoir vaincu le Portier.",
+      "howToLang": "fr",
+      "spotMap": "Prairies printanières",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/spring-meadows?markerId=hNAXqGwVSyZ4egVWAsc0",
+      "spotImage": "/images/pictos/dodger.jpg"
     },
     {
       "id": "energising-break",
@@ -947,7 +1575,10 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/517425",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "spotMap": "Eaux volantes",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/flying-waters?markerId=gY36fry7iXq3vhI74gcP",
+      "spotImage": "/images/pictos/energising-break.jpg"
     },
     {
       "id": "burn-affinity",
@@ -961,7 +1592,10 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/519176",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "spotMap": "Cœurs gelés",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/frozen-hearts?markerId=sDuYMroJap1FcEl3Rw6C",
+      "spotImage": "/images/pictos/burn-affinity.jpg"
     },
     {
       "id": "survivor",
@@ -975,7 +1609,12 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/519193",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "howTo": "Vendu par le marchand Grandis.",
+      "howToLang": "fr",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=B8Z3TjEUpdq7CLoJxas8",
+      "spotImage": "/images/pictos/survivor.jpg"
     },
     {
       "id": "clea-s-life",
@@ -989,7 +1628,12 @@
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game8.co/games/Clair-Obscur-Expedition-33/archives/519224",
       "confidence": "high",
-      "locationPrecision": "detailed"
+      "locationPrecision": "detailed",
+      "howTo": "Lâché par Clea.",
+      "howToLang": "fr",
+      "spotMap": "Manoir volant",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/flying-manor?markerId=nUWHx5FqlChpEbYrstQ1",
+      "spotImage": "/images/pictos/clea-s-life.jpg"
     },
     {
       "id": "alternating-critical",
@@ -1003,7 +1647,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "À ramasser sur un rocher.",
+      "howToLang": "fr",
+      "spotMap": "Esquisses de Verso",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/versos-drafts?markerId=87gZZV65pW08v58TweyP",
+      "spotImage": "/images/pictos/alternating-critical.jpg"
     },
     {
       "id": "clea-s-death",
@@ -1031,7 +1680,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "À acheter chez le marchand Najabla pour 130 200 Chroma.",
+      "howToLang": "fr",
+      "spotMap": "Esquisses de Verso",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/versos-drafts?markerId=qM24mvSzh1ZJ6YaKDnVt",
+      "spotImage": "/images/pictos/consuming-attack.jpg"
     },
     {
       "id": "damage-share",
@@ -1045,7 +1699,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Vaincre les deux Licornes au nord de la porte en gâteau.",
+      "howToLang": "fr",
+      "spotMap": "Esquisses de Verso",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/versos-drafts?markerId=fAibZR3GoFysSztwYggj",
+      "spotImage": "/images/pictos/damage-share.jpg"
     },
     {
       "id": "double-third",
@@ -1073,7 +1732,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "À ramasser sur place.",
+      "howToLang": "fr",
+      "spotMap": "Esquisses de Verso",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/versos-drafts?markerId=A3O2qjVwKRJdG4b53tRJ",
+      "spotImage": "/images/pictos/empowered-healer.jpg"
     },
     {
       "id": "empowering-jumps",
@@ -1087,7 +1751,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Battre le Gestral mal cuit à son mini-jeu de balançoire.",
+      "howToLang": "fr",
+      "spotMap": "Esquisses de Verso",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/versos-drafts?markerId=3qGlq8LelWWv58AKxzz6",
+      "spotImage": "/images/pictos/empowering-jumps.jpg"
     },
     {
       "id": "feint",
@@ -1101,7 +1770,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Battre Monsieur Frappe dans son combat spécial.",
+      "howToLang": "fr",
+      "spotMap": "Esquisses de Verso",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/versos-drafts?markerId=Z37H51zzJcJ3Q3yqjpk6",
+      "spotImage": "/images/pictos/feint.jpg"
     },
     {
       "id": "first-life",
@@ -1129,7 +1803,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Sauter sur une tête de sucette flottante et le ramasser.",
+      "howToLang": "fr",
+      "spotMap": "Esquisses de Verso",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/versos-drafts?markerId=0URRLSBEFUqzumcLMh2f",
+      "spotImage": "/images/pictos/gradient-overcharge.jpg"
     },
     {
       "id": "gradient-parry",
@@ -1143,7 +1822,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "À ramasser sur place.",
+      "howToLang": "fr",
+      "spotMap": "Esquisses de Verso",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/versos-drafts?markerId=1c40ItMxXiCvJHLkvHfB",
+      "spotImage": "/images/pictos/gradient-parry.jpg"
     },
     {
       "id": "longer-break",
@@ -1157,7 +1841,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Vaincre le Machinepieds qui rôde sur le chemin de la porte en gâteau.",
+      "howToLang": "fr",
+      "spotMap": "Esquisses de Verso",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/versos-drafts?markerId=WJSkUbzKmKvMssNUfWdc",
+      "spotImage": "/images/pictos/longer-break.jpg"
     },
     {
       "id": "sos-healing-tint",
@@ -1171,7 +1860,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Vaincre le Franctale qui rôde devant la porte en gâteau.",
+      "howToLang": "fr",
+      "spotMap": "Esquisses de Verso",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/versos-drafts?markerId=xXbZcDZAU6egHSTiPMV5",
+      "spotImage": "/images/pictos/sos-healing-tint.jpg"
     },
     {
       "id": "slowing-attack",
@@ -1185,7 +1879,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "À ramasser sur place.",
+      "howToLang": "fr",
+      "spotMap": "Esquisses de Verso",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/versos-drafts?markerId=dEMrepxeuabbztxztHJg",
+      "spotImage": "/images/pictos/slowing-attack.jpg"
     },
     {
       "id": "trigger-happy",
@@ -1199,7 +1898,12 @@
       "locationPrecision": "condition",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Éclater tous les ballons de Romanifo puis lui parler.",
+      "howToLang": "fr",
+      "spotMap": "Esquisses de Verso",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/versos-drafts?markerId=mhn7rAqIaV5I2jU2fvdw",
+      "spotImage": "/images/pictos/trigger-happy.jpg"
     },
     {
       "id": "accelerating-heal",
@@ -1213,7 +1917,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=Y5nQIX0RVtgjD7iwuwxv",
+      "spotImage": "/images/pictos/accelerating-heal.jpg"
     },
     {
       "id": "accelerating-last-stand",
@@ -1227,7 +1934,10 @@
       "locationPrecision": "condition",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=362t9IL0zY3aR0jy5CWj",
+      "spotImage": "/images/pictos/accelerating-last-stand.jpg"
     },
     {
       "id": "accelerating-shots",
@@ -1241,7 +1951,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Vendu par le marchand.",
+      "howToLang": "fr",
+      "spotMap": "Manoir volant",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/flying-manor?markerId=f7Sa49Q9qvFVN91UmEWD",
+      "spotImage": "/images/pictos/accelerating-shots.jpg"
     },
     {
       "id": "accelerating-tint",
@@ -1255,7 +1970,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Sanctuaire de la nuit éternelle",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/endless-night-sanctuary?markerId=ngUWlkvtLUwy6Gq1M5Ly",
+      "spotImage": "/images/pictos/accelerating-tint.jpg"
     },
     {
       "id": "aegis-revival",
@@ -1283,7 +2001,11 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Butin du combat contre le Portier chromatique.",
+      "howToLang": "fr",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=FiseLHNeoTUo8LUQqzAF"
     },
     {
       "id": "anti-burn",
@@ -1297,7 +2019,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Butin du combat contre Gargant.",
+      "howToLang": "fr",
+      "spotMap": "Cœurs gelés",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/frozen-hearts?markerId=l52azdH6qsJ48DFycP7B",
+      "spotImage": "/images/pictos/anti-burn.jpg"
     },
     {
       "id": "anti-charm",
@@ -1311,7 +2038,12 @@
       "locationPrecision": "condition",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Butin du combat contre Tisseur.",
+      "howToLang": "fr",
+      "spotMap": "Sirène",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/sirene?markerId=Tg5JRYjZ8yHNpHsX7hDG",
+      "spotImage": "/images/pictos/anti-charm.jpg"
     },
     {
       "id": "anti-freeze",
@@ -1325,7 +2057,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Ouvrir la cage de peinture en brisant ses trois verrous.",
+      "howToLang": "fr",
+      "spotMap": "Cœurs gelés",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/frozen-hearts?markerId=Kz3LZfbjZAXF3gGPz1iz",
+      "spotImage": "/images/pictos/anti-freeze.jpg"
     },
     {
       "id": "anti-stun",
@@ -1339,7 +2076,11 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Butin du combat contre Chromatic Petank.",
+      "howToLang": "fr",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=qODMidekrI041m665aw9"
     },
     {
       "id": "at-death-s-door",
@@ -1367,7 +2108,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Sanctuaire ancien",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/ancient-sanctuary?markerId=EFu8liSBoocyU6DhtsnG",
+      "spotImage": "/images/pictos/attack-lifesteal.jpg"
     },
     {
       "id": "augmented-aim",
@@ -1381,7 +2125,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Eaux volantes",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/flying-waters?markerId=s1kmJzF6AMjrkYC72wX0",
+      "spotImage": "/images/pictos/augmented-aim.jpg"
     },
     {
       "id": "augmented-attack",
@@ -1395,7 +2142,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Prairies printanières",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/spring-meadows?markerId=XwDYtuvCxWhZrr55HXJg",
+      "spotImage": "/images/pictos/augmented-attack.jpg"
     },
     {
       "id": "augmented-counter-i",
@@ -1423,7 +2173,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Visages",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/visages?markerId=zvxV7RAaTvxESlV5LIJq",
+      "spotImage": "/images/pictos/augmented-counter-ii.jpg"
     },
     {
       "id": "auto-death",
@@ -1437,7 +2190,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Vendu par le marchand.",
+      "howToLang": "fr",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=kRRnicep7WFM5xmjA4JL",
+      "spotImage": "/images/pictos/auto-death.jpg"
     },
     {
       "id": "auto-powerful",
@@ -1451,7 +2209,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Obtenu si tu acceptes de mettre fin à la vie de Chalier.",
+      "howToLang": "fr",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=mXhMkv7Ok236s2SoAn3e",
+      "spotImage": "/images/pictos/auto-powerful.jpg"
     },
     {
       "id": "auto-regen",
@@ -1465,7 +2228,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Sirène",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/sirene?markerId=16UBnNxQMEsRhs6uIPDs",
+      "spotImage": "/images/pictos/auto-regen.jpg"
     },
     {
       "id": "auto-rush",
@@ -1479,7 +2245,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Vieux Lumière",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/old-lumiere?markerId=qLUyXZ5jgQDtEJNko1eT",
+      "spotImage": "/images/pictos/auto-rush.jpg"
     },
     {
       "id": "auto-shell",
@@ -1493,7 +2262,9 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Falaises de la Vague de pierre",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs?markerId=NjdYZRXrK78JeJPMLXMq"
     },
     {
       "id": "base-shield",
@@ -1507,7 +2278,12 @@
       "locationPrecision": "condition",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Butin du combat contre les 5 boss.",
+      "howToLang": "fr",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=jzcb3SOd0l3mLTBO8Y7F",
+      "spotImage": "/images/pictos/base-shield.jpg"
     },
     {
       "id": "beneficial-contamination",
@@ -1521,7 +2297,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Vendu par le marchand.",
+      "howToLang": "fr",
+      "spotMap": "Feuilles tombantes",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/falling-leaves?markerId=6ibdUwFsgBOa5lEmuBe7",
+      "spotImage": "/images/pictos/beneficial-contamination.jpg"
     },
     {
       "id": "break-specialist",
@@ -1535,7 +2316,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Vendu par le marchand.",
+      "howToLang": "fr",
+      "spotMap": "Manoir volant",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/flying-manor?markerId=ckje2b9rn2E85p4lcfl3",
+      "spotImage": "/images/pictos/break-specialist.jpg"
     },
     {
       "id": "breaking-burn",
@@ -1549,7 +2335,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=yRc4lYLFfPiXo6gojX8c",
+      "spotImage": "/images/pictos/breaking-burn.jpg"
     },
     {
       "id": "breaking-counter",
@@ -1563,7 +2352,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Falaises de la Vague de pierre",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs?markerId=nWpwaSykSAvuGnYMicTj",
+      "spotImage": "/images/pictos/breaking-counter.jpg"
     },
     {
       "id": "breaking-death",
@@ -1577,7 +2369,12 @@
       "locationPrecision": "condition",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Butin du combat contre l’Évêque de foudre.",
+      "howToLang": "fr",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=DhtRR52XigrmDEQJzbFC",
+      "spotImage": "/images/pictos/breaking-death.jpg"
     },
     {
       "id": "breaking-shots",
@@ -1591,7 +2388,9 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Falaises de la Vague de pierre",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs?markerId=3xfswAOEx8F7P846Y0wJ"
     },
     {
       "id": "breaking-slow",
@@ -1605,7 +2404,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=FW46vdMa6vI3YKFN5F7f",
+      "spotImage": "/images/pictos/breaking-slow.jpg"
     },
     {
       "id": "burning-break",
@@ -1619,7 +2421,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Cœurs gelés",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/frozen-hearts?markerId=BGfJs75gio31fFiRxqPS",
+      "spotImage": "/images/pictos/burning-break.jpg"
     },
     {
       "id": "burning-death",
@@ -1633,7 +2438,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Lâché par Danseuse.",
+      "howToLang": "fr",
+      "spotMap": "Cœurs gelés",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/frozen-hearts?markerId=4ZiDHI0E9mlqX23S6lfR",
+      "spotImage": "/images/pictos/burning-death.jpg"
     },
     {
       "id": "burning-mark",
@@ -1647,7 +2457,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Sanctuaire ancien",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/ancient-sanctuary?markerId=JzSS3FH6XsYHrbH4VYQa",
+      "spotImage": "/images/pictos/burning-mark.jpg"
     },
     {
       "id": "charging-alteration",
@@ -1675,7 +2488,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=pMRIu3OTz7Rf8tlNo0SU",
+      "spotImage": "/images/pictos/charging-attack.jpg"
     },
     {
       "id": "charging-burn",
@@ -1689,7 +2505,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=shD0uq8iDBTp8K67bRmZ",
+      "spotImage": "/images/pictos/charging-burn.jpg"
     },
     {
       "id": "charging-counter",
@@ -1703,7 +2522,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=ci2cCeWWwu8wNdUeurvS",
+      "spotImage": "/images/pictos/charging-counter.jpg"
     },
     {
       "id": "charging-critical",
@@ -1717,7 +2539,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Esquisses de Renoir",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/renoirs-draft?markerId=DxjiC1yHzwSXeGgpa8UJ",
+      "spotImage": "/images/pictos/charging-critical.jpg"
     },
     {
       "id": "charging-mark",
@@ -1731,7 +2556,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Dans le Sanctuaire de la nuit éternelle.",
+      "howToLang": "fr",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=79obtSVUkCbvBzKa1V3i",
+      "spotImage": "/images/pictos/charging-mark.jpg"
     },
     {
       "id": "charging-stun",
@@ -1745,7 +2575,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Lumière",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/lumiere?markerId=gAqwxjL0PEJkjqlJK3xJ",
+      "spotImage": "/images/pictos/charging-stun.jpg"
     },
     {
       "id": "charging-tint",
@@ -1759,7 +2592,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=Yjzm7dmqCJiD1Pzw0vQQ",
+      "spotImage": "/images/pictos/charging-tint.jpg"
     },
     {
       "id": "charging-weakness",
@@ -1773,7 +2609,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Vendu par le marchand.",
+      "howToLang": "fr",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=2oxU8N3z5n06SPL5aTaW",
+      "spotImage": "/images/pictos/charging-weakness.jpg"
     },
     {
       "id": "cleansing-tint",
@@ -1787,7 +2628,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Prairies printanières",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/spring-meadows?markerId=KC57ca7yVTcYmXZwdmS5",
+      "spotImage": "/images/pictos/cleansing-tint.jpg"
     },
     {
       "id": "combo-attack-i",
@@ -1801,7 +2645,10 @@
       "locationPrecision": "condition",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Champ de bataille oublié",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/forgotten-battlefield?markerId=I0n2INlxf7yQskrjY8A1",
+      "spotImage": "/images/pictos/combo-attack-i.jpg"
     },
     {
       "id": "combo-attack-ii",
@@ -1815,7 +2662,12 @@
       "locationPrecision": "condition",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Lâché par Chromatic Clair Obscur.",
+      "howToLang": "fr",
+      "spotMap": "Le Monolithe",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-monolith?markerId=wnp47cK7sPYtuU813Ovq",
+      "spotImage": "/images/pictos/combo-attack-ii.jpg"
     },
     {
       "id": "combo-attack-iii",
@@ -1843,7 +2695,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Falaises de la Vague de pierre",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs?markerId=Kh8cteAoCWobpE9VqPFd",
+      "spotImage": "/images/pictos/confident.jpg"
     },
     {
       "id": "confident-fighter",
@@ -1857,7 +2712,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Visages",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/visages?markerId=KLiNvB7xx1cE6XJM4LJm",
+      "spotImage": "/images/pictos/confident-fighter.jpg"
     },
     {
       "id": "critical-break",
@@ -1871,7 +2729,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=piFCvi4LevU7Vu9c9xEs",
+      "spotImage": "/images/pictos/critical-break.jpg"
     },
     {
       "id": "critical-moment",
@@ -1885,7 +2746,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "À acheter chez le marchand Jujubree.",
+      "howToLang": "fr",
+      "spotMap": "Village gestral",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/village-of-gestral?markerId=OQjhwZfAbTiZbpzwSc5G",
+      "spotImage": "/images/pictos/critical-moment.jpg"
     },
     {
       "id": "critical-stun",
@@ -1899,7 +2765,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Vendu par le marchand.",
+      "howToLang": "fr",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=UOkq4ofIBMwiKIUBxFGX",
+      "spotImage": "/images/pictos/critical-stun.jpg"
     },
     {
       "id": "critical-vulnerability",
@@ -1913,7 +2784,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=52sjMvaPNjcIp9ARj9gG",
+      "spotImage": "/images/pictos/critical-vulnerability.jpg"
     },
     {
       "id": "critical-weakness",
@@ -1941,7 +2815,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=NuK3hDZztq0PvFnUVwmV",
+      "spotImage": "/images/pictos/dead-energy-i.jpg"
     },
     {
       "id": "dead-energy-ii",
@@ -1955,7 +2832,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Prairies printanières",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/spring-meadows?markerId=RFpZPt9CY1Ksew6BIunR",
+      "spotImage": "/images/pictos/dead-energy-ii.jpg"
     },
     {
       "id": "death-bomb",
@@ -1969,7 +2849,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=58sVRARhWR58qAY7EBUf",
+      "spotImage": "/images/pictos/death-bomb.jpg"
     },
     {
       "id": "defensive-mode",
@@ -1983,7 +2866,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Falaises de la Vague de pierre",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs?markerId=qjKBcETLJoewBez4KYiI",
+      "spotImage": "/images/pictos/defensive-mode.jpg"
     },
     {
       "id": "double-mark",
@@ -1997,7 +2883,9 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Sirène",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/sirene?markerId=iZpOKINu0gng2P63gYGj"
     },
     {
       "id": "draining-cleanse",
@@ -2011,7 +2899,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=7Cjvwno4UvHbjmcfwuZz",
+      "spotImage": "/images/pictos/draining-cleanse.jpg"
     },
     {
       "id": "effective-heal",
@@ -2025,7 +2916,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Sirène",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/sirene?markerId=I7Ad0zCC8TOIYwCjEnnU",
+      "spotImage": "/images/pictos/effective-heal.jpg"
     },
     {
       "id": "effective-support",
@@ -2039,7 +2933,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=ZJyLrpeOjJtWwUHyeQ7a",
+      "spotImage": "/images/pictos/effective-support.jpg"
     },
     {
       "id": "empowering-attack",
@@ -2053,7 +2950,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Prairies printanières",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/spring-meadows?markerId=yK4TysyXxYNEGYI2BNVJ",
+      "spotImage": "/images/pictos/empowering-attack.jpg"
     },
     {
       "id": "empowering-break",
@@ -2067,7 +2967,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Manoir volant",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/flying-manor?markerId=FQbD4Rxd68ZxDzVVgpWm",
+      "spotImage": "/images/pictos/empowering-break.jpg"
     },
     {
       "id": "empowering-dodge",
@@ -2081,7 +2984,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=vOgCHhPtpfc2Ehe8qEqT",
+      "spotImage": "/images/pictos/empowering-dodge.jpg"
     },
     {
       "id": "empowering-last-stand",
@@ -2095,7 +3001,12 @@
       "locationPrecision": "condition",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Vaincre les 4 combattants gestrals.",
+      "howToLang": "fr",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=BZQeg2Pr0ts8gqWMs2TB",
+      "spotImage": "/images/pictos/empowering-last-stand.jpg"
     },
     {
       "id": "empowering-tint",
@@ -2109,7 +3020,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Champ de bataille oublié",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/forgotten-battlefield?markerId=n9QOqgd2dSMtzPiSDz0V",
+      "spotImage": "/images/pictos/empowering-tint.jpg"
     },
     {
       "id": "energetic-healer",
@@ -2137,7 +3051,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=sfjKTGniJDs9P2K4Ue7g",
+      "spotImage": "/images/pictos/energising-attack-i.jpg"
     },
     {
       "id": "energising-attack-ii",
@@ -2151,7 +3068,9 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Sirène",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/sirene?markerId=LqiIdBhw4K07YExN1pZm"
     },
     {
       "id": "energising-burn",
@@ -2165,7 +3084,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Lâché par Chromatic Veilleur.",
+      "howToLang": "fr",
+      "spotMap": "Cœurs gelés",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/frozen-hearts?markerId=BDvDPyq6aIrq4ybNx1n1",
+      "spotImage": "/images/pictos/energising-burn.jpg"
     },
     {
       "id": "energising-cleanse",
@@ -2193,7 +3117,9 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Champ de bataille oublié",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/forgotten-battlefield?markerId=UFFHEJ20S0mDwxcHcFFe"
     },
     {
       "id": "energising-gradient",
@@ -2207,7 +3133,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Butin du combat contre Frost Eveque.",
+      "howToLang": "fr",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=TQYZiE5iOWYMi1ld2TbH",
+      "spotImage": "/images/pictos/energising-gradient.jpg"
     },
     {
       "id": "energising-heal",
@@ -2221,7 +3152,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=i0EXrhe3ySaufXOhEgWW",
+      "spotImage": "/images/pictos/energising-heal.jpg"
     },
     {
       "id": "energising-jump",
@@ -2235,7 +3169,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Sanctuaire ancien",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/ancient-sanctuary?markerId=0NeFIb5vm3sf6OHOBXVN",
+      "spotImage": "/images/pictos/energising-jump.jpg"
     },
     {
       "id": "energising-pain",
@@ -2249,7 +3186,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Falaises de la Vague de pierre",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs?markerId=RenEs6BihqyodBGh8Ozn",
+      "spotImage": "/images/pictos/energising-pain.jpg"
     },
     {
       "id": "energising-powerful",
@@ -2263,7 +3203,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Lumière",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/lumiere?markerId=gSqnn8xLPOM8bGOBDiHf",
+      "spotImage": "/images/pictos/energising-powerful.jpg"
     },
     {
       "id": "energising-revive",
@@ -2277,7 +3220,12 @@
       "locationPrecision": "condition",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Butin du combat contre Chromatic Hexga.",
+      "howToLang": "fr",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=s8CBd8TFhStrdn8HTdsp",
+      "spotImage": "/images/pictos/energising-revive.jpg"
     },
     {
       "id": "energising-rush",
@@ -2305,7 +3253,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=eyPd54m0dbsSaUK9Clsj",
+      "spotImage": "/images/pictos/energising-shell.jpg"
     },
     {
       "id": "energising-start-i",
@@ -2319,7 +3270,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=o8zcSJW2OeiPs31IVjhT",
+      "spotImage": "/images/pictos/energising-start-i.jpg"
     },
     {
       "id": "energising-start-ii",
@@ -2333,7 +3287,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Sanctuaire ancien",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/ancient-sanctuary?markerId=RT6QaxIJfj8p3JGCZzye",
+      "spotImage": "/images/pictos/energising-start-ii.jpg"
     },
     {
       "id": "energising-start-iii",
@@ -2347,7 +3304,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Nid d'Esquie",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/esquies-nest?markerId=daKrEd5YA3B3fOpo7KJT",
+      "spotImage": "/images/pictos/energising-start-iii.jpg"
     },
     {
       "id": "energising-start-iv",
@@ -2361,7 +3321,9 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Champ de bataille oublié",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/forgotten-battlefield?markerId=ga1QDwh2QifTLglxOru5"
     },
     {
       "id": "energising-stun",
@@ -2375,7 +3337,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Ouvrir la cage de peinture en brisant ses trois verrous.",
+      "howToLang": "fr",
+      "spotMap": "Manoir volant",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/flying-manor?markerId=20WUqDSOv9eV4dRLfvNd",
+      "spotImage": "/images/pictos/energising-stun.jpg"
     },
     {
       "id": "enfeebling-attack",
@@ -2389,7 +3356,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Monolithe",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-monolith?markerId=HKWHWaHR88EMME78KJKK",
+      "spotImage": "/images/pictos/enfeebling-attack.jpg"
     },
     {
       "id": "enfeebling-mark",
@@ -2403,7 +3373,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Falaises de la Vague de pierre",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs?markerId=XQ6ll40w39dY0FwXYMFi",
+      "spotImage": "/images/pictos/enfeebling-mark.jpg"
     },
     {
       "id": "exhausting-power",
@@ -2417,7 +3390,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=b57s0LEjESkM8Wz4GWfk",
+      "spotImage": "/images/pictos/exhausting-power.jpg"
     },
     {
       "id": "exposing-break",
@@ -2431,7 +3407,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Vendu par le marchand.",
+      "howToLang": "fr",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=p9di2fJ5IThYggT3liZG",
+      "spotImage": "/images/pictos/exposing-break.jpg"
     },
     {
       "id": "faster-than-strong",
@@ -2445,7 +3426,10 @@
       "locationPrecision": "condition",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Lumière",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/lumiere?markerId=gzSmj3pPRzle8OGTqyJz",
+      "spotImage": "/images/pictos/faster-than-strong.jpg"
     },
     {
       "id": "first-offensive",
@@ -2459,7 +3443,10 @@
       "locationPrecision": "condition",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=35CUzWwZJrirkfv5Od4n",
+      "spotImage": "/images/pictos/first-offensive.jpg"
     },
     {
       "id": "fueling-break",
@@ -2473,7 +3460,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=EXZmgzH9qjqbMV9nBJuK",
+      "spotImage": "/images/pictos/fueling-break.jpg"
     },
     {
       "id": "full-strength",
@@ -2487,7 +3477,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Vendu par le marchand.",
+      "howToLang": "fr",
+      "spotMap": "Lumière",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/lumiere?markerId=JyQEJdAl7us1pxv48K3V",
+      "spotImage": "/images/pictos/full-strength.jpg"
     },
     {
       "id": "gradient-break",
@@ -2501,7 +3496,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Sanctuaire de la nuit éternelle",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/endless-night-sanctuary?markerId=VDYddF9oVMSQk4XHbKAf",
+      "spotImage": "/images/pictos/gradient-break.jpg"
     },
     {
       "id": "gradient-fighter",
@@ -2515,7 +3513,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Lumière",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/lumiere?markerId=VkFu7LfxFSOT5UXMtuG7",
+      "spotImage": "/images/pictos/gradient-fighter.jpg"
     },
     {
       "id": "greater-defenceless",
@@ -2543,7 +3544,9 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Sirène",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/sirene?markerId=byMWQRvnQzKoUdyTcdP6"
     },
     {
       "id": "greater-powerless",
@@ -2571,7 +3574,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Vendu par le marchand Grandis.",
+      "howToLang": "fr",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=L5Y2ERwUMFlw6OPY0Mpi",
+      "spotImage": "/images/pictos/greater-rush.jpg"
     },
     {
       "id": "greater-shell",
@@ -2599,7 +3607,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=RZ2XHWeDHRGNNPZGVP3X",
+      "spotImage": "/images/pictos/greater-slow.jpg"
     },
     {
       "id": "healing-boon",
@@ -2613,7 +3624,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=WPb81wjr0vItIMwa85IO",
+      "spotImage": "/images/pictos/healing-boon.jpg"
     },
     {
       "id": "healing-counter",
@@ -2641,7 +3655,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Vieux Lumière",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/old-lumiere?markerId=LW7RRLzh2jMcmYLhYJ1w",
+      "spotImage": "/images/pictos/healing-death.jpg"
     },
     {
       "id": "healing-fire",
@@ -2655,7 +3672,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Sirène",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/sirene?markerId=OAup37wCABkAtWVDOhSl",
+      "spotImage": "/images/pictos/healing-fire.jpg"
     },
     {
       "id": "healing-mark",
@@ -2669,7 +3689,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "À acheter chez le marchand Eesda.",
+      "howToLang": "fr",
+      "spotMap": "Village gestral",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/village-of-gestral?markerId=4Gp2mXFAk2i6VEodJLHi",
+      "spotImage": "/images/pictos/healing-mark.jpg"
     },
     {
       "id": "healing-share",
@@ -2683,7 +3708,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Visages",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/visages?markerId=OiJ6QA6Hfa7uO5QlwC5T",
+      "spotImage": "/images/pictos/healing-share.jpg"
     },
     {
       "id": "healing-stun",
@@ -2697,7 +3725,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Lumière",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/lumiere?markerId=bsYaSbDM51MPih2qD3P9",
+      "spotImage": "/images/pictos/healing-stun.jpg"
     },
     {
       "id": "healing-tint-energy",
@@ -2711,7 +3742,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Falaises de la Vague de pierre",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs?markerId=Y0elGiZbrrddVKDwWgRm",
+      "spotImage": "/images/pictos/healing-tint-energy.jpg"
     },
     {
       "id": "in-medias-res",
@@ -2725,7 +3759,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=BV82PgapdFScvfLMntLl",
+      "spotImage": "/images/pictos/in-medias-res.jpg"
     },
     {
       "id": "inverted-affinity",
@@ -2753,7 +3790,10 @@
       "locationPrecision": "condition",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=HrSfpnEtzdVgbMTd6hxZ",
+      "spotImage": "/images/pictos/last-stand-critical.jpg"
     },
     {
       "id": "longer-burn",
@@ -2767,7 +3807,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Butin du combat contre Chromatic Aberration.",
+      "howToLang": "fr",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=OLxm6HL36gafBrztwGgo",
+      "spotImage": "/images/pictos/longer-burn.jpg"
     },
     {
       "id": "longer-powerful",
@@ -2795,7 +3840,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=qqtk22FnzR6Gdj1Dp6vG",
+      "spotImage": "/images/pictos/longer-rush.jpg"
     },
     {
       "id": "longer-shell",
@@ -2809,7 +3857,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Champ de bataille oublié",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/forgotten-battlefield?markerId=i2SJVtD44RJBlkA0HwpS",
+      "spotImage": "/images/pictos/longer-shell.jpg"
     },
     {
       "id": "marking-break",
@@ -2823,7 +3874,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Sanctuaire de la nuit éternelle",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/endless-night-sanctuary?markerId=LMgimmYYS4OrinwGJexA",
+      "spotImage": "/images/pictos/marking-break.jpg"
     },
     {
       "id": "painter",
@@ -2837,7 +3891,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Manoir volant",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/flying-manor?markerId=nGuq5nAV2pSAUQRUcJeV",
+      "spotImage": "/images/pictos/painter.jpg"
     },
     {
       "id": "perilous-parry",
@@ -2851,7 +3908,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Vieux Lumière",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/old-lumiere?markerId=cFu7MHxy93BkqM0DvhSA",
+      "spotImage": "/images/pictos/perilous-parry.jpg"
     },
     {
       "id": "piercing-shot",
@@ -2879,7 +3939,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Visages",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/visages?markerId=9qcFtLWhaMp3zyWmyHVq",
+      "spotImage": "/images/pictos/powered-attack.jpg"
     },
     {
       "id": "powerful-heal",
@@ -2893,7 +3956,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Sanctuaire de la nuit éternelle",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/endless-night-sanctuary?markerId=kwiClaDsY2OKvBiuPf0K",
+      "spotImage": "/images/pictos/powerful-heal.jpg"
     },
     {
       "id": "powerful-mark",
@@ -2907,7 +3973,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Manoir volant",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/flying-manor?markerId=PhBQIhA7IUHlHIMgUiJG",
+      "spotImage": "/images/pictos/powerful-mark.jpg"
     },
     {
       "id": "powerful-on-shell",
@@ -2921,7 +3990,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Sirène",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/sirene?markerId=7KxEiexDbed4R1NPSLCD",
+      "spotImage": "/images/pictos/powerful-on-shell.jpg"
     },
     {
       "id": "powerful-revive",
@@ -2935,7 +4007,12 @@
       "locationPrecision": "condition",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Ouvrir la cage de peinture en brisant ses trois verrous.",
+      "howToLang": "fr",
+      "spotMap": "Manoir volant",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/flying-manor?markerId=9bJUVb7lR5uFnv1hMoE5",
+      "spotImage": "/images/pictos/powerful-revive.jpg"
     },
     {
       "id": "powerful-shield",
@@ -2949,7 +4026,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Sanctuaire de la nuit éternelle",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/endless-night-sanctuary?markerId=ulYI99Fpho2NK6PFlCF7",
+      "spotImage": "/images/pictos/powerful-shield.jpg"
     },
     {
       "id": "powerful-shots",
@@ -2963,7 +4043,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Dans une maison couverte de pics de peinture.",
+      "howToLang": "fr",
+      "spotMap": "Village gestral",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/village-of-gestral?markerId=YVHWVYpI0rQUYp4JpFTM",
+      "spotImage": "/images/pictos/powerful-shots.jpg"
     },
     {
       "id": "pro-retreat",
@@ -2991,7 +4076,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Sanctuaire de la nuit éternelle",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/endless-night-sanctuary?markerId=sW4kY96IOdU39J3C3duY",
+      "spotImage": "/images/pictos/protecting-attack.jpg"
     },
     {
       "id": "protecting-death",
@@ -3005,7 +4093,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Sirène",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/sirene?markerId=BXwKCao1VqqQ4W1hpoVz",
+      "spotImage": "/images/pictos/protecting-death.jpg"
     },
     {
       "id": "protecting-heal",
@@ -3019,7 +4110,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Vendu par le marchand.",
+      "howToLang": "fr",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=sjs3ftr77ZZty0D9xqUM",
+      "spotImage": "/images/pictos/protecting-heal.jpg"
     },
     {
       "id": "protecting-last-stand",
@@ -3033,7 +4129,10 @@
       "locationPrecision": "condition",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=qb1CZBIW9dtid1EF1N7D",
+      "spotImage": "/images/pictos/protecting-last-stand.jpg"
     },
     {
       "id": "protecting-shots",
@@ -3061,7 +4160,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=ezouY0btjssd0CgWo7RD",
+      "spotImage": "/images/pictos/protecting-tint.jpg"
     },
     {
       "id": "quick-break",
@@ -3075,7 +4177,12 @@
       "locationPrecision": "condition",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Lâché par Chromatic Cruler.",
+      "howToLang": "fr",
+      "spotMap": "Sanctuaire de la nuit éternelle",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/endless-night-sanctuary?markerId=A1sSJTao2zLbgp4dziTo",
+      "spotImage": "/images/pictos/quick-break.jpg"
     },
     {
       "id": "random-defense",
@@ -3089,7 +4196,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Ouvrir la cage de peinture en brisant ses trois verrous.",
+      "howToLang": "fr",
+      "spotMap": "Le Monolithe",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-monolith?markerId=0xpPBkwHhXDkruQgaLtr",
+      "spotImage": "/images/pictos/random-defense.jpg"
     },
     {
       "id": "recovery",
@@ -3103,7 +4215,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=eWrVNaTtVWKIS5b5BhwT",
+      "spotImage": "/images/pictos/recovery.jpg"
     },
     {
       "id": "rejuvenating-revive",
@@ -3131,7 +4246,12 @@
       "locationPrecision": "condition",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Butin du combat contre la Danseuse chromatique.",
+      "howToLang": "fr",
+      "spotMap": "Vieux Lumière",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/old-lumiere?markerId=tDVbwVDxbJsKBZ6r507f",
+      "spotImage": "/images/pictos/revive-paradox.jpg"
     },
     {
       "id": "revive-tint-energy",
@@ -3145,7 +4265,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Champ de bataille oublié",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/forgotten-battlefield?markerId=VLgtwe3iCcgDKPr7JYX5",
+      "spotImage": "/images/pictos/revive-tint-energy.jpg"
     },
     {
       "id": "roulette",
@@ -3159,7 +4282,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Manoir volant",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/flying-manor?markerId=ZG2M7CK5fVGObWyc00f9",
+      "spotImage": "/images/pictos/roulette.jpg"
     },
     {
       "id": "rush-on-powerful",
@@ -3173,7 +4299,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Esquisses de Renoir",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/renoirs-draft?markerId=Dj7o9n3oH05KrDxoMsCX",
+      "spotImage": "/images/pictos/rush-on-powerful.jpg"
     },
     {
       "id": "sos-power",
@@ -3187,7 +4316,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Falaises de la Vague de pierre",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/stone-wave-cliffs?markerId=5YLtSshT255AM7JS9dFe",
+      "spotImage": "/images/pictos/sos-power.jpg"
     },
     {
       "id": "sos-rush",
@@ -3201,7 +4333,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Feuilles tombantes",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/falling-leaves?markerId=mW28cUbRe9wvFXCPOQSA",
+      "spotImage": "/images/pictos/sos-rush.jpg"
     },
     {
       "id": "sos-shell",
@@ -3215,7 +4350,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Eaux volantes",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/flying-waters?markerId=H8rWwbu9HZibECNlqqHI",
+      "spotImage": "/images/pictos/sos-shell.jpg"
     },
     {
       "id": "shared-care",
@@ -3229,7 +4367,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=Gr9rveTuCq7H94JTKXDG",
+      "spotImage": "/images/pictos/shared-care.jpg"
     },
     {
       "id": "shell-on-rush",
@@ -3243,7 +4384,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Sanctuaire de la nuit éternelle",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/endless-night-sanctuary?markerId=5HFm6f4bvSCt8TZIdTqo",
+      "spotImage": "/images/pictos/shell-on-rush.jpg"
     },
     {
       "id": "shield-affinity",
@@ -3257,7 +4401,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Sirène",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/sirene?markerId=wv8zpJhkN51fKcrcmYfS",
+      "spotImage": "/images/pictos/shield-affinity.jpg"
     },
     {
       "id": "shielding-death",
@@ -3271,7 +4418,12 @@
       "locationPrecision": "condition",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Butin du combat contre Chromatic Chapelier.",
+      "howToLang": "fr",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=WbKHoVHNo8bPcaWypoB5",
+      "spotImage": "/images/pictos/shielding-death.jpg"
     },
     {
       "id": "shielding-tint",
@@ -3285,7 +4437,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=dfzuOEKozuomEyhqbvDF",
+      "spotImage": "/images/pictos/shielding-tint.jpg"
     },
     {
       "id": "shortcut",
@@ -3299,7 +4454,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Lumière",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/lumiere?markerId=N9xar5ML8E0Uy72FdJBn",
+      "spotImage": "/images/pictos/shortcut.jpg"
     },
     {
       "id": "slowing-break",
@@ -3313,7 +4471,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Vendu par le marchand.",
+      "howToLang": "fr",
+      "spotMap": "Manoir volant",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/flying-manor?markerId=Pe9GfSdeso3vnbmgFxUu",
+      "spotImage": "/images/pictos/slowing-break.jpg"
     },
     {
       "id": "sniper",
@@ -3327,7 +4490,12 @@
       "locationPrecision": "condition",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Vaincre les 3 ennemis qui rôdent.",
+      "howToLang": "fr",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=PjDdJSkzOyxEGr4kSG3A",
+      "spotImage": "/images/pictos/sniper.jpg"
     },
     {
       "id": "solidifying",
@@ -3341,7 +4509,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Butin du combat contre le Sapling géant.",
+      "howToLang": "fr",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=HWb0uWtHsqi4BUY05FNn",
+      "spotImage": "/images/pictos/solidifying.jpg"
     },
     {
       "id": "staggering-attack",
@@ -3355,7 +4528,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Eaux volantes",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/flying-waters?markerId=EjRx89urmzAlFRlhKd6R",
+      "spotImage": "/images/pictos/staggering-attack.jpg"
     },
     {
       "id": "stay-marked",
@@ -3369,7 +4545,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Monolithe",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-monolith?markerId=rDSdArVDggzLO7PR4BHO",
+      "spotImage": "/images/pictos/stay-marked.jpg"
     },
     {
       "id": "stun-boost",
@@ -3383,7 +4562,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Sanctuaire ancien",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/ancient-sanctuary?markerId=jHZi6oao45DtQ0P7T0Pm",
+      "spotImage": "/images/pictos/stun-boost.jpg"
     },
     {
       "id": "sweet-kill",
@@ -3397,7 +4579,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Champ de bataille oublié",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/forgotten-battlefield?markerId=IxMX4hppoaOcXwy2Pvxi",
+      "spotImage": "/images/pictos/sweet-kill.jpg"
     },
     {
       "id": "tainted",
@@ -3411,7 +4596,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Vendu par le marchand.",
+      "howToLang": "fr",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=uAd2hA6uY0ZoKrnRCxCW",
+      "spotImage": "/images/pictos/tainted.jpg"
     },
     {
       "id": "teamwork",
@@ -3425,7 +4615,12 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "howTo": "Vendu par le marchand.",
+      "howToLang": "fr",
+      "spotMap": "Le Continent",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-continent?markerId=6JxG4gkCnRFPZZkzezfv",
+      "spotImage": "/images/pictos/teamwork.jpg"
     },
     {
       "id": "the-one",
@@ -3467,7 +4662,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Eaux volantes",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/flying-waters?markerId=LzDTOBauQTthUa1MlDHa",
+      "spotImage": "/images/pictos/versatile.jpg"
     },
     {
       "id": "weakness-gain",
@@ -3481,7 +4679,10 @@
       "locationPrecision": "region",
       "mapUrl": "https://mapgenie.io/clair-obscur-expedition-33/maps/the-continent",
       "sourceUrl": "https://game-checklists.com/expedition33/all-pictos.html",
-      "confidence": "sourced-index"
+      "confidence": "sourced-index",
+      "spotMap": "Le Monolithe",
+      "spotUrl": "https://gmtreks.com/expedition-33/map/the-monolith?markerId=FHQFkfvsiwi1vLcl8Dyg",
+      "spotImage": "/images/pictos/weakness-gain.jpg"
     },
     {
       "id": "exposing-attack",
